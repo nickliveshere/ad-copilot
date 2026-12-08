@@ -11,3 +11,7 @@ __pycache__/
 
 # Mac system files
 .DS_Store
+
+# Files our scripts can rebuild in a minute (stage 3)
+data/chunks.jsonl
+chroma_db/

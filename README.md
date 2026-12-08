@@ -35,6 +35,18 @@ Run `python fetch_ads.py` again at any time to refresh the library.
 
 Many recent A320 ADs adopt an EASA AD (the European regulator for Airbus) by reference. Those EASA ADs are a planned add-on.
 
+## Searching the library (stage 3)
+
+Every FAA AD uses the same lettered paragraphs: (a) Effective Date, (c) Applicability, (e) Unsafe Condition, (g) Required Actions, and so on. Planners cite ADs by number and paragraph, so the copilot works the same way.
+
+```
+python chunk_ads.py     # split 163 ADs into ~2,500 paragraphs -> data/chunks.jsonl
+python build_index.py   # load them into ChromaDB (local, free embeddings) -> chroma_db/
+python search.py        # type a question, see the 5 best-matching paragraphs
+```
+
+Each paragraph keeps its AD number, paragraph label (e.g. `(h)(2)`), effective date, status, the AD that superseded it, the official source link, and any EASA AD it refers to. Search results warn when an AD is superseded.
+
 ## Status
 
-Stage 2 of 7: building the AD library.
+Stage 3 of 7: searchable AD paragraphs.
