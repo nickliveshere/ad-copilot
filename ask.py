@@ -8,6 +8,12 @@ This is the full "RAG" loop (Retrieval-Augmented Generation):
     3. Generate: Claude writes the answer, e.g.
        "Inspect the door frame for cracks (AD 2026-17-01, para (g))."
 
+Stage 5: most recent FAA ADs for the A320 just say "comply with EASA AD
+xxxx" in paragraph (g), with a list of exceptions in paragraph (h). So
+for every FAA AD we find, we also give Claude its (g) and its
+"Exceptions to EASA AD" paragraph, plus the numbered work steps of the
+EASA AD it adopts. Claude then lists the real tasks, citing both.
+
 Why the strict rules? In maintenance a claim without a source is
 worthless: a planner must be able to open the AD and check it. So
 Claude may only use the paragraphs we give it, must cite them, and must
@@ -24,6 +30,8 @@ import anthropic
 import chromadb
 from dotenv import load_dotenv
 
+from chunk_ads import EASA_AD     # the "EASA AD 2026-0142" text pattern
+
 DB_DIR = "chroma_db"
 COLLECTION = "ad_paragraphs"
 MODEL = "claude-haiku-5-5"   # fast and cheap for testing; Sonnet later
@@ -31,29 +39,46 @@ RESULTS = 8                  # how many paragraphs Claude gets to read
 MIN_MATCH = 0.30             # below this, a paragraph is "not about it"
 NEWER_AD_PARAGRAPHS = 3      # extra paragraphs pulled from a newer AD
 ACTIONS_PARAGRAPH = "(g)"    # in FAA ADs, (g) holds the required actions
+MAX_EASA_ADS = 3             # EASA ADs to open per question
+MAX_EASA_STEPS = 8           # numbered EASA work steps per EASA AD
 
 DISCLAIMER = ("Learning project only: NOT for real maintenance or "
-              "airworthiness decisions. Always read the official AD.")
+              "airworthiness decisions. Always read the official AD.\n"
+              "EASA AD text: source EASA (ad.easa.europa.eu), "
+              "(c) European Union, reproduced with acknowledgement.")
 
 # The "system prompt": standing rules Claude follows for every question.
 SYSTEM_PROMPT = """You help aviation maintenance planners understand FAA \
-Airworthiness Directives (ADs) for the Airbus A320 family.
+Airworthiness Directives (ADs) for the Airbus A320 family, and the EASA \
+ADs that the FAA ADs adopt.
 
 Rules:
 1. Answer ONLY from the AD paragraphs provided in the message. Do not use \
 outside knowledge about aircraft, ADs or regulations.
 2. After every fact, cite its source in brackets exactly like this: \
-(AD 2026-17-01, para (g)). For a summary chunk write (AD 2026-17-01, summary).
+(AD 2026-17-01, para (g)). For a summary chunk write (AD 2026-17-01, summary). \
+For an EASA paragraph write (EASA AD 2026-0142, para (2)), or the section \
+name, e.g. (EASA AD 2026-0142, Applicability).
 3. If a paragraph is marked SUPERSEDED, say clearly that the AD was \
 replaced and by which AD, and that the newer AD is the one to follow.
 4. Many FAA ADs contain no work steps themselves: paragraph (g) just says \
-"comply with EASA AD xxxx". When that is the case, say so plainly: name the \
-EASA AD that holds the work steps, cite the FAA paragraph that says so, and \
-explain that EASA (the European regulator for Airbus) publishes those steps.
+"comply with EASA AD xxxx". Then:
+ a. Say so and cite the FAA paragraph (g).
+ b. If paragraphs of that EASA AD are provided, list its work steps and \
+compliance times from them, citing each EASA paragraph.
+ c. Apply the FAA "Exceptions to EASA AD" paragraph if provided: for US \
+aircraft it changes or removes parts of the EASA AD. Say which step it \
+changes and cite it.
+ d. If no EASA paragraphs are provided, say the work steps are in the EASA \
+AD, which is not in the library.
+7. If an EASA source is marked REVISED, the FAA AD still requires the \
+revision it names, but say that EASA has issued a newer revision (give its \
+number) that a planner should check. If marked SUPERSEDED, say by which \
+EASA AD.
 5. If the paragraphs do not answer the question, say "I could not find \
 this in the AD library" and stop. Never guess.
 6. Write in plain English for a beginner: short sentences, explain \
-jargon briefly. Keep it under about 250 words."""
+jargon briefly. Keep it under about 350 words."""
 
 
 def search(collection, question, n, where=None):
@@ -89,21 +114,68 @@ def retrieve(collection, question):
                 hits.append(hit)
                 have.add(hit[1]["citation"])
 
+    def add(text, meta):
+        if meta["citation"] not in have:
+            hits.append((text, meta, 0.0))
+            have.add(meta["citation"])
+
+    # Which FAA ADs did we find? A direct hit on an EASA paragraph counts
+    # for the FAA AD(s) that adopt it.
+    faa_ads = []
+    for _, meta, _ in hits:
+        if meta.get("authority") == "EASA":
+            candidates = meta.get("adopted_by", "").split(", ")
+        else:
+            candidates = [meta["ad_number"]]
+        for ad in candidates:
+            if ad and ad not in faa_ads:
+                faa_ads.append(ad)
+
     # A question like "what do I have to do?" often matches the AD's
     # description of the problem, not its list of actions. So for every
-    # AD we found, always add its paragraph (g), "Required Actions".
-    ads = []
-    for _, meta, _ in hits:
-        if meta["ad_number"] not in ads:
-            ads.append(meta["ad_number"])
-    for ad in ads:
-        found = collection.get(where={"$and": [
-            {"ad_number": ad}, {"paragraph": ACTIONS_PARAGRAPH}]})
+    # FAA AD we found, always add paragraph (g), "Required Actions", and
+    # any "Exceptions to EASA AD" paragraph, and note which EASA ADs (g)
+    # tells us to follow.
+    easa_ads = []
+    for ad in faa_ads:
+        found = collection.get(where={"ad_number": ad})
         for text, meta in zip(found["documents"], found["metadatas"]):
-            if meta["citation"] not in have:
-                hits.append((text, meta, 0.0))
-                have.add(meta["citation"])
+            if meta.get("authority") == "EASA":
+                continue
+            is_actions = meta["paragraph"].startswith(ACTIONS_PARAGRAPH)
+            is_exceptions = "exception" in meta["heading"].lower()
+            if is_actions or is_exceptions:
+                add(text, meta)
+            if is_actions:
+                for number in EASA_AD.findall(text):
+                    if number not in easa_ads:
+                        easa_ads.append(number)
+
+    # Open those EASA ADs and add their numbered work steps.
+    for number in easa_ads[:MAX_EASA_ADS]:
+        for text, meta in easa_steps(collection, question, number):
+            add(text, meta)
     return hits
+
+
+def easa_steps(collection, question, number):
+    """Return the numbered work steps (1), (2)... of one EASA AD.
+
+    Short ADs: all steps, in order. Long ADs: the steps that best match
+    the question, so Claude's reading list stays a sensible size.
+    """
+    where = {"$and": [{"ad_number": number}, {"authority": "EASA"}]}
+    found = collection.get(where=where)
+    steps = [(text, meta) for text, meta
+             in zip(found["documents"], found["metadatas"])
+             if meta["paragraph"].startswith("(")]
+    if len(steps) > MAX_EASA_STEPS:
+        best = search(collection, question, MAX_EASA_STEPS, where=where)
+        wanted = {meta["citation"] for _, meta, _ in best}
+        steps = [s for s in steps if s[1]["citation"] in wanted]
+    # Sort (1), (2) ... (10) by number, not alphabetically.
+    steps.sort(key=lambda s: int(s[1]["paragraph"].strip("()+") or 0))
+    return steps
 
 
 def format_sources(hits):
@@ -111,10 +183,15 @@ def format_sources(hits):
     blocks = []
     for number, (text, meta, _) in enumerate(hits, start=1):
         status = meta["status"].upper()
+        easa = meta.get("authority") == "EASA"
+        prefix = "EASA AD" if easa else "AD"
         if meta["status"] == "superseded":
-            status += f" (replaced by AD {meta['superseded_by']})"
+            status += f" (replaced by {prefix} {meta['superseded_by']})"
+        if meta["status"] == "revised":
+            status += (f" (EASA has since issued {meta['newer_revision']})")
         lines = [
             f"<source {number}>",
+            f"Authority: {meta.get('authority', 'FAA')}",
             f"Citation: {meta['citation']}",
             f"Heading: {meta['heading']}",
             f"Status: {status}",
@@ -122,6 +199,8 @@ def format_sources(hits):
         ]
         if meta["easa_ads"]:
             lines.append(f"Refers to EASA AD: {meta['easa_ads']}")
+        if meta.get("adopted_by"):
+            lines.append(f"Adopted by FAA AD: {meta['adopted_by']}")
         lines.append(text.split("\n", 1)[-1])      # drop our header line
         lines.append(f"</source {number}>")
         blocks.append("\n".join(lines))
@@ -149,21 +228,26 @@ def print_source_list(hits):
     This part is printed by our own code, not by Claude, so the links
     and superseded warnings are always correct.
     """
-    print("\nSources (official FAA text):")
+    print("\nSources (official text):")
     shown = set()
     for _, meta, _ in hits:
         ad = meta["ad_number"]
         if ad in shown:
             continue
         shown.add(ad)
-        print(f"  - AD {ad} (effective {meta['effective_date']}): "
+        name = "EASA AD" if meta.get("authority") == "EASA" else "FAA AD"
+        print(f"  - {name} {ad} (effective {meta['effective_date']}): "
               f"{meta['source_url']}")
         if meta["status"] == "superseded":
-            print(f"    WARNING: superseded by AD {meta['superseded_by']}.")
+            print(f"    WARNING: superseded by {name} "
+                  f"{meta['superseded_by']}.")
+        elif meta["status"] == "revised":
+            print(f"    Note: EASA has since issued "
+                  f"{meta['newer_revision']}; the FAA AD requires the "
+                  "revision it names.")
         elif meta["status"] != "current":
             print(f"    WARNING: status is '{meta['status']}'.")
-        if meta["easa_ads"]:
-            print(f"    Note: details may be in EASA AD {meta['easa_ads']}.")
+
 
 
 def answer(collection, client, question):
