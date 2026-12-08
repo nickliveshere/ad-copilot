@@ -19,6 +19,22 @@ An AD is a legally binding order from an aviation authority (FAA in the US, EASA
 4. **Answer** with Claude, using only those sections, and cite the AD number and paragraph.
 5. **Show** it all in a simple web app (Streamlit).
 
+## The AD library (stage 2)
+
+`fetch_ads.py` downloads FAA ADs for the A318, A319, A320 and A321 from the official [Federal Register API](https://www.federalregister.gov/developers/documentation/api/v1). For every AD it keeps:
+
+| Field | Why it matters |
+|---|---|
+| `ad_number` | The ID a mechanic or planner quotes, e.g. 2022-22-11 |
+| `effective_date` | The date the AD became law |
+| `source_url` | Link to the official Federal Register page |
+| `retrieved_at` | When we downloaded it, so we know how fresh it is |
+| `status` / `superseded_by` | Whether a newer AD has replaced it |
+
+Run `python fetch_ads.py` again at any time to refresh the library.
+
+Many recent A320 ADs adopt an EASA AD (the European regulator for Airbus) by reference. Those EASA ADs are a planned add-on.
+
 ## Status
 
-Stage 1 of 7: planning and setup.
+Stage 2 of 7: building the AD library.
