@@ -211,6 +211,8 @@ def easa_chunks(faa_index):
     index = json.loads(EASA_INDEX.read_text(encoding="utf-8"))
     chunks, problems = [], []
     for number, info in sorted(index.items()):
+        if info.get("status") == "cancelled":
+            continue        # EASA withdrew it: nothing to do, no text
         txt = EASA_DIR / f"{number}.txt"
         if not txt.exists():
             problems.append(f"EASA AD {number}: text file missing")
