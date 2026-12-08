@@ -152,13 +152,13 @@ def find_pdf_link(page_html, page_url):
     return urljoin(page_url, html.unescape(best))
 
 
-def get(session, url, quiet=False):
+def get(session, url, quiet=False, retry=True):
     """Download a URL politely. Returns the response, or None if missing.
 
     A server error (code 500 or more) is tried once more after a short
     wait, in case the website just had a hiccup.
     """
-    for attempt in (1, 2):
+    for attempt in ((1, 2) if retry else (1,)):
         time.sleep(PAUSE if attempt == 1 else 5 * PAUSE)
         try:
             response = session.get(url, timeout=60)
@@ -305,7 +305,9 @@ def check_newer_revision(session, number):
     newest = None
     while True:
         candidate = f"{base}R{revision + 1}"
-        page = get(session, f"{SITE}/ad/{candidate}", quiet=True)
+        # No retry here: EASA answers 500 for revisions that don't exist.
+        page = get(session, f"{SITE}/ad/{candidate}", quiet=True,
+                   retry=False)
         if not page or not find_pdf_link(page.text, page.url):
             return newest
         newest = candidate
@@ -343,7 +345,9 @@ def main():
         if revision >= highest.get(base, (-1, ""))[0]:
             highest[base] = (revision, number)
     newer = {}
-    for base, (_, number) in sorted(highest.items()):
+    for done, (base, (_, number)) in enumerate(sorted(highest.items()), 1):
+        if done % 20 == 0:
+            print(f"  checked {done} of {len(highest)}")
         if only and number not in only:
             continue
         # Start from the newest text we hold for this AD family.
