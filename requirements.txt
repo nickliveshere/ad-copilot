@@ -1,0 +1,4 @@
+# Add-ons (packages) this project needs. Install with:
+#   pip install -r requirements.txt
+anthropic      # official library for talking to Claude
+python-dotenv  # reads your secret key from the .env file
