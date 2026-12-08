@@ -222,6 +222,9 @@ def easa_chunks(faa_index):
             continue
 
         adopted_by = info.get("adopted_by_faa", [])
+        # If EASA's site only gave us a later revision's text, cite that
+        # revision, so the planner opens the document the words came from.
+        text_from = info.get("text_from") or number
         subject = info.get("title", "")
         if not subject and adopted_by:
             subject = faa_index.get(adopted_by[0], {}).get("subject", "")
@@ -237,6 +240,7 @@ def easa_chunks(faa_index):
             "models": info.get("models", ""),
             "easa_ads": "",
             "adopted_by": ", ".join(adopted_by),
+            "text_from": text_from,
         }
 
         # The header block (AD number, dates, supersedure, ATA chapter)
@@ -268,9 +272,9 @@ def easa_chunks(faa_index):
                 chunk_id += "+"
             seen.add(chunk_id)
             if label.startswith("("):
-                citation = f"EASA AD {number}, paragraph {label}"
+                citation = f"EASA AD {text_from}, paragraph {label}"
             else:
-                citation = f"EASA AD {number}, {heading}"
+                citation = f"EASA AD {text_from}, {heading}"
             header = f"{citation}. Subject: {subject}"
             chunks.append({
                 "id": chunk_id,

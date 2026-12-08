@@ -151,20 +151,49 @@ def find_pdf_link(page_html, page_url):
     return urljoin(page_url, html.unescape(best))
 
 
-def get(session, url):
-    """Download a URL politely. Returns the response, or None if missing."""
-    time.sleep(PAUSE)
-    try:
-        response = session.get(url, timeout=60)
-    except requests.RequestException as error:
-        print(f"    could not reach {url}: {error}")
-        return None
-    if response.status_code == 404:
-        return None
-    if response.status_code != 200:
+def get(session, url, quiet=False):
+    """Download a URL politely. Returns the response, or None if missing.
+
+    A server error (code 500 or more) is tried once more after a short
+    wait, in case the website just had a hiccup.
+    """
+    for attempt in (1, 2):
+        time.sleep(PAUSE if attempt == 1 else 5 * PAUSE)
+        try:
+            response = session.get(url, timeout=60)
+        except requests.RequestException as error:
+            if not quiet:
+                print(f"    could not reach {url}: {error}")
+            return None
+        if response.status_code < 500:
+            break
+    if response.status_code == 200:
+        return response
+    if response.status_code != 404 and not quiet:
         print(f"    {url} answered {response.status_code}")
-        return None
-    return response
+    return None
+
+
+def find_page(session, number):
+    """Find the web page and PDF link for an EASA AD.
+
+    EASA's site sometimes fails (error 500) on an AD that has since been
+    revised: 2016-0010 fails, 2016-0010R1 works. Then we use the closest
+    later revision and remember that the text comes from it.
+    Returns (number the text is from, page URL, PDF link, page HTML).
+    """
+    base, revision = base_and_revision(number)
+    candidates = [number] + [f"{base}R{r}"
+                             for r in range(revision + 1, revision + 5)]
+    for tried, candidate in enumerate(candidates):
+        page_url = f"{SITE}/ad/{candidate}"
+        page = get(session, page_url, quiet=tried > 0)
+        pdf_url = find_pdf_link(page.text, page_url) if page else None
+        if pdf_url:
+            if candidate != number:
+                print(f"    using the text of revised AD {candidate}")
+            return candidate, page_url, pdf_url, page.text
+    return None
 
 
 # ---------------------------------------------------------------------
@@ -207,17 +236,16 @@ def fetch_one(session, number, adopted_by, old):
     """Download one EASA AD (if we don't have it) and return its record."""
     pdf_path = EASA_DIR / f"{number}.pdf"
     txt_path = EASA_DIR / f"{number}.txt"
-    page_url = f"{SITE}/ad/{number}"
 
     if old and pdf_path.exists() and txt_path.exists():
         record = dict(old)                      # already have it
     else:
         print(f"  downloading EASA AD {number}")
-        page = get(session, page_url)
-        pdf_url = find_pdf_link(page.text, page_url) if page else None
-        if not pdf_url:
-            print(f"    WARNING: no AD found at {page_url}")
+        found = find_page(session, number)
+        if not found:
+            print(f"    WARNING: no AD found for {number} on {SITE}")
             return None
+        text_from, page_url, pdf_url, page_html = found
         pdf = get(session, pdf_url)
         if not pdf or not pdf.content.startswith(b"%PDF"):
             print(f"    WARNING: could not download {pdf_url}")
@@ -226,9 +254,12 @@ def fetch_one(session, number, adopted_by, old):
         text = pdf_to_text(pdf_path)
         txt_path.write_text(text, encoding="utf-8")
 
-        fields = read_page_fields(page_lines(page.text))
+        fields = read_page_fields(page_lines(page_html))
         record = {
             "easa_ad": number,
+            # Usually the same number; a later revision if EASA's page
+            # for this exact revision could not be opened.
+            "text_from": text_from,
             "title": fields.get("Title", ""),
             "issue_date": fields.get("Issue date")
                           or field_from_pdf(text, "Issued"),
@@ -262,7 +293,7 @@ def check_newer_revision(session, number):
     newest = None
     while True:
         candidate = f"{base}R{revision + 1}"
-        page = get(session, f"{SITE}/ad/{candidate}")
+        page = get(session, f"{SITE}/ad/{candidate}", quiet=True)
         if not page or not find_pdf_link(page.text, page.url):
             return newest
         newest = candidate
@@ -303,7 +334,10 @@ def main():
     for base, (_, number) in sorted(highest.items()):
         if only and number not in only:
             continue
-        newer[base] = check_newer_revision(session, number)
+        # Start from the newest text we hold for this AD family.
+        start = max((number, index[number].get("text_from", number)),
+                    key=lambda n: base_and_revision(n)[1])
+        newer[base] = check_newer_revision(session, start)
 
     # Work out the status of every EASA AD we hold.
     superseded_by = {}
@@ -317,10 +351,12 @@ def main():
         latest_known = max((n for n in index if n.startswith(base)),
                            key=lambda n: base_and_revision(n)[1])
         record["newer_revision"] = ""
-        if newer.get(base):
-            record["newer_revision"] = newer[base]
-        elif latest_known != number:
-            record["newer_revision"] = latest_known
+        text_from = record.get("text_from", number)
+        candidates = [n for n in (newer.get(base), latest_known, text_from)
+                      if n and base_and_revision(n)[1] > revision]
+        if candidates:
+            record["newer_revision"] = max(
+                candidates, key=lambda n: base_and_revision(n)[1])
         record["superseded_by"] = superseded_by.get(number, "")
         if record["superseded_by"]:
             record["status"] = "superseded"

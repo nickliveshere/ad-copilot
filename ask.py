@@ -74,7 +74,9 @@ AD, which is not in the library.
 7. If an EASA source is marked REVISED, the FAA AD still requires the \
 revision it names, but say that EASA has issued a newer revision (give its \
 number) that a planner should check. If marked SUPERSEDED, say by which \
-EASA AD.
+EASA AD. If a source says "Text taken from", the FAA AD names an earlier \
+revision whose text was not available: say the steps shown come from that \
+later revision and may differ slightly.
 5. If the paragraphs do not answer the question, say "I could not find \
 this in the AD library" and stop. Never guess.
 6. Write in plain English for a beginner: short sentences, explain \
@@ -201,6 +203,9 @@ def format_sources(hits):
             lines.append(f"Refers to EASA AD: {meta['easa_ads']}")
         if meta.get("adopted_by"):
             lines.append(f"Adopted by FAA AD: {meta['adopted_by']}")
+        if meta.get("text_from", meta["ad_number"]) != meta["ad_number"]:
+            lines.append(f"Text taken from: EASA AD {meta['text_from']} "
+                         f"(the FAA AD names {meta['ad_number']})")
         lines.append(text.split("\n", 1)[-1])      # drop our header line
         lines.append(f"</source {number}>")
         blocks.append("\n".join(lines))
@@ -238,6 +243,9 @@ def print_source_list(hits):
         name = "EASA AD" if meta.get("authority") == "EASA" else "FAA AD"
         print(f"  - {name} {ad} (effective {meta['effective_date']}): "
               f"{meta['source_url']}")
+        if meta.get("text_from", ad) != ad:
+            print(f"    Note: text shown is from revision "
+                  f"{meta['text_from']}; EASA's page for {ad} would not open.")
         if meta["status"] == "superseded":
             print(f"    WARNING: superseded by {name} "
                   f"{meta['superseded_by']}.")
