@@ -30,6 +30,7 @@ MODEL = "claude-haiku-5-5"   # fast and cheap for testing; Sonnet later
 RESULTS = 8                  # how many paragraphs Claude gets to read
 MIN_MATCH = 0.30             # below this, a paragraph is "not about it"
 NEWER_AD_PARAGRAPHS = 3      # extra paragraphs pulled from a newer AD
+ACTIONS_PARAGRAPH = "(g)"    # in FAA ADs, (g) holds the required actions
 
 DISCLAIMER = ("Learning project only: NOT for real maintenance or "
               "airworthiness decisions. Always read the official AD.")
@@ -45,7 +46,10 @@ outside knowledge about aircraft, ADs or regulations.
 (AD 2026-17-01, para (g)). For a summary chunk write (AD 2026-17-01, summary).
 3. If a paragraph is marked SUPERSEDED, say clearly that the AD was \
 replaced and by which AD, and that the newer AD is the one to follow.
-4. If a paragraph says the detailed actions are in an EASA AD, say so.
+4. Many FAA ADs contain no work steps themselves: paragraph (g) just says \
+"comply with EASA AD xxxx". When that is the case, say so plainly: name the \
+EASA AD that holds the work steps, cite the FAA paragraph that says so, and \
+explain that EASA (the European regulator for Airbus) publishes those steps.
 5. If the paragraphs do not answer the question, say "I could not find \
 this in the AD library" and stop. Never guess.
 6. Write in plain English for a beginner: short sentences, explain \
@@ -84,6 +88,21 @@ def retrieve(collection, question):
             if hit[1]["citation"] not in have:
                 hits.append(hit)
                 have.add(hit[1]["citation"])
+
+    # A question like "what do I have to do?" often matches the AD's
+    # description of the problem, not its list of actions. So for every
+    # AD we found, always add its paragraph (g), "Required Actions".
+    ads = []
+    for _, meta, _ in hits:
+        if meta["ad_number"] not in ads:
+            ads.append(meta["ad_number"])
+    for ad in ads:
+        found = collection.get(where={"$and": [
+            {"ad_number": ad}, {"paragraph": ACTIONS_PARAGRAPH}]})
+        for text, meta in zip(found["documents"], found["metadatas"]):
+            if meta["citation"] not in have:
+                hits.append((text, meta, 0.0))
+                have.add(meta["citation"])
     return hits
 
 
