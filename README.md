@@ -47,6 +47,14 @@ python search.py        # type a question, see the 5 best-matching paragraphs
 
 Each paragraph keeps its AD number, paragraph label (e.g. `(h)(2)`), effective date, status, the AD that superseded it, the official source link, and any EASA AD it refers to. Search results warn when an AD is superseded.
 
+## Asking questions (stage 4)
+
+```
+python ask.py           # type a question, get a plain-English answer with citations
+```
+
+`ask.py` finds the 8 best-matching paragraphs, gives them to Claude (`claude-haiku-5-5` while testing) with strict rules: answer only from those paragraphs, cite every fact as `(AD 2026-17-01, para (g))`, and say "I could not find this" rather than guess. If a matching AD has been superseded, it also pulls the newer AD's paragraphs and Claude says which AD replaced it. Below the answer, the script itself (not Claude) lists each AD's official link, superseded warnings and EASA references. Questions with no close match never reach Claude.
+
 ## Status
 
-Stage 3 of 7: searchable AD paragraphs.
+Stage 4 of 7: answers with citations.
