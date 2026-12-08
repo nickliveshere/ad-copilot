@@ -1,0 +1,13 @@
+# Python virtual environment (each computer makes its own)
+.venv/
+
+# Secret keys: never upload these
+.env
+.streamlit/secrets.toml
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Mac system files
+.DS_Store
