@@ -152,13 +152,13 @@ def find_pdf_link(page_html, page_url):
     return urljoin(page_url, html.unescape(best))
 
 
-def get(session, url, quiet=False):
+def get(session, url, quiet=False, retry=True):
     """Download a URL politely. Returns the response, or None if missing.
 
     A server error (code 500 or more) is tried once more after a short
     wait, in case the website just had a hiccup.
     """
-    for attempt in (1, 2):
+    for attempt in ((1, 2) if retry else (1,)):
         time.sleep(PAUSE if attempt == 1 else 5 * PAUSE)
         try:
             response = session.get(url, timeout=60)
@@ -258,11 +258,14 @@ def fetch_one(session, number, adopted_by, old):
             print(f"    WARNING: no AD found for {number} on {SITE}")
             return None
         text_from, page_url, pdf_url, page_html = found
-        pdf = get(session, pdf_url)
-        if not pdf or not pdf.content.startswith(b"%PDF"):
-            print(f"    WARNING: could not download {pdf_url}")
-            return None
-        pdf_path.write_bytes(pdf.content)
+        # A PDF already on disk (e.g. from a run that was stopped before
+        # it saved the index) is reused instead of downloaded again.
+        if not pdf_path.exists():
+            pdf = get(session, pdf_url)
+            if not pdf or not pdf.content.startswith(b"%PDF"):
+                print(f"    WARNING: could not download {pdf_url}")
+                return None
+            pdf_path.write_bytes(pdf.content)
         text = pdf_to_text(pdf_path)
         txt_path.write_text(text, encoding="utf-8")
 
@@ -305,7 +308,9 @@ def check_newer_revision(session, number):
     newest = None
     while True:
         candidate = f"{base}R{revision + 1}"
-        page = get(session, f"{SITE}/ad/{candidate}", quiet=True)
+        # No retry here: EASA answers 500 for revisions that don't exist.
+        page = get(session, f"{SITE}/ad/{candidate}", quiet=True,
+                   retry=False)
         if not page or not find_pdf_link(page.text, page.url):
             return newest
         newest = candidate
@@ -343,7 +348,9 @@ def main():
         if revision >= highest.get(base, (-1, ""))[0]:
             highest[base] = (revision, number)
     newer = {}
-    for base, (_, number) in sorted(highest.items()):
+    for done, (base, (_, number)) in enumerate(sorted(highest.items()), 1):
+        if done % 20 == 0:
+            print(f"  checked {done} of {len(highest)}")
         if only and number not in only:
             continue
         # Start from the newest text we hold for this AD family.
