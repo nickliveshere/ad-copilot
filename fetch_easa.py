@@ -188,13 +188,26 @@ def find_page(session, number):
                              for r in range(revision + 1, revision + 5)]
     for tried, candidate in enumerate(candidates):
         page_url = f"{SITE}/ad/{candidate}"
-        page = get(session, page_url, quiet=tried > 0)
+        # Only the first try gets a retry: EASA also answers 500 for
+        # revisions that don't exist.
+        page = get(session, page_url, quiet=tried > 0, retry=tried == 0)
         pdf_url = find_pdf_link(page.text, page_url) if page else None
         if pdf_url:
             if candidate != number:
                 print(f"    using the text of revised AD {candidate}")
             return candidate, page_url, pdf_url, page.text
     return None
+
+
+def cancellation_notice(session, number):
+    """Return the notice's page URL if EASA has cancelled this AD.
+
+    EASA cancels an AD with a notice numbered like "2020-0236-CN". A
+    cancelled AD no longer has to be done, so its own page stops opening.
+    """
+    base, _ = base_and_revision(number)
+    url = f"{SITE}/ad/{base}-CN"
+    return url if get(session, url, quiet=True, retry=False) else None
 
 
 # ---------------------------------------------------------------------
@@ -249,12 +262,20 @@ def fetch_one(session, number, adopted_by, old):
     pdf_path = EASA_DIR / f"{number}.pdf"
     txt_path = EASA_DIR / f"{number}.txt"
 
-    if old and pdf_path.exists() and txt_path.exists():
+    if old and (old.get("status") == "cancelled"
+                or (pdf_path.exists() and txt_path.exists())):
         record = dict(old)                      # already have it
     else:
         print(f"  downloading EASA AD {number}")
         found = find_page(session, number)
         if not found:
+            notice = cancellation_notice(session, number)
+            if notice:
+                print(f"    EASA has cancelled this AD: {notice}")
+                return {"easa_ad": number, "status": "cancelled",
+                        "page_url": notice, "adopted_by_faa": adopted_by,
+                        "retrieved_at": datetime.now(timezone.utc)
+                        .isoformat(timespec="seconds")}
             print(f"    WARNING: no AD found for {number} on {SITE}")
             return None
         text_from, page_url, pdf_url, page_html = found
@@ -344,6 +365,8 @@ def main():
     print("Checking EASA for newer revisions...")
     highest = {}
     for number in index:
+        if index[number].get("status") == "cancelled":
+            continue
         base, revision = base_and_revision(number)
         if revision >= highest.get(base, (-1, ""))[0]:
             highest[base] = (revision, number)
@@ -373,6 +396,8 @@ def main():
                               record.get("supersedure", "")):
             superseded_by.setdefault(old, number)
     for number, record in index.items():
+        if record.get("status") == "cancelled":
+            continue
         base, revision = base_and_revision(number)
         latest_known = max((n for n in index if n.startswith(base)),
                            key=lambda n: base_and_revision(n)[1])
