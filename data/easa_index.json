@@ -1,0 +1,3172 @@
+{
+  "2013-0310": {
+    "easa_ad": "2013-0310",
+    "title": "",
+    "issue_date": "2013-12-20",
+    "effective_date": "2014-01-03",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2013-0310",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2013_0310_superseded.pdf/AD_2013-0310_1",
+    "retrieved_at": "2026-12-08T14:49:30+00:00",
+    "adopted_by_faa": [
+      "2023-06-08"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2018-0233",
+    "status": "superseded"
+  },
+  "2014-0209": {
+    "easa_ad": "2014-0209",
+    "title": "",
+    "issue_date": "2014-09-19",
+    "effective_date": "2014-10-03",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2014-0209",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2014_0209_superseded.pdf/AD_2014-0209_1",
+    "retrieved_at": "2026-12-08T14:49:39+00:00",
+    "adopted_by_faa": [
+      "2025-20-19"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2015-0135R3": {
+    "easa_ad": "2015-0135R3",
+    "title": "",
+    "issue_date": "2018-03-13",
+    "effective_date": "2018-03-13",
+    "revision": "This AD revises EASA AD 2015-0135R2 dated 23 February 2018.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2015-0135R3",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2015_0135_R3.pdf/AD_2015-0135R3_1",
+    "retrieved_at": "2026-12-08T14:49:47+00:00",
+    "adopted_by_faa": [
+      "2020-01-12"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2016-0010": {
+    "easa_ad": "2016-0010",
+    "text_from": "2016-0010R1",
+    "title": "",
+    "issue_date": "2016-02-16",
+    "effective_date": "2016-02-18",
+    "revision": "This AD revises EASA AD 2016-0010 dated 13 January 2016, which superseded EASA AD 2015-0021 dated 13 February 2015.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2016-0010R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2016_0010_R1_superseded.pdf/AD_2016-0010R1_1",
+    "retrieved_at": "2026-12-08T16:09:12+00:00",
+    "adopted_by_faa": [
+      "2021-05-20"
+    ],
+    "newer_revision": "2016-0010R1",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2016-0105": {
+    "easa_ad": "2016-0105",
+    "text_from": "2016-0105R2",
+    "title": "",
+    "issue_date": "2021-10-08",
+    "effective_date": "2021-10-17",
+    "revision": "This AD revises EASA AD 2016-0105R1 dated 21 September 2018.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2016-0105R2",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2016_0105_R2_superseded.pdf/AD_2016-0105R2_1",
+    "retrieved_at": "2026-12-08T16:09:42+00:00",
+    "adopted_by_faa": [
+      "2025-17-05"
+    ],
+    "newer_revision": "2016-0105R2",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2016-0139": {
+    "easa_ad": "2016-0139",
+    "title": "",
+    "issue_date": "2016-07-14",
+    "effective_date": "2016-07-28",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2016-0139",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2016_0139_superseded.pdf/AD_2016-0139_1",
+    "retrieved_at": "2026-12-08T14:50:03+00:00",
+    "adopted_by_faa": [
+      "2024-04-04"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2023-0150",
+    "status": "superseded"
+  },
+  "2017-0138": {
+    "easa_ad": "2017-0138",
+    "title": "",
+    "issue_date": "2017-08-02",
+    "effective_date": "2017-08-16",
+    "revision": "Not applicable",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2017-0138",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2017_0138_superseded.pdf/AD_2017-0138_1",
+    "retrieved_at": "2026-12-08T14:50:11+00:00",
+    "adopted_by_faa": [
+      "2021-05-20"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2017-0251": {
+    "easa_ad": "2017-0251",
+    "title": "",
+    "issue_date": "2017-12-15",
+    "effective_date": "2017-12-29",
+    "revision": "Not applicable",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2017-0251",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2017_0251_superseded.pdf/AD_2017-0251_1",
+    "retrieved_at": "2026-12-08T14:50:19+00:00",
+    "adopted_by_faa": [
+      "2021-05-20"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2020-0085",
+    "status": "superseded"
+  },
+  "2018-0136": {
+    "easa_ad": "2018-0136",
+    "title": "",
+    "issue_date": "2018-06-26",
+    "effective_date": "2018-07-10",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2018-0136",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2018_0136_superseded.pdf/AD_2018-0136_1",
+    "retrieved_at": "2026-12-08T14:50:28+00:00",
+    "adopted_by_faa": [
+      "2020-26-01",
+      "2022-12-05"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2020-0258",
+    "status": "superseded"
+  },
+  "2018-0233": {
+    "easa_ad": "2018-0233",
+    "text_from": "2018-0233R1",
+    "title": "",
+    "issue_date": "2018-11-28",
+    "effective_date": "2018-12-05",
+    "revision": "This AD revises EASA AD 2018-0233 dated 26 October 2018.",
+    "supersedure": "This AD revises EASA AD 2018-0233 dated 26 October 2018, which superseded EASA AD 2013-0310 dated 20 December 2013.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2018-0233R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2018_0233_R1_superseded.pdf/AD_2018-0233R1_1",
+    "retrieved_at": "2026-12-08T16:09:59+00:00",
+    "adopted_by_faa": [
+      "2023-06-08"
+    ],
+    "newer_revision": "2018-0233R1",
+    "superseded_by": "2018-0233",
+    "status": "superseded"
+  },
+  "2018-0255": {
+    "easa_ad": "2018-0255",
+    "title": "",
+    "issue_date": "2018-11-27",
+    "effective_date": "2018-12-11",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2018-0255",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2018_0255_superseded.pdf/AD_2018-0255_2",
+    "retrieved_at": "2026-12-08T14:50:37+00:00",
+    "adopted_by_faa": [
+      "2021-23-15",
+      "2022-18-09",
+      "2023-20-12"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2022-0026",
+    "status": "superseded"
+  },
+  "2018-0289R1": {
+    "easa_ad": "2018-0289R1",
+    "title": "",
+    "issue_date": "2021-02-10",
+    "effective_date": "2021-02-17",
+    "revision": "This AD revises EASA AD 2018-0289 dated 21 December 2018.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2018-0289R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2018_0289R1_superseded.pdf/AD_2018-0289R1_1",
+    "retrieved_at": "2026-12-08T14:50:45+00:00",
+    "adopted_by_faa": [
+      "2022-02-11"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2019-0098": {
+    "easa_ad": "2019-0098",
+    "title": "",
+    "issue_date": "2019-05-03",
+    "effective_date": "2019-05-17",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2019-0098",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2019_0098.pdf/AD_2019-0098_1",
+    "retrieved_at": "2026-12-08T14:50:53+00:00",
+    "adopted_by_faa": [
+      "2020-03-15"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2019-0106": {
+    "easa_ad": "2019-0106",
+    "title": "",
+    "issue_date": "2019-05-15",
+    "effective_date": "2019-05-29",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2019-0106",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2019_0106_superseded.pdf/AD_2019-0106_1",
+    "retrieved_at": "2026-12-08T14:51:00+00:00",
+    "adopted_by_faa": [
+      "2019-26-11",
+      "2022-18-09",
+      "2023-20-12"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2022-0026",
+    "status": "superseded"
+  },
+  "2019-0122": {
+    "easa_ad": "2019-0122",
+    "title": "",
+    "issue_date": "2019-06-04",
+    "effective_date": "2019-06-18",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2013-0261 dated 28 October 2013.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2019-0122",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2019_0122.pdf/AD_2019-0122_1",
+    "retrieved_at": "2026-12-08T14:51:08+00:00",
+    "adopted_by_faa": [
+      "2020-02-20"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2019-0167": {
+    "easa_ad": "2019-0167",
+    "title": "",
+    "issue_date": "2019-07-15",
+    "effective_date": "2019-07-29",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2019-0167",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2019_0167.pdf/AD_2019-0167_1",
+    "retrieved_at": "2026-12-08T14:51:15+00:00",
+    "adopted_by_faa": [
+      "2020-05-14"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2019-0173": {
+    "easa_ad": "2019-0173",
+    "title": "",
+    "issue_date": "2019-07-18",
+    "effective_date": "2019-08-01",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2019-0173",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2019-0173_superseded.pdf/AD_2019-0173_1",
+    "retrieved_at": "2026-12-08T14:51:23+00:00",
+    "adopted_by_faa": [
+      "2020-06-10",
+      "2023-18-02"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2023-0009",
+    "status": "superseded"
+  },
+  "2019-0196": {
+    "easa_ad": "2019-0196",
+    "title": "",
+    "issue_date": "2019-08-14",
+    "effective_date": "2019-08-28",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2015-0219 dated 03 November 2015.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2019-0196",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2019_0196.pdf/AD_2019-0196_1",
+    "retrieved_at": "2026-12-08T14:51:30+00:00",
+    "adopted_by_faa": [
+      "2020-07-18"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2019-0197": {
+    "easa_ad": "2019-0197",
+    "text_from": "2019-0197R1",
+    "title": "",
+    "issue_date": "2020-10-14",
+    "effective_date": "2020-10-21",
+    "revision": "This AD revises EASA AD 2019-0197 dated 11 July 2019.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2019-0197R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2019_0197_R1.pdf/AD_2019-0197R1_1",
+    "retrieved_at": "2026-12-08T16:10:15+00:00",
+    "adopted_by_faa": [
+      "2020-05-17"
+    ],
+    "newer_revision": "2019-0197R1",
+    "superseded_by": "",
+    "status": "revised"
+  },
+  "2019-0227": {
+    "easa_ad": "2019-0227",
+    "title": "",
+    "issue_date": "2019-09-11",
+    "effective_date": "2019-09-25",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2019-0227",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2019_0227.pdf/AD_2019-0227_1",
+    "retrieved_at": "2026-12-08T14:51:39+00:00",
+    "adopted_by_faa": [
+      "2020-05-19"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2019-0232": {
+    "easa_ad": "2019-0232",
+    "title": "",
+    "issue_date": "2019-09-16",
+    "effective_date": "2019-09-30",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2019-0232",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2019_0232.pdf/AD_2019-0232_2",
+    "retrieved_at": "2026-12-08T14:51:45+00:00",
+    "adopted_by_faa": [
+      "2020-05-15"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2019-0233": {
+    "easa_ad": "2019-0233",
+    "title": "",
+    "issue_date": "2019-09-19",
+    "effective_date": "2019-10-02",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2019-0233",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2019_0233_C1_superseded.pdf/AD_2019-0233_1",
+    "retrieved_at": "2026-12-08T14:51:53+00:00",
+    "adopted_by_faa": [
+      "2020-05-16",
+      "2024-06-07"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2019-0256": {
+    "easa_ad": "2019-0256",
+    "title": "",
+    "issue_date": "2019-10-17",
+    "effective_date": "2019-10-31",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2017-0221R1 dated 15 December 2017.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2019-0256",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2019_0256_superseded.pdf/AD_2019-0256_1",
+    "retrieved_at": "2026-12-08T14:52:01+00:00",
+    "adopted_by_faa": [
+      "2020-21-10"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2019-0279R1": {
+    "easa_ad": "2019-0279R1",
+    "title": "",
+    "issue_date": "2020-02-05",
+    "effective_date": "2020-02-12",
+    "revision": "This AD revises EASA AD 2019-0279 dated 15 November 2019.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2019-0279R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2019_0279R1.pdf/AD_2019-0279R1_1",
+    "retrieved_at": "2026-12-08T14:52:08+00:00",
+    "adopted_by_faa": [
+      "2020-12-16"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2019-0309": {
+    "easa_ad": "2019-0309",
+    "title": "",
+    "issue_date": "2019-12-19",
+    "effective_date": "2020-01-02",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2019-0309",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2019_0309.pdf/AD_2019-0309_1",
+    "retrieved_at": "2026-12-08T14:52:14+00:00",
+    "adopted_by_faa": [
+      "2020-01-12"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2019-0316": {
+    "easa_ad": "2019-0316",
+    "title": "",
+    "issue_date": "2019-12-23",
+    "effective_date": "2020-01-06",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2019-0316",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2019_0316_superseded.pdf/AD_2019-0316_1",
+    "retrieved_at": "2026-12-08T14:52:22+00:00",
+    "adopted_by_faa": [
+      "2020-01-17",
+      "2020-25-03",
+      "2021-03-05"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2020-0005": {
+    "easa_ad": "2020-0005",
+    "text_from": "2020-0005R1",
+    "title": "",
+    "issue_date": "2023-08-17",
+    "effective_date": "2023-08-24",
+    "revision": "This AD revises EASA AD 2020-0005 dated 13 January 2020.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0005R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0005_R1.pdf/AD_2020-0005R1_1",
+    "retrieved_at": "2026-12-08T16:10:33+00:00",
+    "adopted_by_faa": [
+      "2020-17-03"
+    ],
+    "newer_revision": "2020-0005R1",
+    "superseded_by": "",
+    "status": "revised"
+  },
+  "2020-0019": {
+    "easa_ad": "2020-0019",
+    "title": "",
+    "issue_date": "2020-02-05",
+    "effective_date": "2020-02-19",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0019",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0019.pdf/AD_2020-0019_1",
+    "retrieved_at": "2026-12-08T14:52:31+00:00",
+    "adopted_by_faa": [
+      "2020-19-03"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2020-0030": {
+    "easa_ad": "2020-0030",
+    "title": "",
+    "issue_date": "2020-02-18",
+    "effective_date": "2020-03-03",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2014-0259 dated 05 December 2014.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0030",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0030.pdf/AD_2020-0030_1",
+    "retrieved_at": "2026-12-08T14:52:37+00:00",
+    "adopted_by_faa": [
+      "2020-18-07"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2020-0034": {
+    "easa_ad": "2020-0034",
+    "title": "",
+    "issue_date": "2020-02-25",
+    "effective_date": "2020-03-10",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2017-0170 dated 07 September 2017.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0034",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0034_superseded.pdf/AD_2020-0034_1",
+    "retrieved_at": "2026-12-08T14:52:45+00:00",
+    "adopted_by_faa": [
+      "2020-21-10",
+      "2023-05-02"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2022-0102",
+    "status": "superseded"
+  },
+  "2020-0036": {
+    "easa_ad": "2020-0036",
+    "text_from": "2020-0036R1",
+    "title": "",
+    "issue_date": "2020-06-24",
+    "effective_date": "2020-07-01",
+    "revision": "This AD revises EASA AD 2020-0036 dated 26 February 2020.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0036R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0036_R1_superseded.pdf/AD_2020-0036R1_1",
+    "retrieved_at": "2026-12-08T16:10:50+00:00",
+    "adopted_by_faa": [
+      "2020-20-05",
+      "2023-13-10"
+    ],
+    "newer_revision": "2020-0036R1",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2020-0036R1": {
+    "easa_ad": "2020-0036R1",
+    "title": "",
+    "issue_date": "2020-06-24",
+    "effective_date": "2020-07-01",
+    "revision": "This AD revises EASA AD 2020-0036 dated 26 February 2020.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0036R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0036_R1_superseded.pdf/AD_2020-0036R1_1",
+    "retrieved_at": "2026-12-08T14:52:56+00:00",
+    "adopted_by_faa": [
+      "2020-20-05",
+      "2022-09-16",
+      "2023-13-10"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2022-0085",
+    "status": "superseded"
+  },
+  "2020-0037": {
+    "easa_ad": "2020-0037",
+    "title": "",
+    "issue_date": "2020-02-28",
+    "effective_date": "2020-03-12",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0037",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0037_C1.pdf/AD_2020-0037_1",
+    "retrieved_at": "2026-12-08T14:53:02+00:00",
+    "adopted_by_faa": [
+      "2020-18-06"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2020-0040R1": {
+    "easa_ad": "2020-0040R1",
+    "title": "",
+    "issue_date": "2020-06-16",
+    "effective_date": "2020-06-23",
+    "revision": "This AD revises EASA AD 2020-0040 dated 28 February 2020.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0040R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0040R1.pdf/AD_2020-0040R1_1",
+    "retrieved_at": "2026-12-08T14:53:09+00:00",
+    "adopted_by_faa": [
+      "2020-22-06"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2020-0052": {
+    "easa_ad": "2020-0052",
+    "title": "",
+    "issue_date": "2020-03-10",
+    "effective_date": "2020-03-24",
+    "revision": "Not applicable",
+    "supersedure": "Not applicable",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0052",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0052.pdf/AD_2020-0052_1",
+    "retrieved_at": "2026-12-08T14:53:16+00:00",
+    "adopted_by_faa": [
+      "2020-14-05"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2020-0053": {
+    "easa_ad": "2020-0053",
+    "title": "",
+    "issue_date": "2020-03-10",
+    "effective_date": "2020-03-31",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0053",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0053.pdf/AD_2020-0053_1",
+    "retrieved_at": "2026-12-08T14:53:22+00:00",
+    "adopted_by_faa": [
+      "2020-07-10"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2020-0067": {
+    "easa_ad": "2020-0067",
+    "title": "",
+    "issue_date": "2020-03-23",
+    "effective_date": "2020-04-06",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2018-0180 dated 27 August 2018.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0067",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0067_superseded.pdf/AD_2020-0067_1",
+    "retrieved_at": "2026-12-08T14:53:30+00:00",
+    "adopted_by_faa": [
+      "2020-22-16",
+      "2023-04-06"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2022-0091",
+    "status": "superseded"
+  },
+  "2020-0073": {
+    "easa_ad": "2020-0073",
+    "title": "",
+    "issue_date": "2020-03-26",
+    "effective_date": "2020-04-02",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0073",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0073_superseded.pdf/AD_2020-0073_1",
+    "retrieved_at": "2026-12-08T14:53:38+00:00",
+    "adopted_by_faa": [
+      "2020-06-18",
+      "2025-16-10"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2024-0203",
+    "status": "superseded"
+  },
+  "2020-0080": {
+    "easa_ad": "2020-0080",
+    "title": "",
+    "issue_date": "2020-04-01",
+    "effective_date": "2020-04-15",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2019-0056 dated 19 March 2019.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0080",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0080_superseded.pdf/AD_2020-0080_1",
+    "retrieved_at": "2026-12-08T14:53:46+00:00",
+    "adopted_by_faa": [
+      "2020-21-11",
+      "2022-22-10"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2022-0082",
+    "status": "superseded"
+  },
+  "2020-0085": {
+    "easa_ad": "2020-0085",
+    "text_from": "2020-0085R1",
+    "title": "",
+    "issue_date": "2021-08-06",
+    "effective_date": "2021-08-13",
+    "revision": "This AD revises EASA AD 2020-0085 dated 06 April 2020.",
+    "supersedure": "This AD revises EASA AD 2020-0085 dated 06 April 2020, which superseded EASA AD 2017-0251 dated 15 December 2017.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0085R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0085R1.pdf/AD_2020-0085R1_1",
+    "retrieved_at": "2026-12-08T16:11:08+00:00",
+    "adopted_by_faa": [
+      "2021-05-20"
+    ],
+    "newer_revision": "2020-0085R1",
+    "superseded_by": "2020-0085",
+    "status": "superseded"
+  },
+  "2020-0103": {
+    "easa_ad": "2020-0103",
+    "title": "",
+    "issue_date": "2020-05-08",
+    "effective_date": "2020-05-21",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0103",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0103_C1.pdf/AD_2020-0103_1",
+    "retrieved_at": "2026-12-08T14:53:55+00:00",
+    "adopted_by_faa": [
+      "2021-02-17"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2020-0118": {
+    "easa_ad": "2020-0118",
+    "title": "",
+    "issue_date": "2020-05-22",
+    "effective_date": "2020-06-05",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0118",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0118_superseded.pdf/AD_2020-0118_1",
+    "retrieved_at": "2026-12-08T14:54:08+00:00",
+    "adopted_by_faa": [
+      "2020-12-11",
+      "2022-24-14"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2022-0096",
+    "status": "superseded"
+  },
+  "2020-0122": {
+    "easa_ad": "2020-0122",
+    "title": "",
+    "issue_date": "2020-05-29",
+    "effective_date": "2020-06-12",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0122",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0122.pdf/AD_2020-0122_1",
+    "retrieved_at": "2026-12-08T14:54:15+00:00",
+    "adopted_by_faa": [
+      "2021-09-01"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2020-0130": {
+    "easa_ad": "2020-0130",
+    "title": "",
+    "issue_date": "2020-06-08",
+    "effective_date": "2020-06-22",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0130",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0130.pdf/AD_2020-0130_1",
+    "retrieved_at": "2026-12-08T14:54:22+00:00",
+    "adopted_by_faa": [
+      "2020-14-08"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2020-0133": {
+    "easa_ad": "2020-0133",
+    "title": "",
+    "issue_date": "2020-06-10",
+    "effective_date": "2020-06-24",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0133",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0133_superseded.pdf/AD_2020-0133_1",
+    "retrieved_at": "2026-12-08T14:54:28+00:00",
+    "adopted_by_faa": [
+      "2020-16-01",
+      "2021-18-04",
+      "2022-04-08"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2021-0049",
+    "status": "superseded"
+  },
+  "2020-0148": {
+    "easa_ad": "2020-0148",
+    "title": "",
+    "issue_date": "2020-07-06",
+    "effective_date": "2020-07-20",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0148",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0148.pdf/AD_2020-0148_1",
+    "retrieved_at": "2026-12-08T14:54:34+00:00",
+    "adopted_by_faa": [
+      "2020-17-01"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2020-0153": {
+    "easa_ad": "2020-0153",
+    "title": "",
+    "issue_date": "2020-07-10",
+    "effective_date": "2020-07-24",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2014-0177 dated 25 July 2014.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0153",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0153.pdf/AD_2020-0153_1",
+    "retrieved_at": "2026-12-08T14:54:41+00:00",
+    "adopted_by_faa": [
+      "2020-26-15"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2020-0155": {
+    "easa_ad": "2020-0155",
+    "title": "",
+    "issue_date": "2020-07-14",
+    "effective_date": "2020-07-21",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0155",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0155.pdf/AD_2020-0155_1",
+    "retrieved_at": "2026-12-08T14:54:47+00:00",
+    "adopted_by_faa": [
+      "2020-22-08"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2020-0165": {
+    "easa_ad": "2020-0165",
+    "title": "",
+    "issue_date": "2020-07-23",
+    "effective_date": "2020-08-06",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0165",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0165.pdf/AD_2020-0165_1",
+    "retrieved_at": "2026-12-08T14:54:54+00:00",
+    "adopted_by_faa": [
+      "2021-07-01"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2020-0174": {
+    "easa_ad": "2020-0174",
+    "title": "",
+    "issue_date": "2020-08-05",
+    "effective_date": "2020-08-19",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2019-0012 dated 24 January 2019.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0174",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0174_superseded.pdf/AD_2020-0174_1",
+    "retrieved_at": "2026-12-08T14:55:02+00:00",
+    "adopted_by_faa": [
+      "2021-22-04",
+      "2022-24-13"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2021-0229",
+    "status": "superseded"
+  },
+  "2020-0176": {
+    "easa_ad": "2020-0176",
+    "title": "",
+    "issue_date": "2020-08-05",
+    "effective_date": "2020-08-19",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0176",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0176.pdf/AD_2020-0176_1",
+    "retrieved_at": "2026-12-08T14:55:09+00:00",
+    "adopted_by_faa": [
+      "2020-18-10"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2020-0193": {
+    "easa_ad": "2020-0193",
+    "title": "",
+    "issue_date": "2020-09-07",
+    "effective_date": "2020-09-21",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0193",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0193.pdf/AD_2020-0193_1",
+    "retrieved_at": "2026-12-08T14:55:17+00:00",
+    "adopted_by_faa": [
+      "2020-21-09"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2020-0218": {
+    "easa_ad": "2020-0218",
+    "title": "",
+    "issue_date": "2020-10-12",
+    "effective_date": "2020-10-26",
+    "revision": "Not applicable",
+    "supersedure": "Not applicable",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0218",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0218.pdf/AD_2020-0218_1",
+    "retrieved_at": "2026-12-08T14:55:23+00:00",
+    "adopted_by_faa": [
+      "2021-10-29"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2020-0219": {
+    "easa_ad": "2020-0219",
+    "title": "",
+    "issue_date": "2020-10-12",
+    "effective_date": "2020-10-26",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0219",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0219_superseded.pdf/AD_2020-0219_1",
+    "retrieved_at": "2026-12-08T14:55:32+00:00",
+    "adopted_by_faa": [
+      "2021-16-01",
+      "2023-04-06"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2022-0091",
+    "status": "superseded"
+  },
+  "2020-0222": {
+    "easa_ad": "2020-0222",
+    "title": "",
+    "issue_date": "2020-10-14",
+    "effective_date": "2020-10-28",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0222",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0222.pdf/AD_2020-0222_1",
+    "retrieved_at": "2026-12-08T14:55:39+00:00",
+    "adopted_by_faa": [
+      "2021-17-04"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2020-0250": {
+    "easa_ad": "2020-0250",
+    "title": "",
+    "issue_date": "2020-11-11",
+    "effective_date": "2020-11-25",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0250",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0250.pdf/AD_2020-0250_1",
+    "retrieved_at": "2026-12-08T14:55:49+00:00",
+    "adopted_by_faa": [
+      "2021-09-19"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2020-0258": {
+    "easa_ad": "2020-0258",
+    "title": "",
+    "issue_date": "2020-11-19",
+    "effective_date": "2020-12-02",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2018-0136 dated 26 June 2018.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0258",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0258_C1_superseded.pdf/AD_2020-0258_1",
+    "retrieved_at": "2026-12-08T14:55:56+00:00",
+    "adopted_by_faa": [
+      "2020-26-01",
+      "2022-12-05"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2021-0175",
+    "status": "superseded"
+  },
+  "2020-0270": {
+    "easa_ad": "2020-0270",
+    "title": "",
+    "issue_date": "2020-12-07",
+    "effective_date": "2020-12-21",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2015-0080 dated 07 May 2015.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0270",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0270_superseded.pdf/AD_2020-0270_1",
+    "retrieved_at": "2026-12-08T14:56:04+00:00",
+    "adopted_by_faa": [
+      "2022-07-08",
+      "2023-05-02"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2022-0102",
+    "status": "superseded"
+  },
+  "2020-0274": {
+    "easa_ad": "2020-0274",
+    "title": "",
+    "issue_date": "2020-12-10",
+    "effective_date": "2020-12-24",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0274",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0274_superseded.pdf/AD_2020-0274_1",
+    "retrieved_at": "2026-12-08T14:56:13+00:00",
+    "adopted_by_faa": [
+      "2021-20-08"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2023-0196",
+    "status": "superseded"
+  },
+  "2020-0280": {
+    "easa_ad": "2020-0280",
+    "title": "",
+    "issue_date": "2020-12-14",
+    "effective_date": "2020-12-28",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2014-0278 dated 19 December 2014.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2020-0280",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2020_0280.pdf/AD_2020-0280_1",
+    "retrieved_at": "2026-12-08T14:56:19+00:00",
+    "adopted_by_faa": [
+      "2017-17-03"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2021-0002": {
+    "easa_ad": "2021-0002",
+    "text_from": "2021-0002R1",
+    "title": "",
+    "issue_date": "2022-02-16",
+    "effective_date": "2022-02-23",
+    "revision": "This AD revises EASA AD 2021-0002 dated 06 January 2021.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0002R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0002_R1.pdf/AD_2021-0002R1_1",
+    "retrieved_at": "2026-12-08T16:14:47+00:00",
+    "adopted_by_faa": [
+      "2021-03-05"
+    ],
+    "newer_revision": "2021-0002R1",
+    "superseded_by": "",
+    "status": "revised"
+  },
+  "2021-0049": {
+    "easa_ad": "2021-0049",
+    "title": "",
+    "issue_date": "2021-02-18",
+    "effective_date": "2021-03-04",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2020-0133 dated 10 June 2020.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0049",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0049.pdf/AD_2021-0049_1",
+    "retrieved_at": "2026-12-08T14:56:28+00:00",
+    "adopted_by_faa": [
+      "2021-18-04",
+      "2022-04-08"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2021-0108": {
+    "easa_ad": "2021-0108",
+    "title": "",
+    "issue_date": "2021-04-20",
+    "effective_date": "2021-05-04",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0108",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0108_superseded.pdf/AD_2021-0108_1",
+    "retrieved_at": "2026-12-08T14:56:35+00:00",
+    "adopted_by_faa": [
+      "2022-04-03",
+      "2023-04-06"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2022-0091",
+    "status": "superseded"
+  },
+  "2021-0111": {
+    "easa_ad": "2021-0111",
+    "text_from": "2021-0111R1",
+    "title": "",
+    "issue_date": "2021-08-05",
+    "effective_date": "2021-08-12",
+    "revision": "This AD revises EASA AD 2021-0111 dated 22 April 2021.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0111R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0111R1.pdf/AD_2021-0111R1_1",
+    "retrieved_at": "2026-12-08T16:15:04+00:00",
+    "adopted_by_faa": [
+      "2021-11-06"
+    ],
+    "newer_revision": "2021-0111R1",
+    "superseded_by": "",
+    "status": "revised"
+  },
+  "2021-0115": {
+    "easa_ad": "2021-0115",
+    "text_from": "2021-0115R1",
+    "title": "",
+    "issue_date": "2021-07-05",
+    "effective_date": "2021-07-12",
+    "revision": "This AD revises EASA Emergency AD 2021-0115-E dated 23 April 2021.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0115R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0115R1.pdf/AD_2021-0115R1_1",
+    "retrieved_at": "2026-12-08T16:15:20+00:00",
+    "adopted_by_faa": [
+      "2021-10-04"
+    ],
+    "newer_revision": "2021-0115R1",
+    "superseded_by": "",
+    "status": "revised"
+  },
+  "2021-0140": {
+    "easa_ad": "2021-0140",
+    "title": "",
+    "issue_date": "2021-06-14",
+    "effective_date": "2021-06-28",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0140",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0140_superseded.pdf/AD_2021-0140_1",
+    "retrieved_at": "2026-12-08T14:56:48+00:00",
+    "adopted_by_faa": [
+      "2022-09-16",
+      "2023-13-10"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2022-0085",
+    "status": "superseded"
+  },
+  "2021-0150": {
+    "easa_ad": "2021-0150",
+    "title": "",
+    "issue_date": "2021-06-25",
+    "effective_date": "2021-06-28",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0150",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0150_C1_superseded.pdf/AD_2021-0150_1",
+    "retrieved_at": "2026-12-08T14:57:04+00:00",
+    "adopted_by_faa": [
+      "2021-14-08",
+      "2022-22-11"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2022-0028",
+    "status": "superseded"
+  },
+  "2021-0166": {
+    "easa_ad": "2021-0166",
+    "text_from": "2021-0166R1",
+    "title": "",
+    "issue_date": "2022-12-22",
+    "effective_date": "2022-12-29",
+    "revision": "This AD revises EASA AD 2021-0166 dated 13 July 2021, including its Correction dated 30 July 2022.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0166R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0166R1.pdf/AD_2021-0166R1_1",
+    "retrieved_at": "2026-12-08T16:15:36+00:00",
+    "adopted_by_faa": [
+      "2022-10-08",
+      "2023-14-05"
+    ],
+    "newer_revision": "2021-0166R1",
+    "superseded_by": "",
+    "status": "revised"
+  },
+  "2021-0166R1": {
+    "easa_ad": "2021-0166R1",
+    "title": "",
+    "issue_date": "2022-12-22",
+    "effective_date": "2022-12-29",
+    "revision": "This AD revises EASA AD 2021-0166 dated 13 July 2021, including its Correction dated 30 July 2022.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0166R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0166R1.pdf/AD_2021-0166R1_1",
+    "retrieved_at": "2026-12-08T14:57:13+00:00",
+    "adopted_by_faa": [
+      "2023-14-05"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2021-0167": {
+    "easa_ad": "2021-0167",
+    "title": "",
+    "issue_date": "2021-07-14",
+    "effective_date": "2021-07-28",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2017-0117 dated 07 July 2017.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0167",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0167.pdf/AD_2021-0167_1",
+    "retrieved_at": "2026-12-08T14:57:18+00:00",
+    "adopted_by_faa": [
+      "2022-06-21"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2021-0172": {
+    "easa_ad": "2021-0172",
+    "title": "",
+    "issue_date": "2021-07-20",
+    "effective_date": "2021-08-03",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes AD 2021-0045 dated 16 February 2021.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0172",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0172_superseded.pdf/AD_2021-0172_2",
+    "retrieved_at": "2026-12-08T14:57:26+00:00",
+    "adopted_by_faa": [
+      "2022-06-02",
+      "2023-05-14"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2021-0175": {
+    "easa_ad": "2021-0175",
+    "title": "",
+    "issue_date": "2021-07-23",
+    "effective_date": "2021-08-05",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2020-0258 dated 18 November 2020, including its Correction dated 19 November 2020.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0175",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0175_C1.pdf/AD_2021-0175_1",
+    "retrieved_at": "2026-12-08T14:57:32+00:00",
+    "adopted_by_faa": [
+      "2022-12-05"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2021-0177": {
+    "easa_ad": "2021-0177",
+    "text_from": "2021-0177R3",
+    "title": "",
+    "issue_date": "2025-07-15",
+    "effective_date": "2025-07-22",
+    "revision": "This AD revises EASA AD 2021-0177R2 dated 27 May 2025.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0177R3",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0177R3.pdf/AD_2021-0177R3_1",
+    "retrieved_at": "2026-12-08T16:16:19+00:00",
+    "adopted_by_faa": [
+      "2021-18-08"
+    ],
+    "newer_revision": "2021-0177R3",
+    "superseded_by": "",
+    "status": "revised"
+  },
+  "2021-0177R1": {
+    "easa_ad": "2021-0177R1",
+    "text_from": "2021-0177R3",
+    "title": "",
+    "issue_date": "2025-07-15",
+    "effective_date": "2025-07-22",
+    "revision": "This AD revises EASA AD 2021-0177R2 dated 27 May 2025.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0177R3",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0177R3.pdf/AD_2021-0177R3_1",
+    "retrieved_at": "2026-12-08T16:16:49+00:00",
+    "adopted_by_faa": [
+      "2021-23-05"
+    ],
+    "newer_revision": "2021-0177R3",
+    "superseded_by": "",
+    "status": "revised"
+  },
+  "2021-0183R1": {
+    "easa_ad": "2021-0183R1",
+    "title": "",
+    "issue_date": "2021-09-20",
+    "effective_date": "2021-09-27",
+    "revision": "This AD revises EASA AD 2021-0183 dated 04 August 2021.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0183R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0183R1_superseded.pdf/AD_2021-0183R1_1",
+    "retrieved_at": "2026-12-08T14:57:46+00:00",
+    "adopted_by_faa": [
+      "2022-24-05"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2021-0227": {
+    "easa_ad": "2021-0227",
+    "title": "",
+    "issue_date": "2021-10-11",
+    "effective_date": "2021-10-25",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0227",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0227_superseded.pdf/AD_2021-0227_1",
+    "retrieved_at": "2026-12-08T14:57:54+00:00",
+    "adopted_by_faa": [
+      "2022-08-08"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2021-0228": {
+    "easa_ad": "2021-0228",
+    "title": "",
+    "issue_date": "2021-10-12",
+    "effective_date": "2021-10-26",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2018-0218 issued 11 October 2018, including its Correction dated 26 October 2018.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0228",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0228.pdf/AD_2021-0228_1",
+    "retrieved_at": "2026-12-08T14:57:59+00:00",
+    "adopted_by_faa": [
+      "2022-14-01"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2021-0229": {
+    "easa_ad": "2021-0229",
+    "title": "",
+    "issue_date": "2021-11-05",
+    "effective_date": "2021-11-19",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2020-0174 dated 05 August 2020.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0229",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0229.pdf/AD_2021-0229_1",
+    "retrieved_at": "2026-12-08T14:58:07+00:00",
+    "adopted_by_faa": [
+      "2022-24-13"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2021-0236": {
+    "easa_ad": "2021-0236",
+    "title": "",
+    "issue_date": "2021-10-29",
+    "effective_date": "2021-11-12",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0236",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0236.pdf/AD_2021-0236_1",
+    "retrieved_at": "2026-12-08T14:58:14+00:00",
+    "adopted_by_faa": [
+      "2023-01-01"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2021-0241": {
+    "easa_ad": "2021-0241",
+    "title": "",
+    "issue_date": "2021-11-08",
+    "effective_date": "2021-11-22",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2017-0099 dated 08 June 2017.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0241",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0241_superseded.pdf/AD_2021-0241_1",
+    "retrieved_at": "2026-12-08T14:58:23+00:00",
+    "adopted_by_faa": [
+      "2022-14-10",
+      "2024-12-01"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2023-0205",
+    "status": "superseded"
+  },
+  "2021-0242": {
+    "easa_ad": "2021-0242",
+    "title": "",
+    "issue_date": "2021-11-08",
+    "effective_date": "2021-11-22",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2016-0238 dated 02 December 2016, including its Correction dated 04 January 2017.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0242",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0242.pdf/AD_2021-0242_2",
+    "retrieved_at": "2026-12-08T14:58:29+00:00",
+    "adopted_by_faa": [
+      "2022-22-04",
+      "2025-23-09"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2021-0256": {
+    "easa_ad": "2021-0256",
+    "title": "",
+    "issue_date": "2021-11-16",
+    "effective_date": "2021-11-30",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0256",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0256_superseded.pdf/AD_2021-0256_1",
+    "retrieved_at": "2026-12-08T14:58:37+00:00",
+    "adopted_by_faa": [
+      "2021-25-14"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2024-0027",
+    "status": "superseded"
+  },
+  "2021-0263": {
+    "easa_ad": "2021-0263",
+    "title": "",
+    "issue_date": "2021-11-19",
+    "effective_date": "2021-12-03",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0263",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0263.pdf/AD_2021-0263_1",
+    "retrieved_at": "2026-12-08T14:58:43+00:00",
+    "adopted_by_faa": [
+      "2022-19-10"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2021-0279": {
+    "easa_ad": "2021-0279",
+    "title": "",
+    "issue_date": "2021-12-15",
+    "effective_date": "2021-12-29",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2021-0279",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0279.pdf/AD_2021-0279_2",
+    "retrieved_at": "2026-12-08T14:58:49+00:00",
+    "adopted_by_faa": [
+      "2022-18-05"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2022-0026": {
+    "easa_ad": "2022-0026",
+    "title": "",
+    "issue_date": "2022-02-16",
+    "effective_date": "2022-03-02",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2018-0255 dated 27 November 2018 and EASA AD 2019-0106 dated 15 May 2019.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2022-0026",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2022_0026_superseded.pdf/AD_2022-0026_2",
+    "retrieved_at": "2026-12-08T14:58:59+00:00",
+    "adopted_by_faa": [
+      "2022-18-09"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2023-0029",
+    "status": "superseded"
+  },
+  "2022-0028": {
+    "easa_ad": "2022-0028",
+    "title": "",
+    "issue_date": "2022-02-22",
+    "effective_date": "2022-03-08",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2021-0150 dated 21 June 2021, including its correction dated 25 June 2021.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2022-0028",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2022_0028.pdf/AD_2022-0028_1",
+    "retrieved_at": "2026-12-08T14:59:05+00:00",
+    "adopted_by_faa": [
+      "2022-22-11"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2022-0032": {
+    "easa_ad": "2022-0032",
+    "text_from": "2022-0032R1",
+    "title": "",
+    "issue_date": "2022-07-29",
+    "effective_date": "2022-08-05",
+    "revision": "This AD revises EASA AD 2022-0032 dated 03 March 2022.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2022-0032R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2022_0032_R1_superseded.pdf/AD_2022-0032R1_1",
+    "retrieved_at": "2026-12-08T16:18:18+00:00",
+    "adopted_by_faa": [
+      "2022-07-15",
+      "2023-25-05"
+    ],
+    "newer_revision": "2022-0032R1",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2022-0082": {
+    "easa_ad": "2022-0082",
+    "title": "",
+    "issue_date": "2022-05-10",
+    "effective_date": "2022-05-24",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2020-0080 dated 01 April 2020.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2022-0082",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2022_0082_superseded.pdf/AD_2022-0082_1",
+    "retrieved_at": "2026-12-08T14:59:16+00:00",
+    "adopted_by_faa": [
+      "2022-22-10",
+      "2025-02-04"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2024-0066",
+    "status": "superseded"
+  },
+  "2022-0085": {
+    "easa_ad": "2022-0085",
+    "title": "",
+    "issue_date": "2022-05-12",
+    "effective_date": "2022-05-26",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2020-0036R1 dated 24 June 2020 and EASA AD 2021-0140 dated 14 June 2021.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2022-0085",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2022_0085_superseded.pdf/AD_2022-0085_1",
+    "retrieved_at": "2026-12-08T14:59:25+00:00",
+    "adopted_by_faa": [
+      "2023-13-10",
+      "2025-03-06"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2024-0031",
+    "status": "superseded"
+  },
+  "2022-0089": {
+    "easa_ad": "2022-0089",
+    "title": "",
+    "issue_date": "2022-05-17",
+    "effective_date": "2022-05-31",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2022-0089",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2022_0089.pdf/AD_2022-0089_1",
+    "retrieved_at": "2026-12-08T14:59:31+00:00",
+    "adopted_by_faa": [
+      "2022-24-03"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2022-0090": {
+    "easa_ad": "2022-0090",
+    "title": "",
+    "issue_date": "2022-05-18",
+    "effective_date": "2022-06-01",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2022-0090",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2022_0090.pdf/AD_2022-0090_1",
+    "retrieved_at": "2026-12-08T14:59:36+00:00",
+    "adopted_by_faa": [
+      "2023-02-11"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2022-0091": {
+    "easa_ad": "2022-0091",
+    "title": "",
+    "issue_date": "2022-05-20",
+    "effective_date": "2022-06-03",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2020-0067 dated 23 March 2020, EASA AD 2020-0219 dated 12 October 2020 and EASA AD 2021-0108 dated 20 April 2021.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2022-0091",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2022_0091_superseded.pdf/AD_2022-0091_1",
+    "retrieved_at": "2026-12-08T14:59:44+00:00",
+    "adopted_by_faa": [
+      "2023-04-06",
+      "2024-19-13"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2024-0030",
+    "status": "superseded"
+  },
+  "2022-0096": {
+    "easa_ad": "2022-0096",
+    "text_from": "2022-0096R2",
+    "title": "",
+    "issue_date": "2024-04-12",
+    "effective_date": "2024-04-19",
+    "revision": "This AD revises EASA AD 2022-0096 R1 dated 23 November 2022.",
+    "supersedure": "This AD revises EASA AD 2022-0096 R1 dated 23 November 2022. The original issue of this AD superseded EASA AD 2020-0118 dated 22 May 2020.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2022-0096R2",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2022_0096_R2_superseded.pdf/AD_2022-0096R2_1",
+    "retrieved_at": "2026-12-08T16:18:47+00:00",
+    "adopted_by_faa": [
+      "2022-24-14"
+    ],
+    "newer_revision": "2022-0096R2",
+    "superseded_by": "2022-0096",
+    "status": "superseded"
+  },
+  "2022-0102": {
+    "easa_ad": "2022-0102",
+    "title": "",
+    "issue_date": "2022-06-08",
+    "effective_date": "2022-06-22",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2020-0034 dated 25 February 2020 and EASA AD 2020-0270 dated 07 December 2020.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2022-0102",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2022_0102_superseded.pdf/AD_2022-0102_1",
+    "retrieved_at": "2026-12-08T14:59:55+00:00",
+    "adopted_by_faa": [
+      "2023-05-02",
+      "2024-24-10"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2024-0046",
+    "status": "superseded"
+  },
+  "2022-0111": {
+    "easa_ad": "2022-0111",
+    "text_from": "2022-0111R1",
+    "title": "",
+    "issue_date": "2023-07-26",
+    "effective_date": "2023-08-02",
+    "revision": "This AD revises EASA AD 2022-0111 dated 15 June 2022.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2022-0111R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2022_0111_R1.pdf/AD_2022-0111R1_2",
+    "retrieved_at": "2026-12-08T16:19:04+00:00",
+    "adopted_by_faa": [
+      "2024-06-07"
+    ],
+    "newer_revision": "2022-0111R1",
+    "superseded_by": "",
+    "status": "revised"
+  },
+  "2022-0111R1": {
+    "easa_ad": "2022-0111R1",
+    "title": "",
+    "issue_date": "2023-07-26",
+    "effective_date": "2023-08-02",
+    "revision": "This AD revises EASA AD 2022-0111 dated 15 June 2022.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2022-0111R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2022_0111_R1.pdf/AD_2022-0111R1_2",
+    "retrieved_at": "2026-12-08T15:00:04+00:00",
+    "adopted_by_faa": [
+      "2024-06-07"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2022-0115": {
+    "easa_ad": "2022-0115",
+    "title": "",
+    "issue_date": "2022-06-20",
+    "effective_date": "2022-07-04",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2018-0233R1 dated 28 November 2018.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2022-0115",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2022_0115.pdf/AD_2022-0115_2",
+    "retrieved_at": "2026-12-08T15:00:10+00:00",
+    "adopted_by_faa": [
+      "2023-06-08"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2022-0120R1": {
+    "easa_ad": "2022-0120R1",
+    "text_from": "2022-0120R2",
+    "title": "",
+    "issue_date": "2023-07-28",
+    "effective_date": "2023-08-04",
+    "revision": "This AD revises EASA AD 2022-0120R1 dated 30 June 2022.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2022-0120R2",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2022_0120_R2_superseded.pdf/AD_2022-0120R2_1",
+    "retrieved_at": "2026-12-08T16:19:20+00:00",
+    "adopted_by_faa": [
+      "2023-05-14"
+    ],
+    "newer_revision": "2022-0120R2",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2022-0147": {
+    "easa_ad": "2022-0147",
+    "title": "",
+    "issue_date": "2022-08-17",
+    "effective_date": "2022-07-28",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2022-0147",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2022_0147_C1_superseded.pdf/AD_2022-0147_1",
+    "retrieved_at": "2026-12-08T15:00:22+00:00",
+    "adopted_by_faa": [
+      "2023-09-01",
+      "2024-26-04"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2024-0196",
+    "status": "superseded"
+  },
+  "2022-0151": {
+    "easa_ad": "2022-0151",
+    "title": "",
+    "issue_date": "2022-07-26",
+    "effective_date": "2022-08-09",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2019-0067R1 dated 11 September 2019.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2022-0151",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2022_0151_superseded.pdf/AD_2022-0151_1",
+    "retrieved_at": "2026-12-08T15:00:31+00:00",
+    "adopted_by_faa": [
+      "2023-09-11"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2022-0165": {
+    "easa_ad": "2022-0165",
+    "text_from": "2022-0165R1",
+    "title": "",
+    "issue_date": "2023-02-28",
+    "effective_date": "2023-03-07",
+    "revision": "This AD revises EASA AD 2022-0165 dated 09 August 2022.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2022-0165R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2022_0165_R1.pdf/AD_2022-0165R1_1",
+    "retrieved_at": "2026-12-08T16:19:36+00:00",
+    "adopted_by_faa": [
+      "2022-20-06"
+    ],
+    "newer_revision": "2022-0165R1",
+    "superseded_by": "",
+    "status": "revised"
+  },
+  "2022-0176": {
+    "easa_ad": "2022-0176",
+    "title": "",
+    "issue_date": "2022-08-24",
+    "effective_date": "2022-09-07",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2022-0176",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2022_0176_superseded.pdf/AD_2022-0176_1",
+    "retrieved_at": "2026-12-08T15:00:42+00:00",
+    "adopted_by_faa": [
+      "2022-21-04"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2022-0185": {
+    "easa_ad": "2022-0185",
+    "title": "",
+    "issue_date": "2022-09-05",
+    "effective_date": "2022-09-19",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2022-0185",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2022_0185.pdf/AD_2022-0185_1",
+    "retrieved_at": "2026-12-08T15:00:48+00:00",
+    "adopted_by_faa": [
+      "2023-10-07"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2022-0204R1": {
+    "easa_ad": "2022-0204R1",
+    "title": "",
+    "issue_date": "2023-02-17",
+    "effective_date": "2023-02-22",
+    "revision": "This AD revises EASA AD 2022-0204 dated 30 September 2022.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2022-0204R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2022_0204R1_C1.pdf/AD_2022-0204R1_1",
+    "retrieved_at": "2026-12-08T15:00:54+00:00",
+    "adopted_by_faa": [
+      "2023-23-11"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2022-0213": {
+    "easa_ad": "2022-0213",
+    "text_from": "2022-0213R1",
+    "title": "",
+    "issue_date": "2022-11-08",
+    "effective_date": "2022-11-15",
+    "revision": "This AD revises EASA AD 2022-0213 dated 20 October 2022.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2022-0213R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2022_0213_R1.pdf/AD_2022-0213R1_1",
+    "retrieved_at": "2026-12-08T16:19:52+00:00",
+    "adopted_by_faa": [
+      "2023-13-03"
+    ],
+    "newer_revision": "2022-0213R1",
+    "superseded_by": "",
+    "status": "revised"
+  },
+  "2022-0213R1": {
+    "easa_ad": "2022-0213R1",
+    "title": "",
+    "issue_date": "2022-11-08",
+    "effective_date": "2022-11-15",
+    "revision": "This AD revises EASA AD 2022-0213 dated 20 October 2022.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2022-0213R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2022_0213_R1.pdf/AD_2022-0213R1_1",
+    "retrieved_at": "2026-12-08T15:01:02+00:00",
+    "adopted_by_faa": [
+      "2023-13-03"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2023-0008": {
+    "easa_ad": "2023-0008",
+    "title": "",
+    "issue_date": "2023-01-16",
+    "effective_date": "2023-01-30",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2023-0008",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2023_0008_superseded.pdf/AD_2023-0008_1",
+    "retrieved_at": "2026-12-08T15:01:09+00:00",
+    "adopted_by_faa": [
+      "2023-13-10",
+      "2025-03-06"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2024-0031",
+    "status": "superseded"
+  },
+  "2023-0009": {
+    "easa_ad": "2023-0009",
+    "title": "",
+    "issue_date": "2023-01-16",
+    "effective_date": "2023-01-30",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2019-0173 dated 18 July 2019.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2023-0009",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2023_0009.pdf/AD_2023-0009_1",
+    "retrieved_at": "2026-12-08T15:01:16+00:00",
+    "adopted_by_faa": [
+      "2023-18-02"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2023-0014": {
+    "easa_ad": "2023-0014",
+    "title": "",
+    "issue_date": "2023-01-18",
+    "effective_date": "2023-02-01",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2023-0014",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2023_0014.pdf/AD_2023-0014_1",
+    "retrieved_at": "2026-12-08T15:01:22+00:00",
+    "adopted_by_faa": [
+      "2023-25-12"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2023-0029": {
+    "easa_ad": "2023-0029",
+    "title": "",
+    "issue_date": "2023-02-01",
+    "effective_date": "2023-02-15",
+    "revision": "This PAD is revised to correct the Tables in Appendix 1.",
+    "supersedure": "This AD supersedes EASA AD 2022-0026 dated 16 February 2022.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2023-0029",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2023_0029.pdf/AD_2023-0029_1",
+    "retrieved_at": "2026-12-08T15:01:28+00:00",
+    "adopted_by_faa": [
+      "2023-20-12"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2023-0074": {
+    "easa_ad": "2023-0074",
+    "title": "",
+    "issue_date": "2023-04-05",
+    "effective_date": "2023-04-19",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2023-0074",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2023_0074.pdf/AD_2023-0074_1",
+    "retrieved_at": "2026-12-08T15:01:34+00:00",
+    "adopted_by_faa": [
+      "2023-23-04"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2023-0093R1": {
+    "easa_ad": "2023-0093R1",
+    "title": "",
+    "issue_date": "2023-05-15",
+    "effective_date": "2023-05-19",
+    "revision": "This AD revises EASA AD 2023-0093 dated 05 May 2023.",
+    "supersedure": "This AD revises EASA AD 2023-0093 dated 05 May 2023, which superseded EASA AD 2022-0032R1 dated 29 July 2022.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2023-0093R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2023_0093_R1.pdf/AD_2023-0093R1_1",
+    "retrieved_at": "2026-12-08T15:01:41+00:00",
+    "adopted_by_faa": [
+      "2023-25-05"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2023-0094": {
+    "easa_ad": "2023-0094",
+    "title": "",
+    "issue_date": "2023-05-08",
+    "effective_date": "2023-05-22",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2023-0094",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2023_0094_superseded.pdf/AD_2023-0094_2",
+    "retrieved_at": "2026-12-08T15:01:50+00:00",
+    "adopted_by_faa": [
+      "2023-25-09",
+      "2025-18-03"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2024-0197",
+    "status": "superseded"
+  },
+  "2023-0106": {
+    "easa_ad": "2023-0106",
+    "text_from": "2023-0106R1",
+    "title": "",
+    "issue_date": "2023-07-18",
+    "effective_date": "2023-07-25",
+    "revision": "This AD revises EASA AD 2023-0106 dated 25 May 2023.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2023-0106R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2023_0106_R1.pdf/AD_2023-0106R1_1",
+    "retrieved_at": "2026-12-08T16:20:08+00:00",
+    "adopted_by_faa": [
+      "2023-13-01"
+    ],
+    "newer_revision": "2023-0106R1",
+    "superseded_by": "",
+    "status": "revised"
+  },
+  "2023-0138": {
+    "easa_ad": "2023-0138",
+    "title": "",
+    "issue_date": "2023-07-13",
+    "effective_date": "2023-07-27",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2023-0138",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2023_0138_superseded.pdf/AD_2023-0138_2",
+    "retrieved_at": "2026-12-08T15:02:00+00:00",
+    "adopted_by_faa": [
+      "2024-04-07",
+      "2024-19-13"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2024-0030",
+    "status": "superseded"
+  },
+  "2023-0150": {
+    "easa_ad": "2023-0150",
+    "title": "",
+    "issue_date": "2023-07-20",
+    "effective_date": "2023-08-03",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2016-0139 dated 14 July 2016.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2023-0150",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2023_0150.pdf/AD_2023-0150_1",
+    "retrieved_at": "2026-12-08T15:02:06+00:00",
+    "adopted_by_faa": [
+      "2024-04-04"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2023-0151": {
+    "easa_ad": "2023-0151",
+    "title": "",
+    "issue_date": "2023-07-25",
+    "effective_date": "2023-08-08",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2023-0151",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2023_0151_superseded.pdf/AD_2023-0151_1",
+    "retrieved_at": "2026-12-08T15:02:14+00:00",
+    "adopted_by_faa": [
+      "2024-04-03",
+      "2025-03-06"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2024-0031",
+    "status": "superseded"
+  },
+  "2023-0153": {
+    "easa_ad": "2023-0153",
+    "title": "",
+    "issue_date": "2023-07-26",
+    "effective_date": "2023-08-09",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2023-0153",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2023_0153_superseded.pdf/AD_2023-0153_1",
+    "retrieved_at": "2026-12-08T15:02:23+00:00",
+    "adopted_by_faa": [
+      "2024-05-02"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2023-0179",
+    "status": "superseded"
+  },
+  "2023-0179": {
+    "easa_ad": "2023-0179",
+    "title": "",
+    "issue_date": "2023-10-11",
+    "effective_date": "2023-10-25",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2023-0153 dated 26 July 2023.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2023-0179",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2023_0179.pdf/AD_2023-0179_1",
+    "retrieved_at": "2026-12-08T15:02:28+00:00",
+    "adopted_by_faa": [
+      "2024-05-02"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2023-0196": {
+    "easa_ad": "2023-0196",
+    "title": "",
+    "issue_date": "2023-11-10",
+    "effective_date": "2023-11-24",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2020-0274 dated 10 December 2020.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2023-0196",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2023_0196.pdf/AD_2023-0196_1",
+    "retrieved_at": "2026-12-08T15:02:34+00:00",
+    "adopted_by_faa": [
+      "2024-08-08"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2023-0205": {
+    "easa_ad": "2023-0205",
+    "title": "",
+    "issue_date": "2023-11-21",
+    "effective_date": "2023-12-05",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2021-0241 dated 08 November 2021.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2023-0205",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2023_0205.pdf/AD_2023-0205_1",
+    "retrieved_at": "2026-12-08T15:02:40+00:00",
+    "adopted_by_faa": [
+      "2024-12-01"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2023-0209": {
+    "easa_ad": "2023-0209",
+    "title": "",
+    "issue_date": "2023-11-22",
+    "effective_date": "2023-12-06",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2023-0209",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2023_0209_superseded.pdf/AD_2023-0209_1",
+    "retrieved_at": "2026-12-08T15:02:48+00:00",
+    "adopted_by_faa": [
+      "2024-26-05"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2024-0198",
+    "status": "superseded"
+  },
+  "2024-0022": {
+    "easa_ad": "2024-0022",
+    "title": "",
+    "issue_date": "2024-01-23",
+    "effective_date": "2024-02-06",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0022",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0022.pdf/AD_2024-0022_2",
+    "retrieved_at": "2026-12-08T15:02:53+00:00",
+    "adopted_by_faa": [
+      "2024-25-12"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2024-0027": {
+    "easa_ad": "2024-0027",
+    "title": "",
+    "issue_date": "2024-01-25",
+    "effective_date": "2024-02-08",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2021-0256 dated 16 November 2021.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0027",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0027_superseded.pdf/AD_2024-0027_1",
+    "retrieved_at": "2026-12-08T15:03:02+00:00",
+    "adopted_by_faa": [
+      "2025-13-10"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2024-0230",
+    "status": "superseded"
+  },
+  "2024-0030": {
+    "easa_ad": "2024-0030",
+    "title": "",
+    "issue_date": "2024-01-31",
+    "effective_date": "2024-02-14",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2022-0091 dated 20 May 2022 and EASA AD 2023-0138 dated 13 July 2023.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0030",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0030_superseded.pdf/AD_2024-0030_1",
+    "retrieved_at": "2026-12-08T15:03:15+00:00",
+    "adopted_by_faa": [
+      "2024-19-13",
+      "2026-03-10"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2025-0031",
+    "status": "superseded"
+  },
+  "2024-0031": {
+    "easa_ad": "2024-0031",
+    "title": "",
+    "issue_date": "2024-02-01",
+    "effective_date": "2024-02-14",
+    "revision": "This AD is republished to correct two typographical errors.",
+    "supersedure": "This AD supersedes EASA AD 2022-0085 dated 12 May 2022, EASA AD 2023-0008 dated 16 January 2023, and EASA AD 2023-0151 dated 25 July 2023.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0031",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0031_superseded.pdf/AD_2024-0031_1",
+    "retrieved_at": "2026-12-08T15:03:24+00:00",
+    "adopted_by_faa": [
+      "2025-03-06",
+      "2026-09-03"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2025-0030",
+    "status": "superseded"
+  },
+  "2024-0046": {
+    "easa_ad": "2024-0046",
+    "title": "",
+    "issue_date": "2024-02-19",
+    "effective_date": "2024-03-04",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2022-0102 dated 08 June 2022.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0046",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0046_superseded.pdf/AD_2024-0046_1",
+    "retrieved_at": "2026-12-08T15:03:32+00:00",
+    "adopted_by_faa": [
+      "2024-24-10"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2024-0047": {
+    "easa_ad": "2024-0047",
+    "title": "",
+    "issue_date": "2024-02-19",
+    "effective_date": "2024-03-04",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2018-0231 dated 25 October 2018.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0047",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0047_superseded.pdf/AD_2024-0047_1",
+    "retrieved_at": "2026-12-08T15:03:40+00:00",
+    "adopted_by_faa": [
+      "2026-09-17"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2025-0033",
+    "status": "superseded"
+  },
+  "2024-0066": {
+    "easa_ad": "2024-0066",
+    "title": "",
+    "issue_date": "2024-03-08",
+    "effective_date": "2024-03-22",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2022-0082 dated 10 May 2022.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0066",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0066_superseded.pdf/AD_2024-0066_1",
+    "retrieved_at": "2026-12-08T15:03:48+00:00",
+    "adopted_by_faa": [
+      "2025-02-04"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2024-0097R2": {
+    "easa_ad": "2024-0097R2",
+    "title": "",
+    "issue_date": "2024-07-12",
+    "effective_date": "2024-07-19",
+    "revision": "This AD revises EASA AD 2024-0097R1 dated 23 May 2024.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0097R2",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0097R2_superseded.pdf/AD_2024-0097R2_1",
+    "retrieved_at": "2026-12-08T15:03:59+00:00",
+    "adopted_by_faa": [
+      "2025-10-07"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2024-0105": {
+    "easa_ad": "2024-0105",
+    "title": "",
+    "issue_date": "2024-05-30",
+    "effective_date": "2024-06-13",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0105",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0105.pdf/AD_2024-0105_1",
+    "retrieved_at": "2026-12-08T15:04:08+00:00",
+    "adopted_by_faa": [
+      "2025-08-05"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2024-0106": {
+    "easa_ad": "2024-0106",
+    "title": "",
+    "issue_date": "2024-05-31",
+    "effective_date": "2024-06-14",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0106",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0106_superseded.pdf/AD_2024-0106_1",
+    "retrieved_at": "2026-12-08T15:04:16+00:00",
+    "adopted_by_faa": [
+      "2025-10-12",
+      "2026-14-04"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2024-0199",
+    "status": "superseded"
+  },
+  "2024-0128": {
+    "easa_ad": "2024-0128",
+    "title": "",
+    "issue_date": "2024-07-03",
+    "effective_date": "2024-07-17",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2016-0105R2 dated 08 October 2021.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0128",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0128.pdf/AD_2024-0128_2",
+    "retrieved_at": "2026-12-08T15:04:23+00:00",
+    "adopted_by_faa": [
+      "2025-17-05"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2024-0135": {
+    "easa_ad": "2024-0135",
+    "title": "",
+    "issue_date": "2024-07-10",
+    "effective_date": "2024-07-24",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0135",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0135.pdf/AD_2024-0135_1",
+    "retrieved_at": "2026-12-08T15:04:29+00:00",
+    "adopted_by_faa": [
+      "2025-09-05"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2024-0147R1": {
+    "easa_ad": "2024-0147R1",
+    "title": "",
+    "issue_date": "2024-08-07",
+    "effective_date": "2024-08-13",
+    "revision": "This AD revises EASA AD 2024-0147 dated 30 July 2024, which superseded EASA AD 2014-0209 dated 19 September 2014",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0147R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0147_R1.pdf/AD_2024-0147R1_1",
+    "retrieved_at": "2026-12-08T15:04:35+00:00",
+    "adopted_by_faa": [
+      "2025-20-19"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2024-0151": {
+    "easa_ad": "2024-0151",
+    "title": "",
+    "issue_date": "2024-07-31",
+    "effective_date": "2024-08-14",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0151",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0151.pdf/AD_2024-0151_1",
+    "retrieved_at": "2026-12-08T15:04:41+00:00",
+    "adopted_by_faa": [
+      "2025-10-05"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2024-0157": {
+    "easa_ad": "2024-0157",
+    "title": "",
+    "issue_date": "2024-08-14",
+    "effective_date": "2024-08-28",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0157",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0157.pdf/AD_2024-0157_1",
+    "retrieved_at": "2026-12-08T15:04:47+00:00",
+    "adopted_by_faa": [
+      "2025-16-12"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2024-0187": {
+    "easa_ad": "2024-0187",
+    "title": "",
+    "issue_date": "2024-09-25",
+    "effective_date": "2024-10-09",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0187",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0187.pdf/AD_2024-0187_1",
+    "retrieved_at": "2026-12-08T15:04:52+00:00",
+    "adopted_by_faa": [
+      "2025-08-01"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2024-0196": {
+    "easa_ad": "2024-0196",
+    "title": "",
+    "issue_date": "2024-10-18",
+    "effective_date": "2024-11-01",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2022-0147 issued 14 July 2022, including its correction issued 17 August 2022.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0196",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0196.pdf/AD_2024-0196_1",
+    "retrieved_at": "2026-12-08T15:04:58+00:00",
+    "adopted_by_faa": [
+      "2024-26-04"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2024-0197": {
+    "easa_ad": "2024-0197",
+    "title": "",
+    "issue_date": "2024-10-18",
+    "effective_date": "2024-11-01",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2023-0094 dated 08 May 2023.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0197",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0197.pdf/AD_2024-0197_1",
+    "retrieved_at": "2026-12-08T15:05:05+00:00",
+    "adopted_by_faa": [
+      "2025-18-03"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2024-0198": {
+    "easa_ad": "2024-0198",
+    "title": "",
+    "issue_date": "2024-10-18",
+    "effective_date": "2024-11-01",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2023-0209 dated 22 November 2023.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0198",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0198.pdf/AD_2024-0198_1",
+    "retrieved_at": "2026-12-08T15:05:11+00:00",
+    "adopted_by_faa": [
+      "2024-26-05"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2024-0199": {
+    "easa_ad": "2024-0199",
+    "title": "",
+    "issue_date": "2024-10-18",
+    "effective_date": "2024-11-01",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2024-0106 dated 31 May 2024.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0199",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0199_superseded.pdf/AD_2024-0199_1",
+    "retrieved_at": "2026-12-08T15:05:19+00:00",
+    "adopted_by_faa": [
+      "2025-10-12"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2025-0120",
+    "status": "superseded"
+  },
+  "2024-0201R1": {
+    "easa_ad": "2024-0201R1",
+    "title": "",
+    "issue_date": "2024-12-02",
+    "effective_date": "2024-12-09",
+    "revision": "This AD revises EASA AD 2024-0201 dated 21 October 2024.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0201R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0201_R1.pdf/AD_2024-0201R1_1",
+    "retrieved_at": "2026-12-08T15:05:25+00:00",
+    "adopted_by_faa": [
+      "2025-19-08"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2024-0203": {
+    "easa_ad": "2024-0203",
+    "title": "",
+    "issue_date": "2024-10-22",
+    "effective_date": "2024-11-05",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2020-0073 dated 26 March 2020.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0203",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0203.pdf/AD_2024-0203_1",
+    "retrieved_at": "2026-12-08T15:05:31+00:00",
+    "adopted_by_faa": [
+      "2025-16-10"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2024-0204": {
+    "easa_ad": "2024-0204",
+    "title": "",
+    "issue_date": "2024-10-22",
+    "effective_date": "2024-11-05",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0204",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0204.pdf/AD_2024-0204_1",
+    "retrieved_at": "2026-12-08T15:05:37+00:00",
+    "adopted_by_faa": [
+      "2025-16-06"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2024-0208": {
+    "easa_ad": "2024-0208",
+    "title": "",
+    "issue_date": "2024-10-25",
+    "effective_date": "2024-11-08",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0208",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0208_superseded.pdf/AD_2024-0208_1",
+    "retrieved_at": "2026-12-08T15:05:46+00:00",
+    "adopted_by_faa": [
+      "2025-17-07",
+      "2026-09-03"
+    ],
+    "newer_revision": "",
+    "superseded_by": "2025-0030",
+    "status": "superseded"
+  },
+  "2024-0210": {
+    "easa_ad": "2024-0210",
+    "text_from": "2024-0210R1",
+    "title": "",
+    "issue_date": "2025-07-22",
+    "effective_date": "2025-07-29",
+    "revision": "This AD revises EASA AD 2024-0210 dated 29 October 2024.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0210R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0210_R1_superseded.pdf/AD_2024-0210R1_2",
+    "retrieved_at": "2026-12-08T16:20:25+00:00",
+    "adopted_by_faa": [
+      "2025-23-09"
+    ],
+    "newer_revision": "2024-0210R1",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2024-0216": {
+    "easa_ad": "2024-0216",
+    "title": "",
+    "issue_date": "2024-11-15",
+    "effective_date": "2024-11-22",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0216",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0216_superseded.pdf/AD_2024-0216_1",
+    "retrieved_at": "2026-12-08T15:05:58+00:00",
+    "adopted_by_faa": [
+      "2024-25-06",
+      "2026-17-04"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2024-0230": {
+    "easa_ad": "2024-0230",
+    "title": "",
+    "issue_date": "2024-12-02",
+    "effective_date": "2024-12-16",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2024-0027 dated 25 January 2024.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0230",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0230.pdf/AD_2024-0230_1",
+    "retrieved_at": "2026-12-08T15:06:03+00:00",
+    "adopted_by_faa": [
+      "2025-13-10"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2024-0247": {
+    "easa_ad": "2024-0247",
+    "title": "",
+    "issue_date": "2024-12-18",
+    "effective_date": "2025-01-01",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2024-0247",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2024_0247_superseded.pdf/AD_2024-0247_1",
+    "retrieved_at": "2026-12-08T15:06:11+00:00",
+    "adopted_by_faa": [
+      "2025-03-08"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2025-0030": {
+    "easa_ad": "2025-0030",
+    "title": "",
+    "issue_date": "2025-02-10",
+    "effective_date": "2025-02-24",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes the EASA AD 2024-0031 dated 31 January 2024, including its Correction dated 01 February 2024, and EASA AD 2024-0208 dated 25 October 2024.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2025-0030",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2025_0030_superseded.pdf/AD_2025-0030_2",
+    "retrieved_at": "2026-12-08T15:06:19+00:00",
+    "adopted_by_faa": [
+      "2026-09-03"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2025-0031": {
+    "easa_ad": "2025-0031",
+    "title": "",
+    "issue_date": "2025-02-10",
+    "effective_date": "2025-02-24",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2024-0030 dated 31 January 2024.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2025-0031",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2025_0031_superseded.pdf/AD_2025-0031_2",
+    "retrieved_at": "2026-12-08T15:06:27+00:00",
+    "adopted_by_faa": [
+      "2026-03-10"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2025-0033": {
+    "easa_ad": "2025-0033",
+    "title": "",
+    "issue_date": "2025-02-10",
+    "effective_date": "2025-02-24",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2024-0047 dated 19 February 2024.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2025-0033",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2025_0033_superseded.pdf/AD_2025-0033_1",
+    "retrieved_at": "2026-12-08T15:06:36+00:00",
+    "adopted_by_faa": [
+      "2026-09-17"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2025-0065": {
+    "easa_ad": "2025-0065",
+    "title": "",
+    "issue_date": "2025-03-27",
+    "effective_date": "2025-04-10",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2025-0065",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2025_0065.pdf/AD_2025-0065_2",
+    "retrieved_at": "2026-12-08T15:06:41+00:00",
+    "adopted_by_faa": [
+      "2026-10-11"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2025-0066": {
+    "easa_ad": "2025-0066",
+    "title": "",
+    "issue_date": "2025-03-28",
+    "effective_date": "2025-04-11",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2025-0066",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2025_0066.pdf/AD_2025-0066_1",
+    "retrieved_at": "2026-12-08T15:06:47+00:00",
+    "adopted_by_faa": [
+      "2026-09-16"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2025-0067": {
+    "easa_ad": "2025-0067",
+    "title": "",
+    "issue_date": "2025-03-28",
+    "effective_date": "2025-04-11",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2025-0067",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2025_0067.pdf/AD_2025-0067_1",
+    "retrieved_at": "2026-12-08T15:06:53+00:00",
+    "adopted_by_faa": [
+      "2026-12-11"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2025-0075R1": {
+    "easa_ad": "2025-0075R1",
+    "title": "",
+    "issue_date": "2025-07-21",
+    "effective_date": "2025-08-04",
+    "revision": "This AD revises EASA AD 2025-0075 dated 08 April 2025.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2025-0075R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2025_0075R1.pdf/AD_2025-0075R1_2",
+    "retrieved_at": "2026-12-08T15:06:58+00:00",
+    "adopted_by_faa": [
+      "2025-16-11"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2025-0078": {
+    "easa_ad": "2025-0078",
+    "title": "",
+    "issue_date": "2025-04-09",
+    "effective_date": "2025-04-23",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2025-0078",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2025_0078.pdf/AD_2025-0078_1",
+    "retrieved_at": "2026-12-08T15:07:04+00:00",
+    "adopted_by_faa": [
+      "2026-10-15"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2025-0096": {
+    "easa_ad": "2025-0096",
+    "title": "",
+    "issue_date": "2025-04-28",
+    "effective_date": "2025-05-12",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2025-0096",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2025_0096.pdf/AD_2025-0096_2",
+    "retrieved_at": "2026-12-08T15:07:10+00:00",
+    "adopted_by_faa": [
+      "2025-16-12",
+      "2026-15-13"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2025-0118": {
+    "easa_ad": "2025-0118",
+    "text_from": "2025-0118R1",
+    "title": "",
+    "issue_date": "2025-07-15",
+    "effective_date": "2025-07-22",
+    "revision": "This AD revises EASA AD 2025-0118 dated 21 May 2025",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2025-0118R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2025_0118R1.pdf/AD_2025-0118R1_2",
+    "retrieved_at": "2026-12-08T16:20:43+00:00",
+    "adopted_by_faa": [
+      "2026-14-05"
+    ],
+    "newer_revision": "2025-0118R1",
+    "superseded_by": "",
+    "status": "revised"
+  },
+  "2025-0118R1": {
+    "easa_ad": "2025-0118R1",
+    "title": "",
+    "issue_date": "2025-07-15",
+    "effective_date": "2025-07-22",
+    "revision": "This AD revises EASA AD 2025-0118 dated 21 May 2025",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2025-0118R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2025_0118R1.pdf/AD_2025-0118R1_2",
+    "retrieved_at": "2026-12-08T15:07:19+00:00",
+    "adopted_by_faa": [
+      "2026-14-05"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2025-0120": {
+    "easa_ad": "2025-0120",
+    "title": "",
+    "issue_date": "2025-05-26",
+    "effective_date": "2025-06-09",
+    "revision": "Not applicable",
+    "supersedure": "This AD supersedes EASA AD 2024-0199 dated 18 October 2024.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2025-0120",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2025_0120.pdf/AD_2025-0120_1",
+    "retrieved_at": "2026-12-08T15:07:24+00:00",
+    "adopted_by_faa": [
+      "2026-14-04"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2025-0158": {
+    "easa_ad": "2025-0158",
+    "text_from": "2025-0158R2",
+    "title": "",
+    "issue_date": "2026-07-07",
+    "effective_date": "2026-07-14",
+    "revision": "This AD revises EASA AD 2025-0158R1 dated 12 September 2025.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2025-0158R2",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2025_0158R2.pdf/AD_2025-0158R2_1",
+    "retrieved_at": "2026-12-08T16:21:13+00:00",
+    "adopted_by_faa": [
+      "2026-17-04"
+    ],
+    "newer_revision": "2025-0158R2",
+    "superseded_by": "",
+    "status": "revised"
+  },
+  "2025-0158R1": {
+    "easa_ad": "2025-0158R1",
+    "text_from": "2025-0158R2",
+    "title": "",
+    "issue_date": "2026-07-07",
+    "effective_date": "2026-07-14",
+    "revision": "This AD revises EASA AD 2025-0158R1 dated 12 September 2025.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2025-0158R2",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2025_0158R2.pdf/AD_2025-0158R2_1",
+    "retrieved_at": "2026-12-08T16:21:30+00:00",
+    "adopted_by_faa": [
+      "2026-17-04"
+    ],
+    "newer_revision": "2025-0158R2",
+    "superseded_by": "",
+    "status": "revised"
+  },
+  "2025-0167": {
+    "easa_ad": "2025-0167",
+    "text_from": "2025-0167R1",
+    "title": "",
+    "issue_date": "2025-09-02",
+    "effective_date": "2025-09-09",
+    "revision": "This AD revises EASA AD 2025-0167 dated 30 July 2025.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2025-0167R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2025_0167R1.pdf/AD_2025-0167R1_1",
+    "retrieved_at": "2026-12-08T16:21:47+00:00",
+    "adopted_by_faa": [
+      "2025-17-17"
+    ],
+    "newer_revision": "2025-0167R1",
+    "superseded_by": "",
+    "status": "revised"
+  },
+  "2025-0193": {
+    "easa_ad": "2025-0193",
+    "title": "",
+    "issue_date": "2025-09-08",
+    "effective_date": "2025-09-22",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2025-0193",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD__2025_0193.pdf/AD_2025-0193_1",
+    "retrieved_at": "2026-12-08T15:07:38+00:00",
+    "adopted_by_faa": [
+      "2026-17-01"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2025-0207": {
+    "easa_ad": "2025-0207",
+    "text_from": "2025-0207R1",
+    "title": "",
+    "issue_date": "2025-10-30",
+    "effective_date": "2025-11-06",
+    "revision": "This AD revises EASA AD 2025-0207 dated 23 September 2025.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2025-0207R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2025_0207_R1.pdf/AD_2025-0207R1_1",
+    "retrieved_at": "2026-12-08T16:22:03+00:00",
+    "adopted_by_faa": [
+      "2026-10-17"
+    ],
+    "newer_revision": "2025-0207R1",
+    "superseded_by": "",
+    "status": "revised"
+  },
+  "2025-0207R1": {
+    "easa_ad": "2025-0207R1",
+    "title": "",
+    "issue_date": "2025-10-30",
+    "effective_date": "2025-11-06",
+    "revision": "This AD revises EASA AD 2025-0207 dated 23 September 2025.",
+    "supersedure": "",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2025-0207R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2025_0207_R1.pdf/AD_2025-0207R1_1",
+    "retrieved_at": "2026-12-08T15:07:46+00:00",
+    "adopted_by_faa": [
+      "2026-10-17"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2026-0055": {
+    "easa_ad": "2026-0055",
+    "text_from": "2026-0055R1",
+    "title": "",
+    "issue_date": "2026-04-14",
+    "effective_date": "2026-04-21",
+    "revision": "This AD revises EASA AD 2026-0055 dated 13 March 2026.",
+    "supersedure": "This AD revises EASA AD 2026-0055 dated 13 March 2026.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2026-0055R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0055R1_superseded.pdf/AD_2026-0055R1_1",
+    "retrieved_at": "2026-12-08T16:22:19+00:00",
+    "adopted_by_faa": [
+      "2026-09-06"
+    ],
+    "newer_revision": "2026-0055R1",
+    "superseded_by": "2026-0055",
+    "status": "superseded"
+  },
+  "2026-0055R1": {
+    "easa_ad": "2026-0055R1",
+    "title": "",
+    "issue_date": "2026-04-14",
+    "effective_date": "2026-04-21",
+    "revision": "This AD revises EASA AD 2026-0055 dated 13 March 2026.",
+    "supersedure": "This AD revises EASA AD 2026-0055 dated 13 March 2026.",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2026-0055R1",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0055R1_superseded.pdf/AD_2026-0055R1_1",
+    "retrieved_at": "2026-12-08T15:07:55+00:00",
+    "adopted_by_faa": [
+      "2026-09-06"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "superseded"
+  },
+  "2026-0083": {
+    "easa_ad": "2026-0083",
+    "title": "",
+    "issue_date": "2026-04-22",
+    "effective_date": "2026-04-29",
+    "revision": "Not applicable",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2026-0083",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0083.pdf/AD_2026-0083_2",
+    "retrieved_at": "2026-12-08T15:08:01+00:00",
+    "adopted_by_faa": [
+      "2026-11-04"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  },
+  "2026-0142": {
+    "easa_ad": "2026-0142",
+    "title": "",
+    "issue_date": "2026-07-20",
+    "effective_date": "2026-08-03",
+    "revision": "None",
+    "supersedure": "None",
+    "models": "",
+    "page_url": "https://ad.easa.europa.eu/ad/2026-0142",
+    "pdf_url": "https://ad.easa.europa.eu/blob/EASA_AD_2026_0142.pdf/AD_2026-0142_1",
+    "retrieved_at": "2026-12-08T14:46:53+00:00",
+    "adopted_by_faa": [
+      "2026-18-03"
+    ],
+    "newer_revision": "",
+    "superseded_by": "",
+    "status": "current"
+  }
+}
