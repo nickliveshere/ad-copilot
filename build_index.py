@@ -31,13 +31,15 @@ COLLECTION = "ad_paragraphs"    # a "collection" is like a table
 BATCH_SIZE = 200                # add paragraphs 200 at a time
 
 
-def main():
+def build(client, report=print):
+    """Load every chunk into a fresh collection and return it.
+
+    app.py calls this too, so the web version can build its own index
+    the first time it starts (the chroma_db/ folder is not on GitHub).
+    """
     # Read every line of chunks.jsonl back into a Python dictionary.
     lines = CHUNKS_FILE.read_text(encoding="utf-8").splitlines()
     chunks = [json.loads(line) for line in lines if line.strip()]
-
-    # Open (or create) the database folder on disk.
-    client = chromadb.PersistentClient(path=DB_DIR)
 
     # Start fresh each time, so a refreshed AD library never leaves
     # old paragraphs behind.
@@ -55,8 +57,14 @@ def main():
             documents=[c["text"] for c in batch],
             metadatas=[c["metadata"] for c in batch],
         )
-        print(f"  added {start + len(batch)} of {len(chunks)}")
+        report(f"  added {start + len(batch)} of {len(chunks)}")
+    return collection
 
+
+def main():
+    # Open (or create) the database folder on disk.
+    client = chromadb.PersistentClient(path=DB_DIR)
+    collection = build(client)
     print(f"Done: {collection.count()} paragraphs in '{COLLECTION}' ({DB_DIR}/)")
 
 

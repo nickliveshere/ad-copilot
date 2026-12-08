@@ -72,6 +72,20 @@ python ask.py
 
 EASA AD text: source EASA, © European Union. EASA's notice allows reproduction provided the source is acknowledged.
 
+## Web app (stage 6)
+
+`app.py` puts the copilot on a web page with [Streamlit](https://streamlit.io): a question box, example questions, the cited answer, the official link for every AD the answer cites, and superseded / revised / cancelled warnings. ADs that were searched but not cited sit in a folded "Also searched" list.
+
+```
+streamlit run app.py    # opens http://localhost:8501
+```
+
+Hosted on Streamlit Community Cloud:
+
+- The search database is not on GitHub. On its first start the app builds it from `data/chunks.jsonl` (a few minutes, once). `chunks.jsonl` is uploaded because the EASA text in it can't be downloaded from the cloud.
+- The Claude API key lives in the app's Streamlit **Secrets**, never in the code.
+- Cost brakes: Claude Haiku (about $0.003 a question), 5 questions per visit, 100 a day for the whole app, repeated questions answered from memory, and a monthly spend limit on the Anthropic account.
+
 ## Status
 
-Stage 5 of 7: answers include the EASA work steps.
+Stage 6 of 7: the copilot runs as a web app.

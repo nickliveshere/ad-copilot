@@ -26,6 +26,8 @@ Then type a question at the "Question:" prompt, e.g.
 Press Enter on an empty line to quit.
 """
 
+import re
+
 import anthropic
 import chromadb
 from dotenv import load_dotenv
@@ -241,13 +243,24 @@ def ask_claude(client, question, hits):
     return text
 
 
-def print_source_list(hits):
-    """List each AD used, with its official link and any warnings.
+# The AD numbers Claude writes in its citations, e.g. "AD 2026-17-01"
+# (FAA: year-biweekly issue-number) or "EASA AD 2026-0142R1".
+FAA_NUMBER = re.compile(r"\b\d{4}-\d{2}-\d{2}\b")
+EASA_NUMBER = re.compile(r"\b\d{4}-\d{4}(?:R\d+)?\b")
 
-    This part is printed by our own code, not by Claude, so the links
-    and superseded warnings are always correct.
+
+def base_number(ad):
+    """'2026-0142R1' -> '2026-0142', so a revision matches its AD."""
+    return re.sub(r"R\d+$", "", ad)
+
+
+def source_list(hits):
+    """One entry per AD we showed Claude: name, link and any warnings.
+
+    Built by our own code, not by Claude, so the links and superseded
+    warnings are always correct. Both ask.py and the web app use it.
     """
-    print("\nSources (official text):")
+    entries = []
     shown = set()
     for _, meta, _ in hits:
         ad = meta["ad_number"]
@@ -255,21 +268,56 @@ def print_source_list(hits):
             continue
         shown.add(ad)
         name = "EASA AD" if meta.get("authority") == "EASA" else "FAA AD"
-        print(f"  - {name} {ad} (effective {meta['effective_date']}): "
-              f"{meta['source_url']}")
+        notes = []          # (kind, text): kind is "warning" or "note"
         if meta.get("text_from", ad) != ad:
-            print(f"    Note: text shown is from revision "
-                  f"{meta['text_from']}; EASA's page for {ad} would not open.")
+            notes.append(("note", f"Text shown is from revision "
+                          f"{meta['text_from']}; EASA's page for {ad} "
+                          "would not open."))
         if meta["status"] == "superseded":
             newer = meta["superseded_by"] or "a newer AD"
-            print(f"    WARNING: superseded by {name} {newer}.")
+            notes.append(("warning", f"Superseded by {name} {newer}."))
+        elif meta["status"] == "cancelled":
+            notes.append(("warning", "Cancelled by EASA."))
         elif meta["status"] == "revised":
-            print(f"    Note: EASA has since issued "
-                  f"{meta['newer_revision']}; the FAA AD requires the "
-                  "revision it names.")
+            notes.append(("note", f"EASA has since issued "
+                          f"{meta['newer_revision']}; the FAA AD requires "
+                          "the revision it names."))
         elif meta["status"] != "current":
-            print(f"    WARNING: status is '{meta['status']}'.")
+            notes.append(("warning", f"Status is '{meta['status']}'."))
+        entries.append({"name": name, "ad": ad,
+                        "effective": meta["effective_date"],
+                        "url": meta["source_url"], "notes": notes})
+    return entries
 
+
+def split_cited(entries, answer_text):
+    """Split the source list into ADs Claude cited and ADs it only read.
+
+    Claude reads up to ~25 paragraphs, many from older ADs it ends up
+    not using. A planner only needs the ones the answer relies on.
+    """
+    cited = {base_number(n) for n in FAA_NUMBER.findall(answer_text)}
+    cited |= {base_number(n) for n in EASA_NUMBER.findall(answer_text)}
+    used = [e for e in entries if base_number(e["ad"]) in cited]
+    unused = [e for e in entries if base_number(e["ad"]) not in cited]
+    return used, unused
+
+
+def print_source_list(hits, answer_text):
+    """Print the ADs the answer cites, with links and warnings."""
+    used, unused = split_cited(source_list(hits), answer_text)
+    print("\nSources cited (official text):")
+    for e in used:
+        print(f"  - {e['name']} {e['ad']} (effective {e['effective']}): "
+              f"{e['url']}")
+        for kind, text in e["notes"]:
+            label = "WARNING" if kind == "warning" else "Note"
+            print(f"    {label}: {text}")
+    if not used:
+        print("  (none)")
+    if unused:
+        print(f"  Also searched but not cited: "
+              f"{', '.join(e['ad'] for e in unused)}")
 
 
 def answer(collection, client, question):
@@ -279,8 +327,9 @@ def answer(collection, client, question):
         print("\nI could not find anything about this in the AD library.")
     else:
         print("\nThinking...")
-        print("\n" + ask_claude(client, question, hits))
-        print_source_list(hits)
+        text = ask_claude(client, question, hits)
+        print("\n" + text)
+        print_source_list(hits, text)
     print(f"\n{DISCLAIMER}")
 
 
