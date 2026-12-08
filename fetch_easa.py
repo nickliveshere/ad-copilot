@@ -66,7 +66,8 @@ HEADERS = {"User-Agent": "ad-copilot learning project (python-requests)"}
 PAGE_LABELS = ["Number", "Issued by", "Issue date", "Effective date",
                "EASA approval number", "ATA Chapter", "Approval Holder",
                "Type designation", "Revision", "Correction",
-               "Supersedure", "PAD number", "Title", "Publications",
+               "Supersedure", "PAD number", "Title", "Subject",
+               "Publications", "Publication(s) and related information",
                "Remarks", "Download attachments"]
 
 
@@ -229,6 +230,17 @@ def field_from_pdf(text, label):
     return match.group(1).strip() if match else ""
 
 
+def supersedure_from_pdf(text):
+    """Read the PDF's "Supersedure:" field, which may wrap onto 2-3 lines.
+
+    It ends at the next "Something:" field, the "ATA 53 ..." chapter
+    line, or after 300 characters.
+    """
+    match = re.search(r"Supersedure\s*:\s*(.{0,300}?)(?=\n[A-Z][^\n:]{0,60}:|\nATA\b|$)",
+                      text, re.DOTALL)
+    return " ".join(match.group(1).split()) if match else ""
+
+
 # ---------------------------------------------------------------------
 # 6. Main program
 # ---------------------------------------------------------------------
@@ -266,8 +278,8 @@ def fetch_one(session, number, adopted_by, old):
             "effective_date": fields.get("Effective date")
                               or field_from_pdf(text, "Effective Date"),
             "revision": fields.get("Revision", ""),
-            "supersedure": fields.get("Supersedure")
-                           or field_from_pdf(text, "Supersedure"),
+            "supersedure": supersedure_from_pdf(text)
+                           or fields.get("Supersedure", ""),
             "models": fields.get("Type designation", ""),
             "page_url": page_url,
             "pdf_url": pdf_url,
@@ -340,6 +352,13 @@ def main():
         newer[base] = check_newer_revision(session, start)
 
     # Work out the status of every EASA AD we hold.
+    # Re-read "Supersedure" from each PDF's text: the PDF is the official
+    # record, and older runs of this script read it less carefully.
+    for number, record in index.items():
+        txt_path = EASA_DIR / f"{number}.txt"
+        if txt_path.exists():
+            record["supersedure"] = supersedure_from_pdf(
+                txt_path.read_text(encoding="utf-8"))
     superseded_by = {}
     for number, record in index.items():
         # e.g. "This AD supersedes EASA AD 2024-0097R2 dated 12 July 2024."
@@ -358,7 +377,10 @@ def main():
             record["newer_revision"] = max(
                 candidates, key=lambda n: base_and_revision(n)[1])
         record["superseded_by"] = superseded_by.get(number, "")
-        if record["superseded_by"]:
+        # EASA renames the PDF of a replaced AD "..._superseded.pdf", so
+        # that tells us it was replaced even when we don't hold the newer AD.
+        replaced = "superseded" in record.get("pdf_url", "").lower()
+        if record["superseded_by"] or replaced:
             record["status"] = "superseded"
         elif record["newer_revision"]:
             record["status"] = "revised"

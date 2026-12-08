@@ -188,7 +188,8 @@ def format_sources(hits):
         easa = meta.get("authority") == "EASA"
         prefix = "EASA AD" if easa else "AD"
         if meta["status"] == "superseded":
-            status += f" (replaced by {prefix} {meta['superseded_by']})"
+            newer = meta["superseded_by"] or "a newer AD, not in our library"
+            status += f" (replaced by {prefix} {newer})"
         if meta["status"] == "revised":
             status += (f" (EASA has since issued {meta['newer_revision']})")
         lines = [
@@ -247,8 +248,8 @@ def print_source_list(hits):
             print(f"    Note: text shown is from revision "
                   f"{meta['text_from']}; EASA's page for {ad} would not open.")
         if meta["status"] == "superseded":
-            print(f"    WARNING: superseded by {name} "
-                  f"{meta['superseded_by']}.")
+            newer = meta["superseded_by"] or "a newer AD"
+            print(f"    WARNING: superseded by {name} {newer}.")
         elif meta["status"] == "revised":
             print(f"    Note: EASA has since issued "
                   f"{meta['newer_revision']}; the FAA AD requires the "

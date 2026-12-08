@@ -35,7 +35,8 @@ def show(results):
         # Safety warnings, the way a planner would want them.
         prefix = "EASA AD" if meta.get("authority") == "EASA" else "AD"
         if meta["status"] == "superseded":
-            print(f"   WARNING: superseded by {prefix} {meta['superseded_by']}."
+            print(f"   WARNING: superseded by {prefix} "
+                  f"{meta['superseded_by'] or 'a newer AD'}."
                   " Check the newer AD.")
         elif meta["status"] == "revised":
             print(f"   Note: EASA has since issued {meta['newer_revision']}.")
