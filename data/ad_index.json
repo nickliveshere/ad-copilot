@@ -1,0 +1,3460 @@
+{
+  "2017-17-03": {
+    "ad_number": "2017-17-03",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2021-10-05",
+    "published": "2021-08-31",
+    "fr_document_number": "2021-18702",
+    "source_url": "https://www.federalregister.gov/documents/2021/08/31/2021-18702/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/08/31/2021-18702.txt",
+    "retrieved_at": "2026-12-08T13:36:38+00:00",
+    "replaces": [
+      "2017-12-13"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2019-24-01": {
+    "ad_number": "2019-24-01",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 28, Fuel.",
+    "effective_date": "2020-02-19",
+    "published": "2020-01-15",
+    "fr_document_number": "2019-27884",
+    "source_url": "https://www.federalregister.gov/documents/2020/01/15/2019-27884/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/01/15/2019-27884.txt",
+    "retrieved_at": "2026-12-08T13:35:05+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2019-26-11": {
+    "ad_number": "2019-26-11",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 25, Equipment/ furnishings.",
+    "effective_date": "2020-03-12",
+    "published": "2020-02-06",
+    "fr_document_number": "2020-02322",
+    "source_url": "https://www.federalregister.gov/documents/2020/02/06/2020-02322/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/02/06/2020-02322.txt",
+    "retrieved_at": "2026-12-08T13:35:10+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2022-18-09"
+  },
+  "2020-01-12": {
+    "ad_number": "2020-01-12",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 34, Navigation.",
+    "effective_date": "2020-02-14",
+    "published": "2020-01-30",
+    "fr_document_number": "2020-01633",
+    "source_url": "https://www.federalregister.gov/documents/2020/01/30/2020-01633/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/01/30/2020-01633.txt",
+    "retrieved_at": "2026-12-08T13:35:07+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2020-01-17": {
+    "ad_number": "2020-01-17",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 25, Equipment/ furnishings.",
+    "effective_date": "2020-02-14",
+    "published": "2020-01-30",
+    "fr_document_number": "2020-01634",
+    "source_url": "https://www.federalregister.gov/documents/2020/01/30/2020-01634/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/01/30/2020-01634.txt",
+    "retrieved_at": "2026-12-08T13:35:08+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2020-25-03"
+  },
+  "2020-02-20": {
+    "ad_number": "2020-02-20",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2020-03-20",
+    "published": "2020-02-14",
+    "fr_document_number": "2020-02974",
+    "source_url": "https://www.federalregister.gov/documents/2020/02/14/2020-02974/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/02/14/2020-02974.txt",
+    "retrieved_at": "2026-12-08T13:35:12+00:00",
+    "replaces": [
+      "2014-24-07"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2020-03-15": {
+    "ad_number": "2020-03-15",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2020-04-02",
+    "published": "2020-02-27",
+    "fr_document_number": "2020-03966",
+    "source_url": "https://www.federalregister.gov/documents/2020/02/27/2020-03966/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/02/27/2020-03966.txt",
+    "retrieved_at": "2026-12-08T13:35:14+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2020-05-14": {
+    "ad_number": "2020-05-14",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 57, Wings.",
+    "effective_date": "2020-04-20",
+    "published": "2020-03-16",
+    "fr_document_number": "2020-05255",
+    "source_url": "https://www.federalregister.gov/documents/2020/03/16/2020-05255/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/03/16/2020-05255.txt",
+    "retrieved_at": "2026-12-08T13:35:15+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2020-05-15": {
+    "ad_number": "2020-05-15",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 29, Hydraulic power.",
+    "effective_date": "2020-04-24",
+    "published": "2020-03-20",
+    "fr_document_number": "2020-05765",
+    "source_url": "https://www.federalregister.gov/documents/2020/03/20/2020-05765/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/03/20/2020-05765.txt",
+    "retrieved_at": "2026-12-08T13:35:22+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2020-05-16": {
+    "ad_number": "2020-05-16",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 57, Wings.",
+    "effective_date": "2020-04-24",
+    "published": "2020-03-20",
+    "fr_document_number": "2020-05764",
+    "source_url": "https://www.federalregister.gov/documents/2020/03/20/2020-05764/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/03/20/2020-05764.txt",
+    "retrieved_at": "2026-12-08T13:35:20+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2024-06-07"
+  },
+  "2020-05-17": {
+    "ad_number": "2020-05-17",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 28, Fuel.",
+    "effective_date": "2020-04-24",
+    "published": "2020-03-20",
+    "fr_document_number": "2020-05707",
+    "source_url": "https://www.federalregister.gov/documents/2020/03/20/2020-05707/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/03/20/2020-05707.txt",
+    "retrieved_at": "2026-12-08T13:35:17+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2020-05-19": {
+    "ad_number": "2020-05-19",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 92, Electric and Electronic Common Installation.",
+    "effective_date": "2020-04-24",
+    "published": "2020-03-20",
+    "fr_document_number": "2020-05763",
+    "source_url": "https://www.federalregister.gov/documents/2020/03/20/2020-05763/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/03/20/2020-05763.txt",
+    "retrieved_at": "2026-12-08T13:35:19+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2020-06-10": {
+    "ad_number": "2020-06-10",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2020-05-04",
+    "published": "2020-03-30",
+    "fr_document_number": "2020-06504",
+    "source_url": "https://www.federalregister.gov/documents/2020/03/30/2020-06504/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/03/30/2020-06504.txt",
+    "retrieved_at": "2026-12-08T13:35:24+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2023-18-02"
+  },
+  "2020-06-18": {
+    "ad_number": "2020-06-18",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 27, Flight controls.",
+    "effective_date": "2020-04-02",
+    "published": "2020-04-02",
+    "fr_document_number": "2020-07009",
+    "source_url": "https://www.federalregister.gov/documents/2020/04/02/2020-07009/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/04/02/2020-07009.txt",
+    "retrieved_at": "2026-12-08T13:35:26+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2025-16-10"
+  },
+  "2020-07-10": {
+    "ad_number": "2020-07-10",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 54, Nacelles/ pylons.",
+    "effective_date": "2020-04-22",
+    "published": "2020-04-07",
+    "fr_document_number": "2020-07342",
+    "source_url": "https://www.federalregister.gov/documents/2020/04/07/2020-07342/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/04/07/2020-07342.txt",
+    "retrieved_at": "2026-12-08T13:35:27+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2020-07-18": {
+    "ad_number": "2020-07-18",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2020-05-26",
+    "published": "2020-04-20",
+    "fr_document_number": "2020-08201",
+    "source_url": "https://www.federalregister.gov/documents/2020/04/20/2020-08201/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/04/20/2020-08201.txt",
+    "retrieved_at": "2026-12-08T13:35:31+00:00",
+    "replaces": [
+      "2017-05-12"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2020-12-11": {
+    "ad_number": "2020-12-11",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 22, Auto Flight.",
+    "effective_date": "2020-07-24",
+    "published": "2020-07-09",
+    "fr_document_number": "2020-14778",
+    "source_url": "https://www.federalregister.gov/documents/2020/07/09/2020-14778/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/07/09/2020-14778.txt",
+    "retrieved_at": "2026-12-08T13:35:33+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2022-24-14"
+  },
+  "2020-12-16": {
+    "ad_number": "2020-12-16",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A320"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 26, Fire protection.",
+    "effective_date": "2020-09-08",
+    "published": "2020-08-03",
+    "fr_document_number": "2020-16728",
+    "source_url": "https://www.federalregister.gov/documents/2020/08/03/2020-16728/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/08/03/2020-16728.txt",
+    "retrieved_at": "2026-12-08T13:35:37+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2020-14-05": {
+    "ad_number": "2020-14-05",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2020-08-07",
+    "published": "2020-07-23",
+    "fr_document_number": "2020-15882",
+    "source_url": "https://www.federalregister.gov/documents/2020/07/23/2020-15882/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/07/23/2020-15882.txt",
+    "retrieved_at": "2026-12-08T13:35:36+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2020-14-08": {
+    "ad_number": "2020-14-08",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 32, Landing Gear.",
+    "effective_date": "2020-08-07",
+    "published": "2020-07-23",
+    "fr_document_number": "2020-15816",
+    "source_url": "https://www.federalregister.gov/documents/2020/07/23/2020-15816/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/07/23/2020-15816.txt",
+    "retrieved_at": "2026-12-08T13:35:34+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2020-16-01": {
+    "ad_number": "2020-16-01",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 26, Fire protection.",
+    "effective_date": "2020-08-19",
+    "published": "2020-08-04",
+    "fr_document_number": "2020-16892",
+    "source_url": "https://www.federalregister.gov/documents/2020/08/04/2020-16892/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/08/04/2020-16892.txt",
+    "retrieved_at": "2026-12-08T13:35:39+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2022-04-08"
+  },
+  "2020-17-01": {
+    "ad_number": "2020-17-01",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 28, Fuel.",
+    "effective_date": "2020-09-09",
+    "published": "2020-08-25",
+    "fr_document_number": "2020-18489",
+    "source_url": "https://www.federalregister.gov/documents/2020/08/25/2020-18489/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/08/25/2020-18489.txt",
+    "retrieved_at": "2026-12-08T13:35:41+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2020-17-03": {
+    "ad_number": "2020-17-03",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2020-10-02",
+    "published": "2020-08-28",
+    "fr_document_number": "2020-18930",
+    "source_url": "https://www.federalregister.gov/documents/2020/08/28/2020-18930/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/08/28/2020-18930.txt",
+    "retrieved_at": "2026-12-08T13:35:43+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2020-18-06": {
+    "ad_number": "2020-18-06",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2020-10-08",
+    "published": "2020-09-03",
+    "fr_document_number": "2020-19401",
+    "source_url": "https://www.federalregister.gov/documents/2020/09/03/2020-19401/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/09/03/2020-19401.txt",
+    "retrieved_at": "2026-12-08T13:35:44+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2020-18-07": {
+    "ad_number": "2020-18-07",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2020-10-09",
+    "published": "2020-09-04",
+    "fr_document_number": "2020-19581",
+    "source_url": "https://www.federalregister.gov/documents/2020/09/04/2020-19581/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/09/04/2020-19581.txt",
+    "retrieved_at": "2026-12-08T13:35:47+00:00",
+    "replaces": [
+      "2016-18-09"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2020-18-10": {
+    "ad_number": "2020-18-10",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 28, Fuel.",
+    "effective_date": "2020-10-06",
+    "published": "2020-09-21",
+    "fr_document_number": "2020-20680",
+    "source_url": "https://www.federalregister.gov/documents/2020/09/21/2020-20680/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/09/21/2020-20680.txt",
+    "retrieved_at": "2026-12-08T13:35:49+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2020-19-03": {
+    "ad_number": "2020-19-03",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2020-10-27",
+    "published": "2020-09-22",
+    "fr_document_number": "2020-20826",
+    "source_url": "https://www.federalregister.gov/documents/2020/09/22/2020-20826/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/09/22/2020-20826.txt",
+    "retrieved_at": "2026-12-08T13:35:50+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2020-20-05": {
+    "ad_number": "2020-20-05",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 05, Time Limits/ Maintenance Checks.",
+    "effective_date": "2020-11-19",
+    "published": "2020-10-15",
+    "fr_document_number": "2020-22760",
+    "source_url": "https://www.federalregister.gov/documents/2020/10/15/2020-22760/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/10/15/2020-22760.txt",
+    "retrieved_at": "2026-12-08T13:35:54+00:00",
+    "replaces": [
+      "2018-25-02",
+      "2019-23-01"
+    ],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2023-13-10"
+  },
+  "2020-21-09": {
+    "ad_number": "2020-21-09",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 32, Landing gear.",
+    "effective_date": "2020-10-30",
+    "published": "2020-10-15",
+    "fr_document_number": "2020-22763",
+    "source_url": "https://www.federalregister.gov/documents/2020/10/15/2020-22763/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/10/15/2020-22763.txt",
+    "retrieved_at": "2026-12-08T13:35:55+00:00",
+    "replaces": [],
+    "corrections": [
+      "https://www.federalregister.gov/documents/2020/10/27/2020-23658/airworthiness-directives-airbus-sas-airplanes"
+    ],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2020-21-10": {
+    "ad_number": "2020-21-10",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 05, Time Limits/ Maintenance Checks.",
+    "effective_date": "2020-11-19",
+    "published": "2020-10-15",
+    "fr_document_number": "2020-22758",
+    "source_url": "https://www.federalregister.gov/documents/2020/10/15/2020-22758/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/10/15/2020-22758.txt",
+    "retrieved_at": "2026-12-08T13:35:52+00:00",
+    "replaces": [
+      "2017-19-24",
+      "2018-16-04"
+    ],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2023-05-02"
+  },
+  "2020-21-11": {
+    "ad_number": "2020-21-11",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 05, Time Limits/ Maintenance Checks.",
+    "effective_date": "2020-11-20",
+    "published": "2020-10-16",
+    "fr_document_number": "2020-22793",
+    "source_url": "https://www.federalregister.gov/documents/2020/10/16/2020-22793/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/10/16/2020-22793.txt",
+    "retrieved_at": "2026-12-08T13:35:57+00:00",
+    "replaces": [
+      "2015-22-08",
+      "2018-17-19",
+      "2019-19-15"
+    ],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2022-22-10"
+  },
+  "2020-22-06": {
+    "ad_number": "2020-22-06",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2020-12-14",
+    "published": "2020-11-09",
+    "fr_document_number": "2020-24642",
+    "source_url": "https://www.federalregister.gov/documents/2020/11/09/2020-24642/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/11/09/2020-24642.txt",
+    "retrieved_at": "2026-12-08T13:36:03+00:00",
+    "replaces": [
+      "2004-25-02"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2020-22-08": {
+    "ad_number": "2020-22-08",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 23, Communications; 44, Cabin systems.",
+    "effective_date": "2020-11-19",
+    "published": "2020-11-04",
+    "fr_document_number": "2020-24345",
+    "source_url": "https://www.federalregister.gov/documents/2020/11/04/2020-24345/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/11/04/2020-24345.txt",
+    "retrieved_at": "2026-12-08T13:36:00+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2020-22-16": {
+    "ad_number": "2020-22-16",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 05, Time Limits/ Maintenance Checks.",
+    "effective_date": "2020-12-10",
+    "published": "2020-11-05",
+    "fr_document_number": "2020-24527",
+    "source_url": "https://www.federalregister.gov/documents/2020/11/05/2020-24527/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/11/05/2020-24527.txt",
+    "retrieved_at": "2026-12-08T13:36:01+00:00",
+    "replaces": [
+      "2017-25-04",
+      "2019-03-17"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2020-25-03": {
+    "ad_number": "2020-25-03",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 25, Equipment/ furnishings.",
+    "effective_date": "2020-12-28",
+    "published": "2020-12-10",
+    "fr_document_number": "2020-27004",
+    "source_url": "https://www.federalregister.gov/documents/2020/12/10/2020-27004/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/12/10/2020-27004.txt",
+    "retrieved_at": "2026-12-08T13:36:04+00:00",
+    "replaces": [
+      "2020-01-17"
+    ],
+    "corrections": [],
+    "status": "removed",
+    "superseded_by": null
+  },
+  "2020-26-01": {
+    "ad_number": "2020-26-01",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 32, Landing gear.",
+    "effective_date": "2021-01-04",
+    "published": "2020-12-18",
+    "fr_document_number": "2020-27975",
+    "source_url": "https://www.federalregister.gov/documents/2020/12/18/2020-27975/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/12/18/2020-27975.txt",
+    "retrieved_at": "2026-12-08T13:36:06+00:00",
+    "replaces": [
+      "2019-03-18"
+    ],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2022-12-05"
+  },
+  "2020-26-15": {
+    "ad_number": "2020-26-15",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2021-02-02",
+    "published": "2020-12-29",
+    "fr_document_number": "2020-28858",
+    "source_url": "https://www.federalregister.gov/documents/2020/12/29/2020-28858/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2020/12/29/2020-28858.txt",
+    "retrieved_at": "2026-12-08T13:36:07+00:00",
+    "replaces": [
+      "2016-07-14"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2021-02-17": {
+    "ad_number": "2021-02-17",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 25, Equipment/ Furnishings.",
+    "effective_date": "2021-03-30",
+    "published": "2021-02-23",
+    "fr_document_number": "2021-03569",
+    "source_url": "https://www.federalregister.gov/documents/2021/02/23/2021-03569/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/02/23/2021-03569.txt",
+    "retrieved_at": "2026-12-08T13:36:12+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2021-03-05": {
+    "ad_number": "2021-03-05",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 55, Stabilizers.",
+    "effective_date": "2021-02-22",
+    "published": "2021-02-05",
+    "fr_document_number": "2021-02477",
+    "source_url": "https://www.federalregister.gov/documents/2021/02/05/2021-02477/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/02/05/2021-02477.txt",
+    "retrieved_at": "2026-12-08T13:36:11+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2021-05-20": {
+    "ad_number": "2021-05-20",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 71, Powerplant.",
+    "effective_date": "2021-04-21",
+    "published": "2021-03-17",
+    "fr_document_number": "2021-05534",
+    "source_url": "https://www.federalregister.gov/documents/2021/03/17/2021-05534/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/03/17/2021-05534.txt",
+    "retrieved_at": "2026-12-08T13:36:14+00:00",
+    "replaces": [
+      "2018-16-02"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2021-07-01": {
+    "ad_number": "2021-07-01",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 32, Landing gear.",
+    "effective_date": "2021-05-10",
+    "published": "2021-04-05",
+    "fr_document_number": "2021-06897",
+    "source_url": "https://www.federalregister.gov/documents/2021/04/05/2021-06897/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/04/05/2021-06897.txt",
+    "retrieved_at": "2026-12-08T13:36:16+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2021-08-13": {
+    "ad_number": "2021-08-13",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 35, Oxygen.",
+    "effective_date": "2021-06-01",
+    "published": "2021-04-26",
+    "fr_document_number": "2021-08575",
+    "source_url": "https://www.federalregister.gov/documents/2021/04/26/2021-08575/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/04/26/2021-08575.txt",
+    "retrieved_at": "2026-12-08T13:36:18+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2021-09-01": {
+    "ad_number": "2021-09-01",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 25, Equipment/ furnishings.",
+    "effective_date": "2021-06-01",
+    "published": "2021-04-26",
+    "fr_document_number": "2021-08577",
+    "source_url": "https://www.federalregister.gov/documents/2021/04/26/2021-08577/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/04/26/2021-08577.txt",
+    "retrieved_at": "2026-12-08T13:36:20+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2021-09-19": {
+    "ad_number": "2021-09-19",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 71, Powerplant.",
+    "effective_date": "2021-07-09",
+    "published": "2021-06-04",
+    "fr_document_number": "2021-11726",
+    "source_url": "https://www.federalregister.gov/documents/2021/06/04/2021-11726/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/06/04/2021-11726.txt",
+    "retrieved_at": "2026-12-08T13:36:26+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2021-10-04": {
+    "ad_number": "2021-10-04",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 28, Fuel.",
+    "effective_date": "2021-04-29",
+    "published": "2021-04-29",
+    "fr_document_number": "2021-09082",
+    "source_url": "https://www.federalregister.gov/documents/2021/04/29/2021-09082/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/04/29/2021-09082.txt",
+    "retrieved_at": "2026-12-08T13:36:21+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2021-10-29": {
+    "ad_number": "2021-10-29",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2021-06-16",
+    "published": "2021-06-01",
+    "fr_document_number": "2021-11428",
+    "source_url": "https://www.federalregister.gov/documents/2021/06/01/2021-11428/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/06/01/2021-11428.txt",
+    "retrieved_at": "2026-12-08T13:36:25+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2021-11-06": {
+    "ad_number": "2021-11-06",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 56, Windows.",
+    "effective_date": "2021-06-04",
+    "published": "2021-05-20",
+    "fr_document_number": "2021-10590",
+    "source_url": "https://www.federalregister.gov/documents/2021/05/20/2021-10590/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/05/20/2021-10590.txt",
+    "retrieved_at": "2026-12-08T13:36:23+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2021-14-08": {
+    "ad_number": "2021-14-08",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 34, Navigation.",
+    "effective_date": "2021-07-01",
+    "published": "2021-07-01",
+    "fr_document_number": "2021-14158",
+    "source_url": "https://www.federalregister.gov/documents/2021/07/01/2021-14158/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/07/01/2021-14158.txt",
+    "retrieved_at": "2026-12-08T13:36:29+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2022-22-11"
+  },
+  "2021-16-01": {
+    "ad_number": "2021-16-01",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 05, Time Limits/ Maintenance Checks.",
+    "effective_date": "2021-09-28",
+    "published": "2021-08-24",
+    "fr_document_number": "2021-18093",
+    "source_url": "https://www.federalregister.gov/documents/2021/08/24/2021-18093/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/08/24/2021-18093.txt",
+    "retrieved_at": "2026-12-08T13:36:35+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2021-17-04": {
+    "ad_number": "2021-17-04",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2021-10-05",
+    "published": "2021-08-31",
+    "fr_document_number": "2021-18703",
+    "source_url": "https://www.federalregister.gov/documents/2021/08/31/2021-18703/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/08/31/2021-18703.txt",
+    "retrieved_at": "2026-12-08T13:36:40+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2021-18-04": {
+    "ad_number": "2021-18-04",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 26, Fire protection; 52, Doors.",
+    "effective_date": "2021-10-20",
+    "published": "2021-09-15",
+    "fr_document_number": "2021-19816",
+    "source_url": "https://www.federalregister.gov/documents/2021/09/15/2021-19816/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/09/15/2021-19816.txt",
+    "retrieved_at": "2026-12-08T13:36:46+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2021-18-08": {
+    "ad_number": "2021-18-08",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 29, Hydraulic Power.",
+    "effective_date": "2021-09-14",
+    "published": "2021-08-30",
+    "fr_document_number": "2021-18706",
+    "source_url": "https://www.federalregister.gov/documents/2021/08/30/2021-18706/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/08/30/2021-18706.txt",
+    "retrieved_at": "2026-12-08T13:36:37+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2021-23-05"
+  },
+  "2021-20-08": {
+    "ad_number": "2021-20-08",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 24, Electrical Power.",
+    "effective_date": "2021-11-18",
+    "published": "2021-10-14",
+    "fr_document_number": "2021-22225",
+    "source_url": "https://www.federalregister.gov/documents/2021/10/14/2021-22225/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/10/14/2021-22225.txt",
+    "retrieved_at": "2026-12-08T13:36:47+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2024-08-08"
+  },
+  "2021-21-02": {
+    "ad_number": "2021-21-02",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 24, Electrical Power.",
+    "effective_date": "2021-12-20",
+    "published": "2021-11-15",
+    "fr_document_number": "2021-24508",
+    "source_url": "https://www.federalregister.gov/documents/2021/11/15/2021-24508/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/11/15/2021-24508.txt",
+    "retrieved_at": "2026-12-08T13:36:53+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2024-11-01"
+  },
+  "2021-22-04": {
+    "ad_number": "2021-22-04",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 57, Wings.",
+    "effective_date": "2021-12-27",
+    "published": "2021-11-19",
+    "fr_document_number": "2021-25201",
+    "source_url": "https://www.federalregister.gov/documents/2021/11/19/2021-25201/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/11/19/2021-25201.txt",
+    "retrieved_at": "2026-12-08T13:36:54+00:00",
+    "replaces": [
+      "2019-21-10"
+    ],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2022-24-13"
+  },
+  "2021-22-07": {
+    "ad_number": "2021-22-07",
+    "title": "Airworthiness Directives; Umlaut Engineering GmbH (Previously P3 Engineering GmbH) HAFEX (Halon-Free) Hand-Held Fire Extinguishers",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Joint Aircraft Service Component (JASC) Code: 2622, Fire Bottle, Portable.",
+    "effective_date": "2021-11-18",
+    "published": "2021-11-03",
+    "fr_document_number": "2021-24008",
+    "source_url": "https://www.federalregister.gov/documents/2021/11/03/2021-24008/airworthiness-directives-umlaut-engineering-gmbh-previously-p3-engineering-gmbh-hafex-halon-free",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/11/03/2021-24008.txt",
+    "retrieved_at": "2026-12-08T13:36:49+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2021-23-05": {
+    "ad_number": "2021-23-05",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 29, Hydraulic power.",
+    "effective_date": "2021-11-23",
+    "published": "2021-11-08",
+    "fr_document_number": "2021-24447",
+    "source_url": "https://www.federalregister.gov/documents/2021/11/08/2021-24447/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/11/08/2021-24447.txt",
+    "retrieved_at": "2026-12-08T13:36:51+00:00",
+    "replaces": [
+      "2021-18-08"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2021-23-15": {
+    "ad_number": "2021-23-15",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 25, Equipment/ Furnishings.",
+    "effective_date": "2022-01-10",
+    "published": "2021-12-06",
+    "fr_document_number": "2021-26394",
+    "source_url": "https://www.federalregister.gov/documents/2021/12/06/2021-26394/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/12/06/2021-26394.txt",
+    "retrieved_at": "2026-12-08T13:36:56+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2022-18-09"
+  },
+  "2021-25-14": {
+    "ad_number": "2021-25-14",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 57, Wings. [[Page 72174]]",
+    "effective_date": "2022-01-05",
+    "published": "2021-12-21",
+    "fr_document_number": "2021-27707",
+    "source_url": "https://www.federalregister.gov/documents/2021/12/21/2021-27707/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2021/12/21/2021-27707.txt",
+    "retrieved_at": "2026-12-08T13:36:58+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2025-13-10"
+  },
+  "2022-02-11": {
+    "ad_number": "2022-02-11",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2022-03-15",
+    "published": "2022-02-08",
+    "fr_document_number": "2022-02554",
+    "source_url": "https://www.federalregister.gov/documents/2022/02/08/2022-02554/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/02/08/2022-02554.txt",
+    "retrieved_at": "2026-12-08T13:37:01+00:00",
+    "replaces": [
+      "2019-20-10"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2022-04-03": {
+    "ad_number": "2022-04-03",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 05, Time Limits/ Maintenance Checks.",
+    "effective_date": "2022-03-30",
+    "published": "2022-02-23",
+    "fr_document_number": "2022-03730",
+    "source_url": "https://www.federalregister.gov/documents/2022/02/23/2022-03730/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/02/23/2022-03730.txt",
+    "retrieved_at": "2026-12-08T13:37:03+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2022-04-08": {
+    "ad_number": "2022-04-08",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 26, Fire protection; 52, Doors.",
+    "effective_date": "2022-04-11",
+    "published": "2022-03-07",
+    "fr_document_number": "2022-04665",
+    "source_url": "https://www.federalregister.gov/documents/2022/03/07/2022-04665/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/03/07/2022-04665.txt",
+    "retrieved_at": "2026-12-08T13:37:06+00:00",
+    "replaces": [
+      "2020-16-01"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2022-04-09": {
+    "ad_number": "2022-04-09",
+    "title": "Airworthiness Directives; AVOX System Inc. (Formerly Scott Aviation) Oxygen Cylinder and Valve Assemblies and Oxygen Valve Assemblies",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 35, Oxygen System.",
+    "effective_date": "2022-04-04",
+    "published": "2022-02-28",
+    "fr_document_number": "2022-04146",
+    "source_url": "https://www.federalregister.gov/documents/2022/02/28/2022-04146/airworthiness-directives-avox-system-inc-formerly-scott-aviation-oxygen-cylinder-and-valve",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/02/28/2022-04146.txt",
+    "retrieved_at": "2026-12-08T13:37:04+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2023-13-11"
+  },
+  "2022-06-02": {
+    "ad_number": "2022-06-02",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 25, Equipment/ furnishings.",
+    "effective_date": "2022-04-26",
+    "published": "2022-03-22",
+    "fr_document_number": "2022-05617",
+    "source_url": "https://www.federalregister.gov/documents/2022/03/22/2022-05617/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/03/22/2022-05617.txt",
+    "retrieved_at": "2026-12-08T13:37:08+00:00",
+    "replaces": [
+      "2013-25-11"
+    ],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2023-05-14"
+  },
+  "2022-06-21": {
+    "ad_number": "2022-06-21",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 57, Wings.",
+    "effective_date": "2022-05-10",
+    "published": "2022-04-05",
+    "fr_document_number": "2022-07085",
+    "source_url": "https://www.federalregister.gov/documents/2022/04/05/2022-07085/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/04/05/2022-07085.txt",
+    "retrieved_at": "2026-12-08T13:37:10+00:00",
+    "replaces": [
+      "2018-09-09"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2022-07-08": {
+    "ad_number": "2022-07-08",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 05, Time Limits/ Maintenance Checks; 27, Flight Controls.",
+    "effective_date": "2022-05-19",
+    "published": "2022-04-14",
+    "fr_document_number": "2022-07859",
+    "source_url": "https://www.federalregister.gov/documents/2022/04/14/2022-07859/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/04/14/2022-07859.txt",
+    "retrieved_at": "2026-12-08T13:37:12+00:00",
+    "replaces": [
+      "2016-17-12"
+    ],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2023-05-02"
+  },
+  "2022-07-15": {
+    "ad_number": "2022-07-15",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 32, Landing gear.",
+    "effective_date": "2022-05-02",
+    "published": "2022-04-15",
+    "fr_document_number": "2022-08213",
+    "source_url": "https://www.federalregister.gov/documents/2022/04/15/2022-08213/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/04/15/2022-08213.txt",
+    "retrieved_at": "2026-12-08T13:37:14+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2023-25-05"
+  },
+  "2022-08-08": {
+    "ad_number": "2022-08-08",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2022-05-26",
+    "published": "2022-04-21",
+    "fr_document_number": "2022-08494",
+    "source_url": "https://www.federalregister.gov/documents/2022/04/21/2022-08494/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/04/21/2022-08494.txt",
+    "retrieved_at": "2026-12-08T13:37:15+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2022-09-16": {
+    "ad_number": "2022-09-16",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 05, Time Limits/ Maintenance Checks.",
+    "effective_date": "2022-06-30",
+    "published": "2022-05-26",
+    "fr_document_number": "2022-11209",
+    "source_url": "https://www.federalregister.gov/documents/2022/05/26/2022-11209/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/05/26/2022-11209.txt",
+    "retrieved_at": "2026-12-08T13:37:18+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2023-13-10"
+  },
+  "2022-10-08": {
+    "ad_number": "2022-10-08",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A320"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 25, Equipment/ Furnishings.",
+    "effective_date": "2022-06-07",
+    "published": "2022-05-23",
+    "fr_document_number": "2022-10867",
+    "source_url": "https://www.federalregister.gov/documents/2022/05/23/2022-10867/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/05/23/2022-10867.txt",
+    "retrieved_at": "2026-12-08T13:37:17+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2023-14-05"
+  },
+  "2022-12-05": {
+    "ad_number": "2022-12-05",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 32, Landing gear.",
+    "effective_date": "2022-09-02",
+    "published": "2022-07-29",
+    "fr_document_number": "2022-16101",
+    "source_url": "https://www.federalregister.gov/documents/2022/07/29/2022-16101/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/07/29/2022-16101.txt",
+    "retrieved_at": "2026-12-08T13:37:26+00:00",
+    "replaces": [
+      "2020-26-01"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2022-14-01": {
+    "ad_number": "2022-14-01",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 57, Wings.",
+    "effective_date": "2022-08-18",
+    "published": "2022-07-14",
+    "fr_document_number": "2022-14969",
+    "source_url": "https://www.federalregister.gov/documents/2022/07/14/2022-14969/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/07/14/2022-14969.txt",
+    "retrieved_at": "2026-12-08T13:37:20+00:00",
+    "replaces": [
+      "2019-03-25"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2022-14-10": {
+    "ad_number": "2022-14-10",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 57, Wings.",
+    "effective_date": "2022-08-19",
+    "published": "2022-07-15",
+    "fr_document_number": "2022-15189",
+    "source_url": "https://www.federalregister.gov/documents/2022/07/15/2022-15189/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/07/15/2022-15189.txt",
+    "retrieved_at": "2026-12-08T13:37:22+00:00",
+    "replaces": [
+      "2018-13-08"
+    ],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2024-12-01"
+  },
+  "2022-18-05": {
+    "ad_number": "2022-18-05",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 25, Equipment/ furnishings.",
+    "effective_date": "2022-10-13",
+    "published": "2022-09-08",
+    "fr_document_number": "2022-19279",
+    "source_url": "https://www.federalregister.gov/documents/2022/09/08/2022-19279/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/09/08/2022-19279.txt",
+    "retrieved_at": "2026-12-08T13:37:28+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2022-18-09": {
+    "ad_number": "2022-18-09",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 25, Equipment/ Furnishings.",
+    "effective_date": "2022-10-20",
+    "published": "2022-09-15",
+    "fr_document_number": "2022-19810",
+    "source_url": "https://www.federalregister.gov/documents/2022/09/15/2022-19810/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/09/15/2022-19810.txt",
+    "retrieved_at": "2026-12-08T13:37:29+00:00",
+    "replaces": [
+      "2019-26-11",
+      "2021-23-15"
+    ],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2023-20-12"
+  },
+  "2022-19-10": {
+    "ad_number": "2022-19-10",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 25, Equipment/ furnishings.",
+    "effective_date": "2022-10-19",
+    "published": "2022-10-04",
+    "fr_document_number": "2022-21442",
+    "source_url": "https://www.federalregister.gov/documents/2022/10/04/2022-21442/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/10/04/2022-21442.txt",
+    "retrieved_at": "2026-12-08T13:37:34+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2022-20-06": {
+    "ad_number": "2022-20-06",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Codes 30, Ice and rain protection; and 36, Pneumatic.",
+    "effective_date": "2022-10-07",
+    "published": "2022-09-22",
+    "fr_document_number": "2022-20605",
+    "source_url": "https://www.federalregister.gov/documents/2022/09/22/2022-20605/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/09/22/2022-20605.txt",
+    "retrieved_at": "2026-12-08T13:37:31+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2022-21-04": {
+    "ad_number": "2022-21-04",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 25, Equipment/ Furnishings.",
+    "effective_date": "2022-10-28",
+    "published": "2022-10-13",
+    "fr_document_number": "2022-22320",
+    "source_url": "https://www.federalregister.gov/documents/2022/10/13/2022-22320/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/10/13/2022-22320.txt",
+    "retrieved_at": "2026-12-08T13:37:36+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2022-22-04": {
+    "ad_number": "2022-22-04",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2022-12-30",
+    "published": "2022-11-25",
+    "fr_document_number": "2022-25509",
+    "source_url": "https://www.federalregister.gov/documents/2022/11/25/2022-25509/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/11/25/2022-25509.txt",
+    "retrieved_at": "2026-12-08T13:37:38+00:00",
+    "replaces": [
+      "2018-03-12"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2022-22-10": {
+    "ad_number": "2022-22-10",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 05, Time Limits/ Maintenance Checks.",
+    "effective_date": "2022-12-30",
+    "published": "2022-11-25",
+    "fr_document_number": "2022-25510",
+    "source_url": "https://www.federalregister.gov/documents/2022/11/25/2022-25510/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/11/25/2022-25510.txt",
+    "retrieved_at": "2026-12-08T13:37:39+00:00",
+    "replaces": [
+      "2020-21-11"
+    ],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2025-02-04"
+  },
+  "2022-22-11": {
+    "ad_number": "2022-22-11",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 27, Flight Control System; 34, Navigation.",
+    "effective_date": "2022-12-30",
+    "published": "2022-11-25",
+    "fr_document_number": "2022-25511",
+    "source_url": "https://www.federalregister.gov/documents/2022/11/25/2022-25511/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/11/25/2022-25511.txt",
+    "retrieved_at": "2026-12-08T13:37:41+00:00",
+    "replaces": [
+      "2021-14-08"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2022-24-03": {
+    "ad_number": "2022-24-03",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 71, Powerplant.",
+    "effective_date": "2023-01-09",
+    "published": "2022-12-05",
+    "fr_document_number": "2022-26356",
+    "source_url": "https://www.federalregister.gov/documents/2022/12/05/2022-26356/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/12/05/2022-26356.txt",
+    "retrieved_at": "2026-12-08T13:37:43+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2022-24-05": {
+    "ad_number": "2022-24-05",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 25, Equipment/ Furnishings.",
+    "effective_date": "2023-01-09",
+    "published": "2022-12-05",
+    "fr_document_number": "2022-26357",
+    "source_url": "https://www.federalregister.gov/documents/2022/12/05/2022-26357/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/12/05/2022-26357.txt",
+    "retrieved_at": "2026-12-08T13:37:45+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2022-24-13": {
+    "ad_number": "2022-24-13",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 57, Wings.",
+    "effective_date": "2023-01-18",
+    "published": "2022-12-14",
+    "fr_document_number": "2022-27017",
+    "source_url": "https://www.federalregister.gov/documents/2022/12/14/2022-27017/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/12/14/2022-27017.txt",
+    "retrieved_at": "2026-12-08T13:37:46+00:00",
+    "replaces": [
+      "2021-22-04"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2022-24-14": {
+    "ad_number": "2022-24-14",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 22, Auto Flight.",
+    "effective_date": "2023-01-18",
+    "published": "2022-12-14",
+    "fr_document_number": "2022-27018",
+    "source_url": "https://www.federalregister.gov/documents/2022/12/14/2022-27018/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2022/12/14/2022-27018.txt",
+    "retrieved_at": "2026-12-08T13:37:48+00:00",
+    "replaces": [
+      "2020-12-11"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2023-01-01": {
+    "ad_number": "2023-01-01",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 32, Landing gear.",
+    "effective_date": "2023-03-08",
+    "published": "2023-02-01",
+    "fr_document_number": "2023-02010",
+    "source_url": "https://www.federalregister.gov/documents/2023/02/01/2023-02010/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2023/02/01/2023-02010.txt",
+    "retrieved_at": "2026-12-08T13:37:53+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2023-02-11": {
+    "ad_number": "2023-02-11",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 52, Doors.",
+    "effective_date": "2023-04-17",
+    "published": "2023-03-13",
+    "fr_document_number": "2023-04955",
+    "source_url": "https://www.federalregister.gov/documents/2023/03/13/2023-04955/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2023/03/13/2023-04955.txt",
+    "retrieved_at": "2026-12-08T13:37:56+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2023-04-06": {
+    "ad_number": "2023-04-06",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 05, Time Limits/ Maintenance Checks.",
+    "effective_date": "2023-04-10",
+    "published": "2023-03-06",
+    "fr_document_number": "2023-04467",
+    "source_url": "https://www.federalregister.gov/documents/2023/03/06/2023-04467/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2023/03/06/2023-04467.txt",
+    "retrieved_at": "2026-12-08T13:37:54+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2024-19-13"
+  },
+  "2023-05-02": {
+    "ad_number": "2023-05-02",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 05, Time Limits/ Maintenance Checks.",
+    "effective_date": "2023-04-18",
+    "published": "2023-03-14",
+    "fr_document_number": "2023-05061",
+    "source_url": "https://www.federalregister.gov/documents/2023/03/14/2023-05061/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2023/03/14/2023-05061.txt",
+    "retrieved_at": "2026-12-08T13:37:58+00:00",
+    "replaces": [
+      "2020-21-10",
+      "2022-07-08"
+    ],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2024-24-10"
+  },
+  "2023-05-14": {
+    "ad_number": "2023-05-14",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 25, Equipment/ furnishings.",
+    "effective_date": "2023-05-12",
+    "published": "2023-04-07",
+    "fr_document_number": "2023-07167",
+    "source_url": "https://www.federalregister.gov/documents/2023/04/07/2023-07167/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2023/04/07/2023-07167.txt",
+    "retrieved_at": "2026-12-08T13:38:01+00:00",
+    "replaces": [
+      "2022-06-02"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2023-06-08": {
+    "ad_number": "2023-06-08",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2023-05-18",
+    "published": "2023-04-13",
+    "fr_document_number": "2023-07752",
+    "source_url": "https://www.federalregister.gov/documents/2023/04/13/2023-07752/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2023/04/13/2023-07752.txt",
+    "retrieved_at": "2026-12-08T13:38:03+00:00",
+    "replaces": [
+      "2019-18-07"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2023-09-01": {
+    "ad_number": "2023-09-01",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 36, Pneumatic.",
+    "effective_date": "2023-06-26",
+    "published": "2023-05-22",
+    "fr_document_number": "2023-10786",
+    "source_url": "https://www.federalregister.gov/documents/2023/05/22/2023-10786/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2023/05/22/2023-10786.txt",
+    "retrieved_at": "2026-12-08T13:38:05+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2024-26-04"
+  },
+  "2023-09-11": {
+    "ad_number": "2023-09-11",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2023-07-10",
+    "published": "2023-06-05",
+    "fr_document_number": "2023-11820",
+    "source_url": "https://www.federalregister.gov/documents/2023/06/05/2023-11820/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2023/06/05/2023-11820.txt",
+    "retrieved_at": "2026-12-08T13:38:08+00:00",
+    "replaces": [
+      "2019-24-13"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2023-10-07": {
+    "ad_number": "2023-10-07",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 28, Fuel.",
+    "effective_date": "2023-11-09",
+    "published": "2023-10-05",
+    "fr_document_number": "2023-22080",
+    "source_url": "https://www.federalregister.gov/documents/2023/10/05/2023-22080/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2023/10/05/2023-22080.txt",
+    "retrieved_at": "2026-12-08T13:38:25+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2023-13-01": {
+    "ad_number": "2023-13-01",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 28, Fuel.",
+    "effective_date": "2023-07-12",
+    "published": "2023-06-27",
+    "fr_document_number": "2023-13743",
+    "source_url": "https://www.federalregister.gov/documents/2023/06/27/2023-13743/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2023/06/27/2023-13743.txt",
+    "retrieved_at": "2026-12-08T13:38:10+00:00",
+    "replaces": [
+      "2008-23-01"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2023-13-03": {
+    "ad_number": "2023-13-03",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 52, Doors.",
+    "effective_date": "2023-09-05",
+    "published": "2023-07-31",
+    "fr_document_number": "2023-16095",
+    "source_url": "https://www.federalregister.gov/documents/2023/07/31/2023-16095/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2023/07/31/2023-16095.txt",
+    "retrieved_at": "2026-12-08T13:38:13+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2023-13-10": {
+    "ad_number": "2023-13-10",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 05, Time Limits/ Maintenance Checks.",
+    "effective_date": "2023-09-05",
+    "published": "2023-08-01",
+    "fr_document_number": "2023-16166",
+    "source_url": "https://www.federalregister.gov/documents/2023/08/01/2023-16166/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2023/08/01/2023-16166.txt",
+    "retrieved_at": "2026-12-08T13:38:15+00:00",
+    "replaces": [
+      "2020-20-05",
+      "2022-09-16"
+    ],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2025-03-06"
+  },
+  "2023-13-11": {
+    "ad_number": "2023-13-11",
+    "title": "Airworthiness Directives; AVOX Systems Inc. (Formerly Scott Aviation) Oxygen Cylinder and Valve Assemblies; and Oxygen Valve Assemblies",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 35, Oxygen.",
+    "effective_date": "2023-09-05",
+    "published": "2023-08-01",
+    "fr_document_number": "2023-16192",
+    "source_url": "https://www.federalregister.gov/documents/2023/08/01/2023-16192/airworthiness-directives-avox-systems-inc-formerly-scott-aviation-oxygen-cylinder-and-valve",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2023/08/01/2023-16192.txt",
+    "retrieved_at": "2026-12-08T13:38:17+00:00",
+    "replaces": [
+      "2022-04-09"
+    ],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2024-19-15"
+  },
+  "2023-14-05": {
+    "ad_number": "2023-14-05",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A320"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 25, Equipment/ Furnishings.",
+    "effective_date": "2023-09-13",
+    "published": "2023-08-29",
+    "fr_document_number": "2023-18527",
+    "source_url": "https://www.federalregister.gov/documents/2023/08/29/2023-18527/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2023/08/29/2023-18527.txt",
+    "retrieved_at": "2026-12-08T13:38:20+00:00",
+    "replaces": [
+      "2022-10-08"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2023-18-02": {
+    "ad_number": "2023-18-02",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2023-10-24",
+    "published": "2023-09-19",
+    "fr_document_number": "2023-20174",
+    "source_url": "https://www.federalregister.gov/documents/2023/09/19/2023-20174/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2023/09/19/2023-20174.txt",
+    "retrieved_at": "2026-12-08T13:38:24+00:00",
+    "replaces": [
+      "2020-06-10"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2023-20-12": {
+    "ad_number": "2023-20-12",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 25, Equipment/ Furnishings.",
+    "effective_date": "2023-11-21",
+    "published": "2023-10-17",
+    "fr_document_number": "2023-22874",
+    "source_url": "https://www.federalregister.gov/documents/2023/10/17/2023-22874/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2023/10/17/2023-22874.txt",
+    "retrieved_at": "2026-12-08T13:38:27+00:00",
+    "replaces": [
+      "2022-18-09"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2023-23-04": {
+    "ad_number": "2023-23-04",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 57, Wings.",
+    "effective_date": "2024-01-16",
+    "published": "2023-12-12",
+    "fr_document_number": "2023-27116",
+    "source_url": "https://www.federalregister.gov/documents/2023/12/12/2023-27116/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2023/12/12/2023-27116.txt",
+    "retrieved_at": "2026-12-08T13:38:30+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2023-23-08": {
+    "ad_number": "2023-23-08",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 92, Electric and electronic common installation.",
+    "effective_date": "2024-01-05",
+    "published": "2023-12-01",
+    "fr_document_number": "2023-26404",
+    "source_url": "https://www.federalregister.gov/documents/2023/12/01/2023-26404/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2023/12/01/2023-26404.txt",
+    "retrieved_at": "2026-12-08T13:38:28+00:00",
+    "replaces": [
+      "2019-07-05"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2023-23-11": {
+    "ad_number": "2023-23-11",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 32, Landing gear.",
+    "effective_date": "2024-01-23",
+    "published": "2023-12-19",
+    "fr_document_number": "2023-27681",
+    "source_url": "https://www.federalregister.gov/documents/2023/12/19/2023-27681/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2023/12/19/2023-27681.txt",
+    "retrieved_at": "2026-12-08T13:38:31+00:00",
+    "replaces": [
+      "2019-12-07"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2023-25-05": {
+    "ad_number": "2023-25-05",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 32, Landing Gear; and America Code 92, Electrical System Installation.",
+    "effective_date": "2024-02-07",
+    "published": "2024-01-03",
+    "fr_document_number": "2023-28851",
+    "source_url": "https://www.federalregister.gov/documents/2024/01/03/2023-28851/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2024/01/03/2023-28851.txt",
+    "retrieved_at": "2026-12-08T13:38:35+00:00",
+    "replaces": [
+      "2022-07-15"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2023-25-09": {
+    "ad_number": "2023-25-09",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 35, Oxygen.",
+    "effective_date": "2024-02-07",
+    "published": "2024-01-03",
+    "fr_document_number": "2023-28854",
+    "source_url": "https://www.federalregister.gov/documents/2024/01/03/2023-28854/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2024/01/03/2023-28854.txt",
+    "retrieved_at": "2026-12-08T13:38:37+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2025-18-03"
+  },
+  "2023-25-12": {
+    "ad_number": "2023-25-12",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 52, Doors.",
+    "effective_date": "2024-02-07",
+    "published": "2024-01-03",
+    "fr_document_number": "2023-28847",
+    "source_url": "https://www.federalregister.gov/documents/2024/01/03/2023-28847/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2024/01/03/2023-28847.txt",
+    "retrieved_at": "2026-12-08T13:38:33+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2024-04-03": {
+    "ad_number": "2024-04-03",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 05, Time Limits/ Maintenance Checks.",
+    "effective_date": "2024-04-19",
+    "published": "2024-03-15",
+    "fr_document_number": "2024-05491",
+    "source_url": "https://www.federalregister.gov/documents/2024/03/15/2024-05491/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2024/03/15/2024-05491.txt",
+    "retrieved_at": "2026-12-08T13:38:40+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2025-03-06"
+  },
+  "2024-04-04": {
+    "ad_number": "2024-04-04",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2024-04-22",
+    "published": "2024-03-18",
+    "fr_document_number": "2024-05494",
+    "source_url": "https://www.federalregister.gov/documents/2024/03/18/2024-05494/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2024/03/18/2024-05494.txt",
+    "retrieved_at": "2026-12-08T13:38:43+00:00",
+    "replaces": [
+      "2018-14-09"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2024-04-07": {
+    "ad_number": "2024-04-07",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 05, Time Limits/ Maintenance Checks.",
+    "effective_date": "2024-04-22",
+    "published": "2024-03-18",
+    "fr_document_number": "2024-05492",
+    "source_url": "https://www.federalregister.gov/documents/2024/03/18/2024-05492/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2024/03/18/2024-05492.txt",
+    "retrieved_at": "2026-12-08T13:38:41+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2024-19-13"
+  },
+  "2024-05-02": {
+    "ad_number": "2024-05-02",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code: 53, Fuselage.",
+    "effective_date": "2024-05-08",
+    "published": "2024-04-03",
+    "fr_document_number": "2024-06996",
+    "source_url": "https://www.federalregister.gov/documents/2024/04/03/2024-06996/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2024/04/03/2024-06996.txt",
+    "retrieved_at": "2026-12-08T13:38:44+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2024-06-07": {
+    "ad_number": "2024-06-07",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 57, Wings. (e) Unsafe Condition This AD was prompted by reports of incomplete installations of the over wing panel lug attachments in the production assembly line and a determination that additional airplanes are subject to the unsafe condition. The FAA is issuing this AD to address these incomplete installations. The unsafe condition, if not addressed, could result in reduced structural integrity of the wing.",
+    "effective_date": "2024-05-22",
+    "published": "2024-04-17",
+    "fr_document_number": "2024-08106",
+    "source_url": "https://www.federalregister.gov/documents/2024/04/17/2024-08106/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2024/04/17/2024-08106.txt",
+    "retrieved_at": "2026-12-08T13:38:46+00:00",
+    "replaces": [
+      "2020-05-16"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2024-08-08": {
+    "ad_number": "2024-08-08",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 24, Electrical Power. [[Page 35698]]",
+    "effective_date": "2024-06-06",
+    "published": "2024-05-02",
+    "fr_document_number": "2024-09354",
+    "source_url": "https://www.federalregister.gov/documents/2024/05/02/2024-09354/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2024/05/02/2024-09354.txt",
+    "retrieved_at": "2026-12-08T13:38:47+00:00",
+    "replaces": [
+      "2021-20-08"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2024-11-01": {
+    "ad_number": "2024-11-01",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 24, Electrical Power.",
+    "effective_date": "2024-07-03",
+    "published": "2024-05-29",
+    "fr_document_number": "2024-11587",
+    "source_url": "https://www.federalregister.gov/documents/2024/05/29/2024-11587/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2024/05/29/2024-11587.txt",
+    "retrieved_at": "2026-12-08T13:38:49+00:00",
+    "replaces": [
+      "2021-21-02"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2024-12-01": {
+    "ad_number": "2024-12-01",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 57, Wings.",
+    "effective_date": "2024-08-13",
+    "published": "2024-07-09",
+    "fr_document_number": "2024-14868",
+    "source_url": "https://www.federalregister.gov/documents/2024/07/09/2024-14868/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2024/07/09/2024-14868.txt",
+    "retrieved_at": "2026-12-08T13:38:52+00:00",
+    "replaces": [
+      "2022-14-10"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2024-19-07": {
+    "ad_number": "2024-19-07",
+    "title": "Airworthiness Directives; CFM International, S.A. Engines",
+    "models": [
+      "A321"
+    ],
+    "subject": "Joint Aircraft System Component (JASC) Code 7300, Engine Fuel and Control.",
+    "effective_date": "2024-10-07",
+    "published": "2024-09-20",
+    "fr_document_number": "2024-21408",
+    "source_url": "https://www.federalregister.gov/documents/2024/09/20/2024-21408/airworthiness-directives-cfm-international-sa-engines",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2024/09/20/2024-21408.txt",
+    "retrieved_at": "2026-12-08T13:38:54+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2024-19-13": {
+    "ad_number": "2024-19-13",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 05, Time Limits/ Maintenance Checks.",
+    "effective_date": "2024-11-26",
+    "published": "2024-10-22",
+    "fr_document_number": "2024-24385",
+    "source_url": "https://www.federalregister.gov/documents/2024/10/22/2024-24385/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2024/10/22/2024-24385.txt",
+    "retrieved_at": "2026-12-08T13:38:57+00:00",
+    "replaces": [
+      "2023-04-06",
+      "2024-04-07"
+    ],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2026-03-10"
+  },
+  "2024-19-15": {
+    "ad_number": "2024-19-15",
+    "title": "Airworthiness Directives; Safran Aerosystems (Formerly AVOX Systems Inc.; Scott Aviation) Oxygen Cylinder and Valve Assemblies, and Oxygen Valve Assemblies",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 35, Oxygen.",
+    "effective_date": "2024-11-26",
+    "published": "2024-10-22",
+    "fr_document_number": "2024-24370",
+    "source_url": "https://www.federalregister.gov/documents/2024/10/22/2024-24370/airworthiness-directives-safran-aerosystems-formerly-avox-systems-inc-scott-aviation-oxygen-cylinder",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2024/10/22/2024-24370.txt",
+    "retrieved_at": "2026-12-08T13:38:56+00:00",
+    "replaces": [
+      "2023-13-11"
+    ],
+    "corrections": [
+      "https://www.federalregister.gov/documents/2024/11/07/2024-25784/airworthiness-directives-safran-aerosystems-formerly-avox-systems-inc-scott-aviation-oxygen-cylinder"
+    ],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2024-24-10": {
+    "ad_number": "2024-24-10",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 05, Time Limits/ Maintenance Checks.",
+    "effective_date": "2025-01-13",
+    "published": "2024-12-09",
+    "fr_document_number": "2024-28790",
+    "source_url": "https://www.federalregister.gov/documents/2024/12/09/2024-28790/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2024/12/09/2024-28790.txt",
+    "retrieved_at": "2026-12-08T13:39:03+00:00",
+    "replaces": [
+      "2023-05-02"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2024-25-06": {
+    "ad_number": "2024-25-06",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 32, Landing Gear.",
+    "effective_date": "2024-12-30",
+    "published": "2024-12-13",
+    "fr_document_number": "2024-29539",
+    "source_url": "https://www.federalregister.gov/documents/2024/12/13/2024-29539/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2024/12/13/2024-29539.txt",
+    "retrieved_at": "2026-12-08T13:39:06+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2026-17-04"
+  },
+  "2024-25-12": {
+    "ad_number": "2024-25-12",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 32, Landing gear.",
+    "effective_date": "2025-03-07",
+    "published": "2025-01-31",
+    "fr_document_number": "2025-02066",
+    "source_url": "https://www.federalregister.gov/documents/2025/01/31/2025-02066/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/01/31/2025-02066.txt",
+    "retrieved_at": "2026-12-08T13:39:10+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2024-26-04": {
+    "ad_number": "2024-26-04",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 36, Pneumatic.",
+    "effective_date": "2025-02-18",
+    "published": "2025-01-31",
+    "fr_document_number": "2025-02039",
+    "source_url": "https://www.federalregister.gov/documents/2025/01/31/2025-02039/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/01/31/2025-02039.txt",
+    "retrieved_at": "2026-12-08T13:39:08+00:00",
+    "replaces": [
+      "2023-09-01"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2024-26-05": {
+    "ad_number": "2024-26-05",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 35, Oxygen.",
+    "effective_date": "2025-03-11",
+    "published": "2025-02-04",
+    "fr_document_number": "2025-02133",
+    "source_url": "https://www.federalregister.gov/documents/2025/02/04/2025-02133/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/02/04/2025-02133.txt",
+    "retrieved_at": "2026-12-08T13:39:11+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2025-02-04": {
+    "ad_number": "2025-02-04",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 05, Time Limits/ Maintenance Checks.",
+    "effective_date": "2025-03-17",
+    "published": "2025-02-10",
+    "fr_document_number": "2025-02375",
+    "source_url": "https://www.federalregister.gov/documents/2025/02/10/2025-02375/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/02/10/2025-02375.txt",
+    "retrieved_at": "2026-12-08T13:39:15+00:00",
+    "replaces": [
+      "2022-22-10"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2025-03-06": {
+    "ad_number": "2025-03-06",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 05, Time Limits/ Maintenance Checks.",
+    "effective_date": "2025-03-21",
+    "published": "2025-02-14",
+    "fr_document_number": "2025-02645",
+    "source_url": "https://www.federalregister.gov/documents/2025/02/14/2025-02645/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/02/14/2025-02645.txt",
+    "retrieved_at": "2026-12-08T13:39:20+00:00",
+    "replaces": [
+      "2017-22-03",
+      "2023-13-10",
+      "2024-04-03"
+    ],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2026-09-03"
+  },
+  "2025-03-08": {
+    "ad_number": "2025-03-08",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 27, Flight Controls.",
+    "effective_date": "2025-02-26",
+    "published": "2025-02-11",
+    "fr_document_number": "2025-02494",
+    "source_url": "https://www.federalregister.gov/documents/2025/02/11/2025-02494/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/02/11/2025-02494.txt",
+    "retrieved_at": "2026-12-08T13:39:16+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2025-08-01": {
+    "ad_number": "2025-08-01",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 52, Doors.",
+    "effective_date": "2025-07-02",
+    "published": "2025-05-28",
+    "fr_document_number": "2025-09505",
+    "source_url": "https://www.federalregister.gov/documents/2025/05/28/2025-09505/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/05/28/2025-09505.txt",
+    "retrieved_at": "2026-12-08T13:39:31+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2025-08-05": {
+    "ad_number": "2025-08-05",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2025-06-05",
+    "published": "2025-05-01",
+    "fr_document_number": "2025-07487",
+    "source_url": "https://www.federalregister.gov/documents/2025/05/01/2025-07487/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/05/01/2025-07487.txt",
+    "retrieved_at": "2026-12-08T13:39:22+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2025-09-05": {
+    "ad_number": "2025-09-05",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2025-06-05",
+    "published": "2025-05-01",
+    "fr_document_number": "2025-07488",
+    "source_url": "https://www.federalregister.gov/documents/2025/05/01/2025-07488/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/05/01/2025-07488.txt",
+    "retrieved_at": "2026-12-08T13:39:24+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2025-10-05": {
+    "ad_number": "2025-10-05",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 32, Landing gear.",
+    "effective_date": "2025-06-26",
+    "published": "2025-05-22",
+    "fr_document_number": "2025-09225",
+    "source_url": "https://www.federalregister.gov/documents/2025/05/22/2025-09225/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/05/22/2025-09225.txt",
+    "retrieved_at": "2026-12-08T13:39:27+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2025-10-07": {
+    "ad_number": "2025-10-07",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2025-06-26",
+    "published": "2025-05-22",
+    "fr_document_number": "2025-09222",
+    "source_url": "https://www.federalregister.gov/documents/2025/05/22/2025-09222/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/05/22/2025-09222.txt",
+    "retrieved_at": "2026-12-08T13:39:26+00:00",
+    "replaces": [
+      "2015-02-14"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2025-10-12": {
+    "ad_number": "2025-10-12",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2025-07-02",
+    "published": "2025-05-28",
+    "fr_document_number": "2025-09515",
+    "source_url": "https://www.federalregister.gov/documents/2025/05/28/2025-09515/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/05/28/2025-09515.txt",
+    "retrieved_at": "2026-12-08T13:39:33+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2026-14-04"
+  },
+  "2025-11-02": {
+    "ad_number": "2025-11-02",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 23, Communications.",
+    "effective_date": "2025-06-11",
+    "published": "2025-05-27",
+    "fr_document_number": "2025-09416",
+    "source_url": "https://www.federalregister.gov/documents/2025/05/27/2025-09416/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/05/27/2025-09416.txt",
+    "retrieved_at": "2026-12-08T13:39:29+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2026-14-05"
+  },
+  "2025-13-10": {
+    "ad_number": "2025-13-10",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 57, Wings.",
+    "effective_date": "2025-08-14",
+    "published": "2025-07-10",
+    "fr_document_number": "2025-12894",
+    "source_url": "https://www.federalregister.gov/documents/2025/07/10/2025-12894/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/07/10/2025-12894.txt",
+    "retrieved_at": "2026-12-08T13:39:34+00:00",
+    "replaces": [
+      "2021-25-14"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2025-16-04": {
+    "ad_number": "2025-16-04",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 25, Equipment/ furnishings.",
+    "effective_date": "2025-09-18",
+    "published": "2025-08-14",
+    "fr_document_number": "2025-15480",
+    "source_url": "https://www.federalregister.gov/documents/2025/08/14/2025-15480/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/08/14/2025-15480.txt",
+    "retrieved_at": "2026-12-08T13:39:36+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2025-16-06": {
+    "ad_number": "2025-16-06",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2025-09-22",
+    "published": "2025-08-18",
+    "fr_document_number": "2025-15685",
+    "source_url": "https://www.federalregister.gov/documents/2025/08/18/2025-15685/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/08/18/2025-15685.txt",
+    "retrieved_at": "2026-12-08T13:39:39+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2025-16-10": {
+    "ad_number": "2025-16-10",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 27, Flight controls.",
+    "effective_date": "2025-09-22",
+    "published": "2025-08-18",
+    "fr_document_number": "2025-15689",
+    "source_url": "https://www.federalregister.gov/documents/2025/08/18/2025-15689/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/08/18/2025-15689.txt",
+    "retrieved_at": "2026-12-08T13:39:43+00:00",
+    "replaces": [
+      "2020-06-18"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2025-16-11": {
+    "ad_number": "2025-16-11",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 27, Flight Controls; 32, Landing Gear; 35, Oxygen; 36, Pneumatic.",
+    "effective_date": "2025-09-02",
+    "published": "2025-08-18",
+    "fr_document_number": "2025-15687",
+    "source_url": "https://www.federalregister.gov/documents/2025/08/18/2025-15687/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/08/18/2025-15687.txt",
+    "retrieved_at": "2026-12-08T13:39:41+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2025-16-12": {
+    "ad_number": "2025-16-12",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 36, Pneumatic.",
+    "effective_date": "2025-08-29",
+    "published": "2025-08-14",
+    "fr_document_number": "2025-15482",
+    "source_url": "https://www.federalregister.gov/documents/2025/08/14/2025-15482/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/08/14/2025-15482.txt",
+    "retrieved_at": "2026-12-08T13:39:37+00:00",
+    "replaces": [],
+    "corrections": [
+      "https://www.federalregister.gov/documents/2025/08/22/2025-16135/airworthiness-directives-airbus-sas-airplanes-correction"
+    ],
+    "status": "superseded",
+    "superseded_by": "2026-15-13"
+  },
+  "2025-17-05": {
+    "ad_number": "2025-17-05",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2025-10-01",
+    "published": "2025-08-27",
+    "fr_document_number": "2025-16404",
+    "source_url": "https://www.federalregister.gov/documents/2025/08/27/2025-16404/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/08/27/2025-16404.txt",
+    "retrieved_at": "2026-12-08T13:39:48+00:00",
+    "replaces": [
+      "2017-14-14"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2025-17-07": {
+    "ad_number": "2025-17-07",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 05, Time Limits/ Maintenance Checks.",
+    "effective_date": "2025-10-01",
+    "published": "2025-08-27",
+    "fr_document_number": "2025-16403",
+    "source_url": "https://www.federalregister.gov/documents/2025/08/27/2025-16403/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/08/27/2025-16403.txt",
+    "retrieved_at": "2026-12-08T13:39:47+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "superseded",
+    "superseded_by": "2026-09-03"
+  },
+  "2025-17-17": {
+    "ad_number": "2025-17-17",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 32, Landing Gear.",
+    "effective_date": "2025-09-17",
+    "published": "2025-09-02",
+    "fr_document_number": "2025-16728",
+    "source_url": "https://www.federalregister.gov/documents/2025/09/02/2025-16728/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/09/02/2025-16728.txt",
+    "retrieved_at": "2026-12-08T13:39:50+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2025-18-03": {
+    "ad_number": "2025-18-03",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 35, Oxygen.",
+    "effective_date": "2025-10-20",
+    "published": "2025-09-15",
+    "fr_document_number": "2025-17786",
+    "source_url": "https://www.federalregister.gov/documents/2025/09/15/2025-17786/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/09/15/2025-17786.txt",
+    "retrieved_at": "2026-12-08T13:39:52+00:00",
+    "replaces": [
+      "2023-25-09"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2025-19-08": {
+    "ad_number": "2025-19-08",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 57, Wings.",
+    "effective_date": "2025-12-30",
+    "published": "2025-11-25",
+    "fr_document_number": "2025-20925",
+    "source_url": "https://www.federalregister.gov/documents/2025/11/25/2025-20925/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/11/25/2025-20925.txt",
+    "retrieved_at": "2026-12-08T13:39:54+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2025-20-19": {
+    "ad_number": "2025-20-19",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2026-01-02",
+    "published": "2025-11-28",
+    "fr_document_number": "2025-21476",
+    "source_url": "https://www.federalregister.gov/documents/2025/11/28/2025-21476/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/11/28/2025-21476.txt",
+    "retrieved_at": "2026-12-08T13:39:58+00:00",
+    "replaces": [
+      "2016-14-03"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2025-23-09": {
+    "ad_number": "2025-23-09",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2026-01-13",
+    "published": "2025-12-09",
+    "fr_document_number": "2025-22348",
+    "source_url": "https://www.federalregister.gov/documents/2025/12/09/2025-22348/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2025/12/09/2025-22348.txt",
+    "retrieved_at": "2026-12-08T13:40:02+00:00",
+    "replaces": [
+      "2022-15-05"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2025-24-51": {
+    "ad_number": "2025-24-51",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 27, Flight controls. [[Page 202]]",
+    "effective_date": "2026-01-06",
+    "published": "2026-01-05",
+    "fr_document_number": "2025-24242",
+    "source_url": "https://www.federalregister.gov/documents/2026/01/05/2025-24242/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2026/01/05/2025-24242.txt",
+    "retrieved_at": "2026-12-08T13:40:04+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2026-03-10": {
+    "ad_number": "2026-03-10",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 05, Time Limits/ Maintenance Checks.",
+    "effective_date": "2026-04-08",
+    "published": "2026-03-04",
+    "fr_document_number": "2026-04277",
+    "source_url": "https://www.federalregister.gov/documents/2026/03/04/2026-04277/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2026/03/04/2026-04277.txt",
+    "retrieved_at": "2026-12-08T13:40:06+00:00",
+    "replaces": [
+      "2024-19-13"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2026-09-03": {
+    "ad_number": "2026-09-03",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 05, Time Limits/ Maintenance Checks.",
+    "effective_date": "2026-06-12",
+    "published": "2026-05-08",
+    "fr_document_number": "2026-09169",
+    "source_url": "https://www.federalregister.gov/documents/2026/05/08/2026-09169/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2026/05/08/2026-09169.txt",
+    "retrieved_at": "2026-12-08T13:40:10+00:00",
+    "replaces": [
+      "2025-03-06",
+      "2025-17-07"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2026-09-06": {
+    "ad_number": "2026-09-06",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2026-05-26",
+    "published": "2026-05-08",
+    "fr_document_number": "2026-09171",
+    "source_url": "https://www.federalregister.gov/documents/2026/05/08/2026-09171/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2026/05/08/2026-09171.txt",
+    "retrieved_at": "2026-12-08T13:40:12+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2026-09-16": {
+    "ad_number": "2026-09-16",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2026-06-18",
+    "published": "2026-05-14",
+    "fr_document_number": "2026-09662",
+    "source_url": "https://www.federalregister.gov/documents/2026/05/14/2026-09662/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2026/05/14/2026-09662.txt",
+    "retrieved_at": "2026-12-08T13:40:13+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2026-09-17": {
+    "ad_number": "2026-09-17",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 05, Time Limits/ Maintenance Checks.",
+    "effective_date": "2026-06-18",
+    "published": "2026-05-14",
+    "fr_document_number": "2026-09663",
+    "source_url": "https://www.federalregister.gov/documents/2026/05/14/2026-09663/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2026/05/14/2026-09663.txt",
+    "retrieved_at": "2026-12-08T13:40:15+00:00",
+    "replaces": [
+      "2025-03-07"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2026-10-11": {
+    "ad_number": "2026-10-11",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A320"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2026-07-01",
+    "published": "2026-05-27",
+    "fr_document_number": "2026-10490",
+    "source_url": "https://www.federalregister.gov/documents/2026/05/27/2026-10490/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2026/05/27/2026-10490.txt",
+    "retrieved_at": "2026-12-08T13:40:18+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2026-10-15": {
+    "ad_number": "2026-10-15",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2026-07-06",
+    "published": "2026-05-29",
+    "fr_document_number": "2026-10799",
+    "source_url": "https://www.federalregister.gov/documents/2026/05/29/2026-10799/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2026/05/29/2026-10799.txt",
+    "retrieved_at": "2026-12-08T13:40:19+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2026-10-17": {
+    "ad_number": "2026-10-17",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2026-07-06",
+    "published": "2026-05-29",
+    "fr_document_number": "2026-10801",
+    "source_url": "https://www.federalregister.gov/documents/2026/05/29/2026-10801/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2026/05/29/2026-10801.txt",
+    "retrieved_at": "2026-12-08T13:40:23+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2026-11-04": {
+    "ad_number": "2026-11-04",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 55, Stabilizers.",
+    "effective_date": "2026-06-15",
+    "published": "2026-05-29",
+    "fr_document_number": "2026-10800",
+    "source_url": "https://www.federalregister.gov/documents/2026/05/29/2026-10800/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2026/05/29/2026-10800.txt",
+    "retrieved_at": "2026-12-08T13:40:21+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2026-12-11": {
+    "ad_number": "2026-12-11",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2026-08-03",
+    "published": "2026-06-29",
+    "fr_document_number": "2026-13062",
+    "source_url": "https://www.federalregister.gov/documents/2026/06/29/2026-13062/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2026/06/29/2026-13062.txt",
+    "retrieved_at": "2026-12-08T13:40:26+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2026-14-04": {
+    "ad_number": "2026-14-04",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2026-08-14",
+    "published": "2026-07-10",
+    "fr_document_number": "2026-13982",
+    "source_url": "https://www.federalregister.gov/documents/2026/07/10/2026-13982/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2026/07/10/2026-13982.txt",
+    "retrieved_at": "2026-12-08T13:40:27+00:00",
+    "replaces": [
+      "2025-10-12"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2026-14-05": {
+    "ad_number": "2026-14-05",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 23, Communications.",
+    "effective_date": "2026-08-14",
+    "published": "2026-07-10",
+    "fr_document_number": "2026-13983",
+    "source_url": "https://www.federalregister.gov/documents/2026/07/10/2026-13983/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2026/07/10/2026-13983.txt",
+    "retrieved_at": "2026-12-08T13:40:29+00:00",
+    "replaces": [
+      "2025-11-02"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2026-15-13": {
+    "ad_number": "2026-15-13",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 36, Pneumatic.",
+    "effective_date": "2026-09-02",
+    "published": "2026-07-29",
+    "fr_document_number": "2026-15308",
+    "source_url": "https://www.federalregister.gov/documents/2026/07/29/2026-15308/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2026/07/29/2026-15308.txt",
+    "retrieved_at": "2026-12-08T13:40:31+00:00",
+    "replaces": [
+      "2025-16-12"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2026-17-01": {
+    "ad_number": "2026-17-01",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 53, Fuselage.",
+    "effective_date": "2026-10-01",
+    "published": "2026-08-27",
+    "fr_document_number": "2026-17552",
+    "source_url": "https://www.federalregister.gov/documents/2026/08/27/2026-17552/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2026/08/27/2026-17552.txt",
+    "retrieved_at": "2026-12-08T13:40:34+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2026-17-04": {
+    "ad_number": "2026-17-04",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 32, Landing Gear.",
+    "effective_date": "2026-10-01",
+    "published": "2026-08-27",
+    "fr_document_number": "2026-17551",
+    "source_url": "https://www.federalregister.gov/documents/2026/08/27/2026-17551/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2026/08/27/2026-17551.txt",
+    "retrieved_at": "2026-12-08T13:40:33+00:00",
+    "replaces": [
+      "2024-25-06"
+    ],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  },
+  "2026-18-03": {
+    "ad_number": "2026-18-03",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "models": [
+      "A318",
+      "A319",
+      "A320",
+      "A321"
+    ],
+    "subject": "Air Transport Association (ATA) of America Code 57, Wings.",
+    "effective_date": "2026-09-18",
+    "published": "2026-09-03",
+    "fr_document_number": "2026-18052",
+    "source_url": "https://www.federalregister.gov/documents/2026/09/03/2026-18052/airworthiness-directives-airbus-sas-airplanes",
+    "text_url": "https://www.federalregister.gov/documents/full_text/text/2026/09/03/2026-18052.txt",
+    "retrieved_at": "2026-12-08T13:40:36+00:00",
+    "replaces": [],
+    "corrections": [],
+    "status": "current",
+    "superseded_by": null
+  }
+}
