@@ -77,7 +77,7 @@ EASA AD text: source EASA, © European Union. EASA's notice allows reproduction 
 `app.py` puts the copilot on a web page with [Streamlit](https://streamlit.io): a question box, example questions, the cited answer, the official link for every AD the answer cites, and superseded / revised / cancelled warnings. ADs that were searched but not cited sit in a folded "Also searched" list.
 
 ```
-streamlit run app.py    # opens http://localhost:8501
+python -m streamlit run app.py    # opens http://localhost:8501
 ```
 
 Hosted on Streamlit Community Cloud:

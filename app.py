@@ -12,7 +12,9 @@ Why we do this:
     call. This file is only the "front desk".
 
 Run it on your Mac with:
-    streamlit run app.py
+    python -m streamlit run app.py
+("python -m" makes sure the Streamlit inside .venv is used, not another
+copy elsewhere on the Mac, e.g. from Anaconda.)
 It opens in your web browser at http://localhost:8501.
 """
 
