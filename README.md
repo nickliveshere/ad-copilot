@@ -33,7 +33,7 @@ An AD is a legally binding order from an aviation authority (FAA in the US, EASA
 
 Run `python fetch_ads.py` again at any time to refresh the library.
 
-Many recent A320 ADs adopt an EASA AD (the European regulator for Airbus) by reference. Those EASA ADs are a planned add-on.
+Many recent A320 ADs adopt an EASA AD (the European regulator for Airbus) by reference. Stage 5 adds those EASA ADs.
 
 ## Searching the library (stage 3)
 
@@ -55,6 +55,23 @@ python ask.py           # type a question, get a plain-English answer with citat
 
 `ask.py` finds the 8 best-matching paragraphs, gives them to Claude (`claude-haiku-5-5` while testing) with strict rules: answer only from those paragraphs, cite every fact as `(AD 2026-17-01, para (g))`, and say "I could not find this" rather than guess. If a matching AD has been superseded, it also pulls the newer AD's paragraphs and Claude says which AD replaced it. Below the answer, the script itself (not Claude) lists each AD's official link, superseded warnings and EASA references. Questions with no close match never reach Claude.
 
+## EASA work steps (stage 5)
+
+Airbus is European, so EASA writes the detailed tasks. A typical recent FAA AD says in paragraph (g) "comply with EASA AD 2026-0142" and lists US-specific changes in paragraph (h) "Exceptions to EASA AD". A planner works from both documents, and so does the copilot.
+
+```
+python fetch_easa.py    # download the ~176 EASA ADs our FAA ADs name (about 20 min, 2 s pause per request)
+python chunk_ads.py     # now also splits each EASA AD into sections and numbered steps (1), (2)...
+python build_index.py   # rebuild the database with both
+python ask.py
+```
+
+- `fetch_easa.py` reads the official PDF from [ad.easa.europa.eu](https://ad.easa.europa.eu) and records in `data/easa_index.json` the dates, links, which FAA ADs adopt it, and whether EASA has since **revised** (R1, R2...) or **superseded** it. The PDFs and their text stay on your computer (`data/easa/`, git-ignored); EASA's site remains the official copy.
+- `ask.py` gives Claude, for every FAA AD it finds, paragraph (g), the "Exceptions to EASA AD" paragraph, and the numbered work steps of the EASA AD that (g) names. Answers cite both, e.g. `(AD 2026-18-03, para (g))` and `(EASA AD 2026-0142, para (2))`.
+- If EASA has issued a newer revision than the one the FAA adopted, the answer says so: the FAA AD still legally requires the revision it names, but a planner should look at the newer one.
+
+EASA AD text: source EASA, © European Union. EASA's notice allows reproduction provided the source is acknowledged.
+
 ## Status
 
-Stage 4 of 7: answers with citations.
+Stage 5 of 7: answers include the EASA work steps.

@@ -33,11 +33,16 @@ def show(results):
         print(f"   Effective {meta['effective_date']}  |  {meta['subject']}")
 
         # Safety warnings, the way a planner would want them.
+        prefix = "EASA AD" if meta.get("authority") == "EASA" else "AD"
         if meta["status"] == "superseded":
-            print(f"   WARNING: superseded by AD {meta['superseded_by']}."
+            print(f"   WARNING: superseded by {prefix} {meta['superseded_by']}."
                   " Check the newer AD.")
+        elif meta["status"] == "revised":
+            print(f"   Note: EASA has since issued {meta['newer_revision']}.")
         elif meta["status"] != "current":
             print(f"   WARNING: status is '{meta['status']}'.")
+        if meta.get("adopted_by"):
+            print(f"   Adopted in the US by FAA AD {meta['adopted_by']}.")
         if meta["easa_ads"]:
             print(f"   Note: this AD refers to EASA AD {meta['easa_ads']};"
                   " the detailed actions may be in the EASA AD.")
