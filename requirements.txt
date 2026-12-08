@@ -3,3 +3,4 @@
 anthropic      # official library for talking to Claude
 python-dotenv  # reads your secret key from the .env file
 requests       # downloads web pages and data (used by fetch_ads.py)
+chromadb       # searchable "vector" database with a built-in embedding model (stage 3)
