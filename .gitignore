@@ -12,9 +12,11 @@ __pycache__/
 # Mac system files
 .DS_Store
 
-# Files our scripts can rebuild in a minute (stage 3)
-data/chunks.jsonl
+# The search database: anyone can rebuild it from data/chunks.jsonl with
+# build_index.py (the web app does so on its first start).
 chroma_db/
+# data/chunks.jsonl IS uploaded (stage 6): the web app needs it, and it
+# holds the EASA text that the cloud can't download itself.
 
 # EASA AD PDFs and their text (stage 5): fetch_easa.py rebuilds them.
 # We keep EASA's own copies as the official source rather than
