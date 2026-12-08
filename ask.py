@@ -224,15 +224,21 @@ def ask_claude(client, question, hits):
     """Send the question plus the paragraphs to Claude; return its answer."""
     message = (f"AD paragraphs from our library:\n\n{format_sources(hits)}"
                f"\n\nQuestion: {question}")
+    # max_tokens is the most Claude may write. Haiku 5.5 "thinks" before
+    # answering, and that hidden thinking counts towards the limit too,
+    # so leave plenty of room. Short answers still cost only what they use.
     response = client.messages.create(
         model=MODEL,
-        max_tokens=2000,
+        max_tokens=16000,
         system=SYSTEM_PROMPT,
         messages=[{"role": "user", "content": message}],
     )
     if response.stop_reason == "refusal":
         return "Claude declined to answer this question."
-    return "".join(b.text for b in response.content if b.type == "text")
+    text = "".join(b.text for b in response.content if b.type == "text")
+    if response.stop_reason == "max_tokens":
+        text += "\n\n[Answer cut off: Claude reached its length limit.]"
+    return text
 
 
 def print_source_list(hits):
