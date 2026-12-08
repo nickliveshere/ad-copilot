@@ -171,12 +171,19 @@ def easa_steps(collection, question, number):
     steps = [(text, meta) for text, meta
              in zip(found["documents"], found["metadatas"])
              if meta["paragraph"].startswith("(")]
+    if not steps:
+        # A few EASA ADs don't number their steps; then give Claude the
+        # whole "Required Action(s)" section instead.
+        steps = [(text, meta) for text, meta
+                 in zip(found["documents"], found["metadatas"])
+                 if meta["paragraph"] == "required actions"]
     if len(steps) > MAX_EASA_STEPS:
         best = search(collection, question, MAX_EASA_STEPS, where=where)
         wanted = {meta["citation"] for _, meta, _ in best}
         steps = [s for s in steps if s[1]["citation"] in wanted]
     # Sort (1), (2) ... (10) by number, not alphabetically.
-    steps.sort(key=lambda s: int(s[1]["paragraph"].strip("()+") or 0))
+    steps.sort(key=lambda s: int(s[1]["paragraph"].strip("()+"))
+               if s[1]["paragraph"].startswith("(") else 0)
     return steps
 
 
