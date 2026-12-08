@@ -258,11 +258,14 @@ def fetch_one(session, number, adopted_by, old):
             print(f"    WARNING: no AD found for {number} on {SITE}")
             return None
         text_from, page_url, pdf_url, page_html = found
-        pdf = get(session, pdf_url)
-        if not pdf or not pdf.content.startswith(b"%PDF"):
-            print(f"    WARNING: could not download {pdf_url}")
-            return None
-        pdf_path.write_bytes(pdf.content)
+        # A PDF already on disk (e.g. from a run that was stopped before
+        # it saved the index) is reused instead of downloaded again.
+        if not pdf_path.exists():
+            pdf = get(session, pdf_url)
+            if not pdf or not pdf.content.startswith(b"%PDF"):
+                print(f"    WARNING: could not download {pdf_url}")
+                return None
+            pdf_path.write_bytes(pdf.content)
         text = pdf_to_text(pdf_path)
         txt_path.write_text(text, encoding="utf-8")
 
