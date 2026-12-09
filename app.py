@@ -153,7 +153,7 @@ CSS = """
 .hero {
   background: linear-gradient(135deg, #0B1F3A 0%, #12366B 60%, #1D4ED8 100%);
   color: #FFFFFF; border-radius: 14px; padding: 28px 30px 24px;
-  margin-bottom: 14px; box-shadow: 0 6px 20px rgba(11, 31, 58, 0.18);
+  margin-bottom: 22px; box-shadow: 0 6px 20px rgba(11, 31, 58, 0.18);
 }
 .hero-kicker { font-size: 0.78rem; letter-spacing: 0.08em;
   text-transform: uppercase; color: #A9C1E8; font-weight: 600; }
@@ -165,11 +165,6 @@ CSS = """
   border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 999px;
   padding: 4px 12px; font-size: 0.85rem; color: #FFFFFF; }
 .hero-stats b { font-weight: 700; }
-
-/* The slim "learning project" notice */
-.notice { background: #FFF7E6; border: 1px solid #F5D08A; color: #7A4B00;
-  border-radius: 10px; padding: 9px 14px; font-size: 0.9rem;
-  margin-bottom: 18px; }
 
 /* Small grey labels above each section */
 .section-label { font-size: 0.78rem; font-weight: 600; color: #5B6B82;
@@ -249,8 +244,6 @@ def show_header():
     <span><b>{paragraphs:,}</b> paragraphs searched</span>
   </div>
 </div>
-<div class="notice">⚠️ <b>Learning project.</b> Not for real maintenance
-or airworthiness decisions. Always check the official AD.</div>
 """, unsafe_allow_html=True)
 
 
