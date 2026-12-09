@@ -53,7 +53,7 @@ DAILY_LIMIT = 100
 MAX_QUESTION_LENGTH = 400     # characters
 
 EXAMPLES = [
-    "What do I have to do about cracks in the wing rib 5?",
+    "What do I have to do about damage to the main landing gear support rib 5?",
     "Which ADs cover the oxygen masks?",
     "What inspections are required on the bulk cargo door?",
 ]
