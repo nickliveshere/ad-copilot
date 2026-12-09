@@ -1,0 +1,20 @@
+# Look and feel of the web app (Streamlit reads this file on start).
+# Colours are "hex codes": # then red, green, blue from 00 to FF.
+
+[theme]
+base = "light"
+primaryColor = "#1D4ED8"             # aviation blue: buttons, links, focus
+backgroundColor = "#F4F6FA"          # page: very light grey-blue
+secondaryBackgroundColor = "#E8EDF5" # text boxes and panels
+textColor = "#0F1B2D"                # near-black navy, easier on the eye
+linkColor = "#1D4ED8"
+borderColor = "#D5DDEA"
+baseRadius = "medium"                # rounded corners
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+
+[client]
+toolbarMode = "minimal"              # hide developer menus from visitors
