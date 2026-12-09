@@ -345,7 +345,7 @@ def source_list(hits):
                           "the revision it names."))
         elif meta["status"] != "current":
             notes.append(("warning", f"Status is '{meta['status']}'."))
-        entries.append({"name": name, "ad": ad,
+        entries.append({"name": name, "ad": ad, "status": meta["status"],
                         "effective": meta["effective_date"],
                         "url": meta["source_url"], "notes": notes})
     return entries
