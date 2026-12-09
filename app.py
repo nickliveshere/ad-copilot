@@ -152,7 +152,7 @@ CSS = """
 /* The banner at the top */
 .hero {
   background: linear-gradient(135deg, #0B1F3A 0%, #12366B 60%, #1D4ED8 100%);
-  color: #FFFFFF; border-radius: 14px; padding: 28px 30px 24px;
+  color: #FFFFFF; border-radius: 0 0 14px 14px; padding: 28px 30px 24px;
   margin-bottom: 22px; box-shadow: 0 6px 20px rgba(11, 31, 58, 0.18);
 }
 .hero-kicker { font-size: 0.78rem; letter-spacing: 0.08em;
@@ -170,10 +170,10 @@ CSS = """
 .section-label { font-size: 0.78rem; font-weight: 600; color: #5B6B82;
   text-transform: uppercase; letter-spacing: 0.06em; margin: 4px 0 6px; }
 
-/* Example questions as rounded "chips" */
-.st-key-examples button { border-radius: 999px; background: #FFFFFF;
+/* Example questions: flat top, rounded bottom corners */
+.st-key-examples button { border-radius: 0 0 12px 12px; background: #FFFFFF;
   border: 1px solid #D5DDEA; color: #12366B; font-size: 0.88rem;
-  min-height: 3.2rem; }
+  min-height: 5.5rem; }
 .st-key-examples button * { white-space: normal !important;
   overflow: visible !important; text-overflow: clip !important; }
 .st-key-examples button { height: 100%; padding: 8px 14px; }
