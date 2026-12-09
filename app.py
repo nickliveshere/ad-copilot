@@ -152,7 +152,7 @@ CSS = """
 /* The banner at the top */
 .hero {
   background: linear-gradient(135deg, #0B1F3A 0%, #12366B 60%, #1D4ED8 100%);
-  color: #FFFFFF; border-radius: 14px; padding: 28px 30px 24px;
+  color: #FFFFFF; border-radius: 0 0 14px 14px; padding: 28px 30px 24px;
   margin-bottom: 22px; box-shadow: 0 6px 20px rgba(11, 31, 58, 0.18);
 }
 .hero-kicker { font-size: 0.78rem; letter-spacing: 0.08em;
