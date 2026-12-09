@@ -62,6 +62,7 @@ This pattern is called **RAG** (retrieval-augmented generation): the AI is given
 
 - Covers A318/A319/A320/A321 airframe ADs published since 2020; engine ADs (IAE V2500, PW1100G) are not included yet.
 - "List every AD that affects X" questions work less well than specific questions, because search returns the closest paragraphs rather than a complete list.
+- Search mixes meaning with exact terms from the question (part name + number such as "rib 5", AD numbers, part numbers), so a detail like "wing rib 5" still finds the AD that says "main landing gear support rib 5".
 - It does not know your aircraft's serial number, modifications or compliance records, so it can't decide applicability for a specific aircraft.
 
 ## Run it yourself

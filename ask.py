@@ -39,6 +39,9 @@ COLLECTION = "ad_paragraphs"
 MODEL = "claude-haiku-5-5"   # fast and cheap for testing; Sonnet later
 RESULTS = 8                  # how many paragraphs Claude gets to read
 MIN_MATCH = 0.30             # below this, a paragraph is "not about it"
+KEYWORD_RESULTS = 3          # extra paragraphs per exact term (keyword boost)
+KEYWORD_MIN_MATCH = 0.20     # keyword hits contain the exact term, so we
+                             # accept a looser match in meaning
 NEWER_AD_PARAGRAPHS = 3      # extra paragraphs pulled from a newer AD
 ACTIONS_PARAGRAPH = "(g)"    # in FAA ADs, (g) holds the required actions
 MAX_EASA_ADS = 3             # EASA ADs to open per question
@@ -97,10 +100,68 @@ def search(collection, question, n, where=None):
     return hits
 
 
+# --- Keyword boost ("hybrid search") ------------------------------------
+# Search by meaning alone can miss the one detail that matters. "Cracks in
+# the wing rib 5" matched other wing-crack ADs, while the right AD talks
+# about "damage" to the "main landing gear support rib 5" and never says
+# "wing". A planner would spot "rib 5" at once. So we also pick out exact
+# terms from the question and add the best paragraphs that CONTAIN them:
+#   - a part name followed by a number: "rib 5", "frame 47", "zone 191"
+#   - AD numbers: "2026-18-03" (FAA) or "2026-0142" (EASA)
+#   - part numbers: a mix of letters and digits, e.g. "D5327047720000"
+NAME_NUMBER = re.compile(r"\b([A-Za-z]{3,})\s+(\d{1,4}[A-Za-z]?)\b")
+AD_NUMBER = re.compile(r"\b\d{4}-\d{2}-\d{2}\b|\b\d{4}-\d{4}(?:R\d+)?\b")
+PART_NUMBER = re.compile(r"\b(?=[A-Z0-9-]*\d)(?=[A-Z0-9-]*[A-Z])[A-Z0-9-]{6,}\b")
+NOT_A_PART_NAME = {"the", "and", "for", "with", "about", "than", "after",
+                   "before", "within", "every", "per", "from", "since",
+                   "model", "models", "airbus", "year", "years", "last",
+                   "next", "first", "over", "under", "into", "have"}
+
+
+def key_terms(question):
+    """Return the exact terms in a question worth a keyword search."""
+    terms = []
+    for name, number in NAME_NUMBER.findall(question):
+        if name.lower() not in NOT_A_PART_NAME:
+            terms.append(f"{name.lower()} {number}")
+    terms += AD_NUMBER.findall(question)
+    terms += [t for t in PART_NUMBER.findall(question)
+              if not re.fullmatch(r"A3[12]\d(-\w+)?", t)]   # not "A320"
+    return list(dict.fromkeys(terms))      # drop repeats, keep the order
+
+
+def keyword_search(collection, question, term):
+    """Best paragraphs (by meaning) among those containing the term."""
+    # ChromaDB's "$contains" is case-sensitive: try "rib 5" and "Rib 5".
+    hits = []
+    for variant in dict.fromkeys([term, term[:1].upper() + term[1:]]):
+        results = collection.query(
+            query_texts=[question], n_results=KEYWORD_RESULTS,
+            where_document={"$contains": variant})
+        for text, meta, distance in zip(results["documents"][0],
+                                        results["metadatas"][0],
+                                        results["distances"][0]):
+            hits.append((text, meta, 1 - distance))
+    hits.sort(key=lambda h: h[2], reverse=True)
+    return [h for h in hits[:KEYWORD_RESULTS] if h[2] >= KEYWORD_MIN_MATCH]
+
+
 def retrieve(collection, question):
     """Find the paragraphs worth showing Claude."""
-    hits = [h for h in search(collection, question, RESULTS)
-            if h[2] >= MIN_MATCH]
+    # Keyword boost first: an exact term like "rib 5" is the most specific
+    # clue in a question, so its paragraphs go at the front of the list
+    # (and their EASA work steps are opened first, below).
+    hits, seen = [], set()
+    for term in key_terms(question):
+        for hit in keyword_search(collection, question, term):
+            if hit[1]["citation"] not in seen:
+                hits.append(hit)
+                seen.add(hit[1]["citation"])
+    # Then the usual search by meaning.
+    for hit in search(collection, question, RESULTS):
+        if hit[2] >= MIN_MATCH and hit[1]["citation"] not in seen:
+            hits.append(hit)
+            seen.add(hit[1]["citation"])
 
     # If a matching AD has been superseded, also fetch the best matching
     # paragraphs of the newer AD: in real life that is the one to follow.
