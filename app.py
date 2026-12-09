@@ -19,6 +19,7 @@ It opens in your web browser at http://localhost:8501.
 """
 
 import datetime
+import hashlib
 import os
 import sys
 
@@ -116,8 +117,15 @@ def count_question():
 # @st.cache_data remembers results: the same question (same wording)
 # gets the stored answer without calling Claude again. Arguments that
 # start with "_" are not part of the memory key.
+#
+# search_version is a fingerprint of ask.py. When we change how the
+# search works, the fingerprint changes, so old remembered answers are no
+# longer used (otherwise a fix would only show after a full reboot).
+SEARCH_VERSION = hashlib.sha256(open(ask.__file__, "rb").read()).hexdigest()
+
+
 @st.cache_data(ttl=7 * 24 * 3600, show_spinner=False)
-def get_answer(question, _collection, _client):
+def get_answer(question, search_version, _collection, _client):
     hits = ask.retrieve(_collection, question)
     if not hits:
         return None, []
@@ -182,7 +190,8 @@ def main():
         st.session_state.asked += 1
         with st.spinner("Searching the AD library and asking Claude..."):
             try:
-                text, hits = get_answer(question.strip(), collection, client)
+                text, hits = get_answer(question.strip(), SEARCH_VERSION,
+                                        collection, client)
             except anthropic.AuthenticationError:
                 st.error("Claude rejected the API key (app owner: check "
                          "the Secrets setting).")
