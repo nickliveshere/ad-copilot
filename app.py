@@ -77,17 +77,22 @@ def load_collection():
     return client.get_collection(ask.COLLECTION)
 
 
-@st.cache_resource
-def load_claude():
-    load_dotenv()                       # on your Mac: reads .env
+def find_api_key():
+    """Return the Claude API key, or None if it isn't set anywhere."""
     try:
         # On Streamlit Cloud the key lives in the app's "Secrets" box,
         # never in the code or on GitHub.
-        key = st.secrets["ANTHROPIC_API_KEY"]
-        os.environ["ANTHROPIC_API_KEY"] = key
+        return st.secrets["ANTHROPIC_API_KEY"].strip()
     except Exception:
-        pass                            # no secrets box: use .env
-    return anthropic.Anthropic()
+        load_dotenv()                   # on your Mac: reads .env
+        return os.environ.get("ANTHROPIC_API_KEY", "").strip() or None
+
+
+@st.cache_resource
+def load_claude(api_key):
+    # The key is an argument, so if it changes the app makes a new
+    # client instead of reusing one made with an old (or missing) key.
+    return anthropic.Anthropic(api_key=api_key)
 
 
 @st.cache_resource
@@ -142,8 +147,13 @@ def main():
              "airworthiness decisions. Always read the official AD.",
              icon="🛑")
 
+    api_key = find_api_key()
+    if not api_key:
+        st.error("No Claude API key found. App owner: add ANTHROPIC_API_KEY "
+                 "in the app's Settings > Secrets (or .env on your Mac).")
+        st.stop()
     collection = load_collection()
-    client = load_claude()
+    client = load_claude(api_key)
 
     st.session_state.setdefault("asked", 0)
     st.session_state.setdefault("question", "")
